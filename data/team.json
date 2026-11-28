@@ -1,5 +1,5 @@
 {
- "updated": "Sat Nov 28, 4:50 PM",
+ "updated": "Sat Nov 28, 5:48 PM",
  "today": "2026-11-28",
  "riders": [
   {
@@ -1527,15 +1527,15 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 1.1,
    "hours_last_week": 5.0,
-   "hours_month": 10.5,
-   "hours_ytd": 82.3,
-   "miles_ytd": 1074,
+   "hours_month": 11.6,
+   "hours_ytd": 83.4,
+   "miles_ytd": 1092,
    "fitness": 26,
    "form": 9,
-   "eftp_watts": 220,
-   "eftp_wkg": 2.86,
+   "eftp_watts": 219,
+   "eftp_wkg": 2.84,
    "prs": [
     {
      "rider": "Will",
@@ -1607,9 +1607,9 @@
     },
     {
      "week": "2026-11-23",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 1.1,
+     "miles": 18,
+     "rides": 1
     }
    ],
    "trend": [
@@ -1945,12 +1945,23 @@
     },
     {
      "date": "2026-11-28",
-     "fitness": 26.2,
-     "fatigue": 17.6,
-     "form": 8.6
+     "fitness": 26.1,
+     "fatigue": 17.4,
+     "form": 8.7
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-28T16:17:55",
+     "date": "2026-11-28",
+     "name": "MyWhoosh - Heian Express",
+     "type": "VirtualRide",
+     "hours": 1.1,
+     "miles": 17.8,
+     "avg_watts": 144,
+     "np": 151,
+     "load": 57
+    },
     {
      "start": "2026-11-18T14:40:52",
      "date": "2026-11-18",
@@ -2049,17 +2060,6 @@
      "avg_watts": null,
      "np": null,
      "load": null
-    },
-    {
-     "start": "2026-10-24T04:46:49",
-     "date": "2026-10-24",
-     "name": "Ann Arbor Running",
-     "type": "Run",
-     "hours": 0.2,
-     "miles": 1.7,
-     "avg_watts": null,
-     "np": null,
-     "load": 10
     }
    ],
    "planned": [
@@ -3317,6 +3317,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-11-28T16:17:55",
+   "date": "2026-11-28",
+   "name": "MyWhoosh - Heian Express",
+   "type": "VirtualRide",
+   "hours": 1.1,
+   "miles": 17.8,
+   "load": 57
+  },
   {
    "rider": "Tin",
    "start": "2026-11-28T10:39:23",
