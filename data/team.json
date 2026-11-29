@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 3:54 PM",
+ "updated": "Sun Nov 29, 4:52 PM",
  "today": "2026-11-29",
  "riders": [
   {
@@ -1512,15 +1512,15 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 1.2,
+   "hours_this_week": 1.9,
    "hours_last_week": 5.0,
-   "hours_month": 11.6,
-   "hours_ytd": 83.5,
-   "miles_ytd": 1093,
-   "fitness": 26,
-   "form": 10,
-   "eftp_watts": 219,
-   "eftp_wkg": 2.84,
+   "hours_month": 12.3,
+   "hours_ytd": 84.2,
+   "miles_ytd": 1106,
+   "fitness": 27,
+   "form": 5,
+   "eftp_watts": 218,
+   "eftp_wkg": 2.83,
    "prs": [
     {
      "rider": "Will",
@@ -1592,9 +1592,9 @@
     },
     {
      "week": "2026-11-23",
-     "hours": 1.2,
-     "miles": 19,
-     "rides": 2
+     "hours": 1.9,
+     "miles": 31,
+     "rides": 3
     }
    ],
    "trend": [
@@ -1930,12 +1930,23 @@
     },
     {
      "date": "2026-11-29",
-     "fitness": 25.6,
-     "fatigue": 15.3,
-     "form": 10.2
+     "fitness": 26.7,
+     "fatigue": 21.7,
+     "form": 5.0
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-29T15:54:26",
+     "date": "2026-11-29",
+     "name": "MyWhoosh - Capacity Pyramid #1",
+     "type": "VirtualRide",
+     "hours": 0.7,
+     "miles": 12.4,
+     "avg_watts": 140,
+     "np": 170,
+     "load": 48
+    },
     {
      "start": "2026-11-28T23:57:35",
      "date": "2026-11-28",
@@ -2034,17 +2045,6 @@
      "avg_watts": 119,
      "np": 174,
      "load": 98
-    },
-    {
-     "start": "2026-10-30T17:12:15",
-     "date": "2026-10-30",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.4,
-     "miles": 23.3,
-     "avg_watts": 160,
-     "np": 173,
-     "load": 97
     }
    ],
    "planned": [],
@@ -3194,17 +3194,9 @@
     {
      "date": "2026-11-30",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 31
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 9 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 9,
      "load": null
     },
     {
@@ -3213,7 +3205,15 @@
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 75,
-     "load": 66
+     "load": 61
+    },
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
     },
     {
      "date": "2026-12-01",
@@ -3226,9 +3226,25 @@
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "Mobility — 4 min",
+     "type": "Workout",
+     "minutes": 4,
      "load": null
     },
     {
@@ -3236,8 +3252,8 @@
      "category": "WORKOUT",
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 134,
-     "load": 102
+     "minutes": 59,
+     "load": 46
     },
     {
      "date": "2026-12-03",
@@ -3252,8 +3268,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 60,
+     "load": 43
     },
     {
      "date": "2026-12-04",
@@ -3268,8 +3284,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 240,
-     "load": 177
+     "minutes": 175,
+     "load": 129
     },
     {
      "date": "2026-12-05",
@@ -3293,6 +3309,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-11-29T15:54:26",
+   "date": "2026-11-29",
+   "name": "MyWhoosh - Capacity Pyramid #1",
+   "type": "VirtualRide",
+   "hours": 0.7,
+   "miles": 12.4,
+   "load": 48
+  },
   {
    "rider": "Tin",
    "start": "2026-11-29T13:02:16",
