@@ -1,6 +1,6 @@
 {
- "updated": "Sat Nov 28, 10:59 PM",
- "today": "2026-11-28",
+ "updated": "Sun Nov 29, 12:09 AM",
+ "today": "2026-11-29",
  "riders": [
   {
    "id": "i285485",
@@ -12,8 +12,8 @@
    "hours_month": 31.2,
    "hours_ytd": 368.6,
    "miles_ytd": 5184,
-   "fitness": 51,
-   "form": 1,
+   "fitness": 52,
+   "form": -3,
    "eftp_watts": 292,
    "eftp_wkg": 3.62,
    "prs": [
@@ -93,12 +93,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-04",
-     "fitness": 55.3,
-     "fatigue": 65.0,
-     "form": -9.7
-    },
     {
      "date": "2026-10-05",
      "fitness": 55.8,
@@ -428,6 +422,12 @@
      "fitness": 50.9,
      "fatigue": 49.9,
      "form": 1.0
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 51.7,
+     "fatigue": 54.8,
+     "form": -3.1
     }
    ],
    "recent_rides": [
@@ -543,22 +543,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 3×20",
-     "type": "Ride",
-     "minutes": 100,
-     "load": 91
-    },
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
     {
      "date": "2026-11-29",
      "category": "WORKOUT",
@@ -678,7 +662,7 @@
    "hours_ytd": 2.2,
    "miles_ytd": 6,
    "fitness": 3,
-   "form": -8,
+   "form": -7,
    "eftp_watts": 179,
    "eftp_wkg": 2.32,
    "prs": [
@@ -887,6 +871,12 @@
      "fitness": 3.1,
      "fatigue": 11.3,
      "form": -8.2
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 3.1,
+     "fatigue": 9.8,
+     "form": -6.7
     }
    ],
    "recent_rides": [
@@ -957,16 +947,7 @@
      "load": 6
     }
    ],
-   "planned": [
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 58
-    }
-   ],
+   "planned": [],
    "p5s": 422,
    "p5s_pr": true,
    "p1m": 303,
@@ -989,7 +970,7 @@
    "hours_ytd": 0.0,
    "miles_ytd": 0,
    "fitness": 1,
-   "form": -6,
+   "form": -5,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1044,12 +1025,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-04",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-05",
      "fitness": 0.0,
@@ -1379,19 +1354,16 @@
      "fitness": 1.4,
      "fatigue": 7.7,
      "form": -6.4
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 1.3,
+     "fatigue": 6.7,
+     "form": -5.4
     }
    ],
    "recent_rides": [],
-   "planned": [
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 58
-    }
-   ],
+   "planned": [],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1414,7 +1386,7 @@
    "hours_ytd": 0.0,
    "miles_ytd": 0,
    "fitness": 1,
-   "form": -6,
+   "form": -5,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1498,19 +1470,16 @@
      "fitness": 1.4,
      "fatigue": 7.7,
      "form": -6.4
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 1.3,
+     "fatigue": 6.7,
+     "form": -5.4
     }
    ],
    "recent_rides": [],
-   "planned": [
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 58
-    }
-   ],
+   "planned": [],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1527,13 +1496,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 1.1,
+   "hours_this_week": 1.2,
    "hours_last_week": 5.0,
    "hours_month": 11.6,
-   "hours_ytd": 83.4,
-   "miles_ytd": 1092,
+   "hours_ytd": 83.5,
+   "miles_ytd": 1093,
    "fitness": 26,
-   "form": 9,
+   "form": 10,
    "eftp_watts": 219,
    "eftp_wkg": 2.84,
    "prs": [
@@ -1607,18 +1576,12 @@
     },
     {
      "week": "2026-11-23",
-     "hours": 1.1,
-     "miles": 18,
-     "rides": 1
+     "hours": 1.2,
+     "miles": 19,
+     "rides": 2
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-04",
-     "fitness": 20.1,
-     "fatigue": 29.1,
-     "form": -9.0
-    },
     {
      "date": "2026-10-05",
      "fitness": 22.1,
@@ -1945,12 +1908,29 @@
     },
     {
      "date": "2026-11-28",
-     "fitness": 26.1,
-     "fatigue": 17.4,
-     "form": 8.7
+     "fitness": 26.2,
+     "fatigue": 17.7,
+     "form": 8.5
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 25.6,
+     "fatigue": 15.3,
+     "form": 10.2
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-28T23:57:35",
+     "date": "2026-11-28",
+     "name": "MyWhoosh - Zone 2 Steady State",
+     "type": "VirtualRide",
+     "hours": 0.1,
+     "miles": 1.1,
+     "avg_watts": 94,
+     "np": 100,
+     "load": 2
+    },
     {
      "start": "2026-11-28T16:17:55",
      "date": "2026-11-28",
@@ -2049,29 +2029,9 @@
      "avg_watts": 160,
      "np": 173,
      "load": 97
-    },
-    {
-     "start": "2026-10-29T14:02:07",
-     "date": "2026-10-29",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 0.1,
-     "miles": 0.8,
-     "avg_watts": null,
-     "np": null,
-     "load": null
     }
    ],
-   "planned": [
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 58
-    }
-   ],
+   "planned": [],
    "p5s": 726,
    "p5s_pr": true,
    "p1m": 359,
@@ -2093,8 +2053,8 @@
    "hours_month": 0.0,
    "hours_ytd": 179.6,
    "miles_ytd": 2510,
-   "fitness": 4,
-   "form": -3,
+   "fitness": 6,
+   "form": -12,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -2149,12 +2109,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-04",
-     "fitness": 0.8,
-     "fatigue": 0.0,
-     "form": 0.8
-    },
     {
      "date": "2026-10-05",
      "fitness": 0.8,
@@ -2484,6 +2438,12 @@
      "fitness": 4.4,
      "fatigue": 7.9,
      "form": -3.5
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 6.3,
+     "fatigue": 18.2,
+     "form": -11.8
     }
    ],
    "recent_rides": [
@@ -2600,22 +2560,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 58
-    },
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
      "date": "2026-11-29",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
@@ -2701,8 +2645,8 @@
    "hours_month": 18.6,
    "hours_ytd": 187.2,
    "miles_ytd": 2679,
-   "fitness": 42,
-   "form": -17,
+   "fitness": 43,
+   "form": -20,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -2757,12 +2701,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-04",
-     "fitness": 35.0,
-     "fatigue": 35.3,
-     "form": -0.3
-    },
     {
      "date": "2026-10-05",
      "fitness": 34.2,
@@ -3092,6 +3030,12 @@
      "fitness": 41.7,
      "fatigue": 59.1,
      "form": -17.4
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 42.8,
+     "fatigue": 62.8,
+     "form": -20.1
     }
    ],
    "recent_rides": [
@@ -3208,22 +3152,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Long Endurance",
-     "type": "Ride",
-     "minutes": 330,
-     "load": 244
-    },
-    {
-     "date": "2026-11-28",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
      "date": "2026-11-29",
      "category": "WORKOUT",
      "name": "Endurance",
@@ -3317,6 +3245,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-11-28T23:57:35",
+   "date": "2026-11-28",
+   "name": "MyWhoosh - Zone 2 Steady State",
+   "type": "VirtualRide",
+   "hours": 0.1,
+   "miles": 1.1,
+   "load": 2
+  },
   {
    "rider": "Will",
    "start": "2026-11-28T16:17:55",
@@ -3556,26 +3494,6 @@
    "hours": 2.0,
    "miles": 34.7,
    "load": 94
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-15T10:42:44",
-   "date": "2026-11-15",
-   "name": "Advanced Flat Repair 2",
-   "type": "Ride",
-   "hours": 3.2,
-   "miles": 62.0,
-   "load": 195
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-15T10:19:47",
-   "date": "2026-11-15",
-   "name": "Bloomington Road Cycling",
-   "type": "Ride",
-   "hours": 0.2,
-   "miles": 3.6,
-   "load": 10
   }
  ]
 }
