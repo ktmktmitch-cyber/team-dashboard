@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 8:02 AM",
+ "updated": "Sun Nov 29, 9:09 AM",
  "today": "2026-11-29",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 31.2,
    "hours_ytd": 368.6,
    "miles_ytd": 5184,
-   "fitness": 52,
-   "form": -3,
+   "fitness": 50,
+   "form": 5,
    "eftp_watts": 292,
    "eftp_wkg": 3.62,
    "prs": [
@@ -419,15 +419,15 @@
     },
     {
      "date": "2026-11-28",
-     "fitness": 50.9,
-     "fatigue": 49.9,
-     "form": 1.0
+     "fitness": 48.7,
+     "fatigue": 37.8,
+     "form": 10.9
     },
     {
      "date": "2026-11-29",
-     "fitness": 51.7,
-     "fatigue": 54.8,
-     "form": -3.1
+     "fitness": 49.6,
+     "fatigue": 44.3,
+     "form": 5.3
     }
    ],
    "recent_rides": [
@@ -562,10 +562,10 @@
     {
      "date": "2026-11-30",
      "category": "WORKOUT",
-     "name": "Long Endurance",
+     "name": "Tempo 3×20",
      "type": "Ride",
      "minutes": 150,
-     "load": 110
+     "load": 135
     },
     {
      "date": "2026-11-30",
@@ -578,7 +578,7 @@
     {
      "date": "2026-11-30",
      "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
+     "name": "Strength — Anatomical Adaptation A",
      "type": "WeightTraining",
      "minutes": 45,
      "load": null
@@ -637,6 +637,22 @@
      "name": "Mobility — 6 min",
      "type": "Workout",
      "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 150,
+     "load": 110
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
      "load": null
     }
    ],
