@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 11:52 AM",
+ "updated": "Sun Nov 29, 12:50 PM",
  "today": "2026-11-29",
  "riders": [
   {
@@ -2661,8 +2661,8 @@
    "hours_month": 18.6,
    "hours_ytd": 187.2,
    "miles_ytd": 2679,
-   "fitness": 45,
-   "form": -33,
+   "fitness": 46,
+   "form": -37,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -3049,9 +3049,9 @@
     },
     {
      "date": "2026-11-29",
-     "fitness": 45.5,
-     "fatigue": 78.1,
-     "form": -32.7
+     "fitness": 46.4,
+     "fatigue": 83.2,
+     "form": -36.8
     }
    ],
    "recent_rides": [
@@ -3170,18 +3170,10 @@
     {
      "date": "2026-11-29",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 120,
-     "load": 87
-    },
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
+     "minutes": 164,
+     "load": 125
     },
     {
      "date": "2026-11-29",
@@ -3190,6 +3182,14 @@
      "type": "Ride",
      "minutes": 120,
      "load": 115
+    },
+    {
+     "date": "2026-11-29",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
     },
     {
      "date": "2026-11-30",
@@ -3213,7 +3213,15 @@
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 150,
-     "load": 123
+     "load": 117
+    },
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
     },
     {
      "date": "2026-12-02",
@@ -3228,8 +3236,8 @@
      "category": "WORKOUT",
      "name": "Tempo 2×15",
      "type": "Ride",
-     "minutes": 150,
-     "load": 121
+     "minutes": 75,
+     "load": 61
     },
     {
      "date": "2026-12-03",
@@ -3261,7 +3269,7 @@
      "name": "Long Endurance",
      "type": "Ride",
      "minutes": 240,
-     "load": 178
+     "load": 177
     },
     {
      "date": "2026-12-05",
