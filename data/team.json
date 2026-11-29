@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 10:49 AM",
+ "updated": "Sun Nov 29, 11:52 AM",
  "today": "2026-11-29",
  "riders": [
   {
@@ -2661,8 +2661,8 @@
    "hours_month": 18.6,
    "hours_ytd": 187.2,
    "miles_ytd": 2679,
-   "fitness": 43,
-   "form": -20,
+   "fitness": 45,
+   "form": -33,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -3049,9 +3049,9 @@
     },
     {
      "date": "2026-11-29",
-     "fitness": 42.8,
-     "fatigue": 62.8,
-     "form": -20.1
+     "fitness": 45.5,
+     "fatigue": 78.1,
+     "form": -32.7
     }
    ],
    "recent_rides": [
@@ -3184,6 +3184,14 @@
      "load": null
     },
     {
+     "date": "2026-11-29",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 2×20",
+     "type": "Ride",
+     "minutes": 120,
+     "load": 115
+    },
+    {
      "date": "2026-11-30",
      "category": "WORKOUT",
      "name": "Recovery Spin",
@@ -3202,29 +3210,13 @@
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 45,
-     "load": 31
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-02",
-     "category": "WORKOUT",
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 150,
-     "load": 117
+     "load": 123
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-02",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -3232,19 +3224,51 @@
      "load": null
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-03",
      "category": "WORKOUT",
      "name": "Tempo 2×15",
      "type": "Ride",
-     "minutes": 75,
-     "load": 65
+     "minutes": 150,
+     "load": 121
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-03",
      "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
      "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 240,
+     "load": 178
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     }
    ],
