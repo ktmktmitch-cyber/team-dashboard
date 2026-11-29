@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 2:58 PM",
+ "updated": "Sun Nov 29, 3:54 PM",
  "today": "2026-11-29",
  "riders": [
   {
@@ -3212,8 +3212,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot 2×10",
      "type": "Ride",
-     "minutes": 150,
-     "load": 117
+     "minutes": 75,
+     "load": 66
     },
     {
      "date": "2026-12-01",
@@ -3234,10 +3234,10 @@
     {
      "date": "2026-12-03",
      "category": "WORKOUT",
-     "name": "Tempo 2×15",
+     "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 75,
-     "load": 61
+     "minutes": 134,
+     "load": 102
     },
     {
      "date": "2026-12-03",
@@ -3250,10 +3250,10 @@
     {
      "date": "2026-12-04",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 25
+     "minutes": 135,
+     "load": 99
     },
     {
      "date": "2026-12-04",
