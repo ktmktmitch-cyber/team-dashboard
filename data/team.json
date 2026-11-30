@@ -1,5 +1,5 @@
 {
- "updated": "Mon Nov 30, 5:00 PM",
+ "updated": "Mon Nov 30, 6:16 PM",
  "today": "2026-11-30",
  "riders": [
   {
@@ -1543,13 +1543,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 0.9,
    "hours_last_week": 1.9,
-   "hours_month": 12.3,
-   "hours_ytd": 84.2,
-   "miles_ytd": 1106,
+   "hours_month": 13.2,
+   "hours_ytd": 85.1,
+   "miles_ytd": 1120,
    "fitness": 28,
-   "form": 0,
+   "form": -1,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1623,9 +1623,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 0.9,
+     "miles": 15,
+     "rides": 1
     }
    ],
    "trend": [
@@ -1961,12 +1961,23 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 27.6,
-     "fatigue": 27.5,
-     "form": 0.1
+     "fitness": 27.9,
+     "fatigue": 29.2,
+     "form": -1.3
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-30T16:19:01",
+     "date": "2026-11-30",
+     "name": "Bloomington Road Cycling",
+     "type": "Ride",
+     "hours": 0.9,
+     "miles": 14.7,
+     "avg_watts": 175,
+     "np": 193,
+     "load": 78
+    },
     {
      "start": "2026-11-29T15:54:26",
      "date": "2026-11-29",
@@ -2065,17 +2076,6 @@
      "avg_watts": 131,
      "np": 177,
      "load": 90
-    },
-    {
-     "start": "2026-11-03T16:20:14",
-     "date": "2026-11-03",
-     "name": "Bloomington Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 1.4,
-     "miles": null,
-     "avg_watts": 119,
-     "np": 174,
-     "load": 98
     }
    ],
    "planned": [
@@ -3341,6 +3341,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-11-30T16:19:01",
+   "date": "2026-11-30",
+   "name": "Bloomington Road Cycling",
+   "type": "Ride",
+   "hours": 0.9,
+   "miles": 14.7,
+   "load": 78
+  },
   {
    "rider": "Kyle",
    "start": "2026-11-30T13:00:44",
