@@ -1,19 +1,19 @@
 {
- "updated": "Sun Nov 29, 11:22 PM",
- "today": "2026-11-29",
+ "updated": "Mon Nov 30, 1:21 AM",
+ "today": "2026-11-30",
  "riders": [
   {
    "id": "i285485",
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 3.6,
-   "hours_last_week": 7.7,
+   "hours_this_week": 0.0,
+   "hours_last_week": 3.6,
    "hours_month": 31.2,
    "hours_ytd": 368.6,
    "miles_ytd": 5184,
-   "fitness": 50,
-   "form": 5,
+   "fitness": 52,
+   "form": -5,
    "eftp_watts": 292,
    "eftp_wkg": 3.62,
    "prs": [
@@ -43,12 +43,6 @@
     }
    ],
    "weeks": [
-    {
-     "week": "2026-10-05",
-     "hours": 14.8,
-     "miles": 185,
-     "rides": 5
-    },
     {
      "week": "2026-10-12",
      "hours": 6.7,
@@ -90,15 +84,15 @@
      "hours": 3.6,
      "miles": 12,
      "rides": 3
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-05",
-     "fitness": 55.8,
-     "fatigue": 66.5,
-     "form": -10.6
-    },
     {
      "date": "2026-10-06",
      "fitness": 54.5,
@@ -428,6 +422,12 @@
      "fitness": 49.6,
      "fatigue": 44.3,
      "form": 5.3
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 51.6,
+     "fatigue": 56.4,
+     "form": -4.8
     }
    ],
    "recent_rides": [
@@ -544,22 +544,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 120,
-     "load": 87
-    },
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
      "date": "2026-11-30",
      "category": "WORKOUT",
      "name": "Tempo 3×20",
@@ -672,8 +656,8 @@
    "rider": "Carmelo",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.1,
-   "hours_last_week": 0.6,
+   "hours_this_week": 0.0,
+   "hours_last_week": 0.1,
    "hours_month": 2.2,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
@@ -725,12 +709,6 @@
    ],
    "weeks": [
     {
-     "week": "2026-10-05",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
      "week": "2026-10-12",
      "hours": 0.0,
      "miles": 0,
@@ -771,6 +749,12 @@
      "hours": 0.1,
      "miles": 1,
      "rides": 1
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
@@ -893,6 +877,12 @@
      "fitness": 1.7,
      "fatigue": 3.1,
      "form": -1.4
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 1.7,
+     "fatigue": 2.7,
+     "form": -1.0
     }
    ],
    "recent_rides": [
@@ -992,12 +982,6 @@
    "prs": [],
    "weeks": [
     {
-     "week": "2026-10-05",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
      "week": "2026-10-12",
      "hours": 0.0,
      "miles": 0,
@@ -1038,15 +1022,15 @@
      "hours": 0.0,
      "miles": 0,
      "rides": 0
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-05",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-06",
      "fitness": 0.0,
@@ -1376,6 +1360,12 @@
      "fitness": 0.0,
      "fatigue": 0,
      "form": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     }
    ],
    "recent_rides": [],
@@ -1407,12 +1397,6 @@
    "eftp_wkg": null,
    "prs": [],
    "weeks": [
-    {
-     "week": "2026-10-05",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
     {
      "week": "2026-10-12",
      "hours": 0.0,
@@ -1451,6 +1435,12 @@
     },
     {
      "week": "2026-11-23",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    },
+    {
+     "week": "2026-11-30",
      "hours": 0.0,
      "miles": 0,
      "rides": 0
@@ -1492,6 +1482,12 @@
      "fitness": 0.0,
      "fatigue": 0,
      "form": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     }
    ],
    "recent_rides": [],
@@ -1512,13 +1508,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 1.9,
-   "hours_last_week": 5.0,
+   "hours_this_week": 0.0,
+   "hours_last_week": 1.9,
    "hours_month": 12.3,
    "hours_ytd": 84.2,
    "miles_ytd": 1106,
-   "fitness": 27,
-   "form": 5,
+   "fitness": 26,
+   "form": 7,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1548,12 +1544,6 @@
     }
    ],
    "weeks": [
-    {
-     "week": "2026-10-05",
-     "hours": 6.1,
-     "miles": 85,
-     "rides": 3
-    },
     {
      "week": "2026-10-12",
      "hours": 2.1,
@@ -1595,15 +1585,15 @@
      "hours": 1.9,
      "miles": 31,
      "rides": 3
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-05",
-     "fitness": 22.1,
-     "fatigue": 39.2,
-     "form": -17.1
-    },
     {
      "date": "2026-10-06",
      "fitness": 22.0,
@@ -1933,6 +1923,12 @@
      "fitness": 26.7,
      "fatigue": 21.7,
      "form": 5.0
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 26.1,
+     "fatigue": 18.8,
+     "form": 7.2
     }
    ],
    "recent_rides": [
@@ -2070,17 +2066,11 @@
    "hours_ytd": 179.6,
    "miles_ytd": 2510,
    "fitness": 5,
-   "form": -6,
+   "form": -5,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
    "weeks": [
-    {
-     "week": "2026-10-05",
-     "hours": 4.6,
-     "miles": 77,
-     "rides": 3
-    },
     {
      "week": "2026-10-12",
      "hours": 6.7,
@@ -2122,15 +2112,15 @@
      "hours": 0.0,
      "miles": 0,
      "rides": 0
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-05",
-     "fitness": 0.8,
-     "fatigue": 0.0,
-     "form": 0.8
-    },
     {
      "date": "2026-10-06",
      "fitness": 0.8,
@@ -2460,6 +2450,12 @@
      "fitness": 5.0,
      "fatigue": 11.5,
      "form": -6.5
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 4.9,
+     "fatigue": 9.9,
+     "form": -5.1
     }
    ],
    "recent_rides": [
@@ -2576,22 +2572,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 115,
-     "load": 85
-    },
-    {
      "date": "2026-11-30",
      "category": "WORKOUT",
      "name": "Mobility — 9 min",
@@ -2656,23 +2636,17 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 11.1,
-   "hours_last_week": 4.8,
+   "hours_this_week": 0.0,
+   "hours_last_week": 11.1,
    "hours_month": 19.6,
    "hours_ytd": 188.2,
    "miles_ytd": 2679,
-   "fitness": 48,
-   "form": -42,
+   "fitness": 46,
+   "form": -32,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
    "weeks": [
-    {
-     "week": "2026-10-05",
-     "hours": 5.2,
-     "miles": 74,
-     "rides": 3
-    },
     {
      "week": "2026-10-12",
      "hours": 9.2,
@@ -2714,15 +2688,15 @@
      "hours": 11.1,
      "miles": 108,
      "rides": 5
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-05",
-     "fitness": 34.2,
-     "fatigue": 30.6,
-     "form": 3.6
-    },
     {
      "date": "2026-10-06",
      "fitness": 33.4,
@@ -3052,6 +3026,12 @@
      "fitness": 47.6,
      "fatigue": 90.0,
      "form": -42.4
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 46.5,
+     "fatigue": 78.0,
+     "form": -31.6
     }
    ],
    "recent_rides": [
@@ -3167,30 +3147,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Endurance + 6 Sprints",
-     "type": "Ride",
-     "minutes": 164,
-     "load": 125
-    },
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Sweet Spot 2×20",
-     "type": "Ride",
-     "minutes": 120,
-     "load": 115
-    },
-    {
-     "date": "2026-11-29",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
     {
      "date": "2026-11-30",
      "category": "WORKOUT",
@@ -3548,36 +3504,6 @@
    "hours": 1.2,
    "miles": 18.2,
    "load": 54
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-11-16T21:34:43",
-   "date": "2026-11-16",
-   "name": "Bloomington Cycling",
-   "type": "Ride",
-   "hours": 0.3,
-   "miles": 0.0,
-   "load": 20
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-16T15:19:57",
-   "date": "2026-11-16",
-   "name": "JOIN Cycling - Sweet spot tempo",
-   "type": "VirtualRide",
-   "hours": 1.5,
-   "miles": null,
-   "load": 86
-  },
-  {
-   "rider": "Will",
-   "start": "2026-11-16T14:57:37",
-   "date": "2026-11-16",
-   "name": "MyWhoosh - Lake Lucerne Loop",
-   "type": "VirtualRide",
-   "hours": 2.0,
-   "miles": 34.7,
-   "load": 94
   }
  ]
 }
