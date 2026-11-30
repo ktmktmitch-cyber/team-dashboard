@@ -1,5 +1,5 @@
 {
- "updated": "Mon Nov 30, 2:11 PM",
+ "updated": "Mon Nov 30, 3:53 PM",
  "today": "2026-11-30",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 31.2,
    "hours_ytd": 368.6,
    "miles_ytd": 5184,
-   "fitness": 49,
-   "form": 0,
+   "fitness": 48,
+   "form": 6,
    "eftp_watts": 292,
    "eftp_wkg": 3.62,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 49.3,
-     "fatigue": 49.6,
-     "form": -0.2
+     "fitness": 48.0,
+     "fatigue": 42.0,
+     "form": 6.0
     }
    ],
    "recent_rides": [
@@ -548,40 +548,24 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 80,
-     "load": 57
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Strength — Deload A",
-     "type": "WeightTraining",
-     "minutes": 30,
-     "load": null
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
      "minutes": 90,
      "load": 65
+    },
+    {
+     "date": "2026-11-30",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
     },
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 80,
-     "load": 57
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-01",
@@ -604,8 +588,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 80,
-     "load": 57
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-03",
@@ -620,8 +604,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 80,
-     "load": 57
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-04",
@@ -652,15 +636,15 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 80,
-     "load": 57
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-06",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
+     "name": "Strength — Deload A",
+     "type": "WeightTraining",
+     "minutes": 30,
      "load": null
     }
    ],
@@ -3361,7 +3345,7 @@
    "rider": "Kyle",
    "start": "2026-11-30T13:00:44",
    "date": "2026-11-30",
-   "name": "Strength — Anatomical Adaptation A",
+   "name": "Strength",
    "type": "WeightTraining",
    "hours": 1.0,
    "miles": null,
