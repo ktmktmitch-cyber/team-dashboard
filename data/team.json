@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 7:17 AM",
+ "updated": "Tue Dec 1, 10:17 AM",
  "today": "2026-12-01",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 0.0,
    "hours_ytd": 370.1,
    "miles_ytd": 5184,
-   "fitness": 49,
-   "form": 2,
+   "fitness": 50,
+   "form": -2,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 48.8,
-     "fatigue": 46.8,
-     "form": 2.0
+     "fitness": 49.6,
+     "fatigue": 51.7,
+     "form": -2.1
     }
    ],
    "recent_rides": [
@@ -546,18 +546,18 @@
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 54
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
      "minutes": 6,
      "load": null
+    },
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
     },
     {
      "date": "2026-12-02",
@@ -572,8 +572,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 75,
-     "load": 54
+     "minutes": 70,
+     "load": 50
     },
     {
      "date": "2026-12-03",
@@ -588,8 +588,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 75,
-     "load": 54
+     "minutes": 70,
+     "load": 50
     },
     {
      "date": "2026-12-04",
@@ -618,10 +618,10 @@
     {
      "date": "2026-12-06",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Recovery Spin",
      "type": "Ride",
-     "minutes": 75,
-     "load": 54
+     "minutes": 60,
+     "load": 25
     },
     {
      "date": "2026-12-06",
@@ -629,6 +629,22 @@
      "name": "Strength — Deload A",
      "type": "WeightTraining",
      "minutes": 30,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 50
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     }
    ],
@@ -653,8 +669,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 1,
-   "form": -6,
+   "fitness": 2,
+   "form": -10,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1035,19 +1051,36 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 1.5,
-     "fatigue": 8.7,
-     "form": -7.1
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     },
     {
      "date": "2026-12-01",
-     "fitness": 1.5,
-     "fatigue": 7.5,
-     "form": -6.0
+     "fitness": 2.1,
+     "fatigue": 12.1,
+     "form": -10.0
     }
    ],
    "recent_rides": [],
-   "planned": [],
+   "planned": [
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    }
+   ],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1069,8 +1102,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 1,
-   "form": -6,
+   "fitness": 2,
+   "form": -10,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1163,19 +1196,36 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 1.5,
-     "fatigue": 8.7,
-     "form": -7.1
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     },
     {
      "date": "2026-12-01",
-     "fitness": 1.5,
-     "fatigue": 7.5,
-     "form": -6.0
+     "fitness": 2.1,
+     "fatigue": 12.0,
+     "form": -9.9
     }
    ],
    "recent_rides": [],
-   "planned": [],
+   "planned": [
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 90
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    }
+   ],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1197,8 +1247,8 @@
    "hours_month": 0.0,
    "hours_ytd": 85.1,
    "miles_ytd": 1120,
-   "fitness": 27,
-   "form": 2,
+   "fitness": 29,
+   "form": -8,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1610,9 +1660,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 27.2,
-     "fatigue": 25.3,
-     "form": 1.9
+     "fitness": 29.4,
+     "fatigue": 37.4,
+     "form": -8.1
     }
    ],
    "recent_rides": [
@@ -1727,7 +1777,24 @@
      "load": 90
     }
    ],
-   "planned": [],
+   "planned": [
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    }
+   ],
    "p5s": 726,
    "p5s_pr": true,
    "p1m": 359,
@@ -1749,8 +1816,8 @@
    "hours_month": 0.0,
    "hours_ytd": 179.6,
    "miles_ytd": 2510,
-   "fitness": 6,
-   "form": -11,
+   "fitness": 7,
+   "form": -15,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -2131,15 +2198,15 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 4.4,
-     "fatigue": 8.8,
-     "form": -4.3
+     "fitness": 2.9,
+     "fatigue": 0.1,
+     "form": 2.8
     },
     {
      "date": "2026-12-01",
-     "fitness": 5.9,
-     "fatigue": 16.5,
-     "form": -10.6
+     "fitness": 6.6,
+     "fatigue": 21.1,
+     "form": -14.6
     }
    ],
    "recent_rides": [
@@ -2272,12 +2339,28 @@
      "load": null
     },
     {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
+    },
+    {
      "date": "2026-12-02",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
      "minutes": 10,
      "load": null
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
     },
     {
      "date": "2026-12-03",
@@ -2317,8 +2400,8 @@
    "hours_month": 0.0,
    "hours_ytd": 189.7,
    "miles_ytd": 2679,
-   "fitness": 43,
-   "form": -16,
+   "fitness": 45,
+   "form": -26,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -2705,9 +2788,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 42.8,
-     "fatigue": 58.9,
-     "form": -16.1
+     "fitness": 44.9,
+     "fatigue": 71.0,
+     "form": -26.1
     }
    ],
    "recent_rides": [
@@ -2848,12 +2931,28 @@
      "load": null
     },
     {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
+    },
+    {
      "date": "2026-12-02",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
      "minutes": 10,
      "load": null
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
     },
     {
      "date": "2026-12-03",
@@ -2941,8 +3040,8 @@
    "hours_month": 0.0,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
-   "fitness": 3,
-   "form": -7,
+   "fitness": 4,
+   "form": -11,
    "eftp_watts": 179,
    "eftp_wkg": 2.32,
    "prs": [
@@ -3160,15 +3259,15 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 3.2,
-     "fatigue": 11.4,
-     "form": -8.1
+     "fitness": 1.7,
+     "fatigue": 2.7,
+     "form": -1.0
     },
     {
      "date": "2026-12-01",
-     "fitness": 3.1,
-     "fatigue": 9.8,
-     "form": -6.7
+     "fitness": 3.8,
+     "fatigue": 14.5,
+     "form": -10.7
     }
    ],
    "recent_rides": [
@@ -3239,7 +3338,24 @@
      "load": 6
     }
    ],
-   "planned": [],
+   "planned": [
+    {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "VO2max 6×4",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 91
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    }
+   ],
    "p5s": 422,
    "p5s_pr": true,
    "p1m": 303,
