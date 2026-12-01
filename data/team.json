@@ -1,5 +1,5 @@
 {
- "updated": "Mon Nov 30, 6:16 PM",
+ "updated": "Mon Nov 30, 8:45 PM",
  "today": "2026-11-30",
  "riders": [
   {
@@ -7,15 +7,15 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 0.0,
+   "hours_this_week": 1.5,
    "hours_last_week": 3.6,
-   "hours_month": 31.2,
-   "hours_ytd": 368.6,
+   "hours_month": 32.7,
+   "hours_ytd": 370.1,
    "miles_ytd": 5184,
-   "fitness": 48,
-   "form": 6,
-   "eftp_watts": 292,
-   "eftp_wkg": 3.62,
+   "fitness": 49,
+   "form": 3,
+   "eftp_watts": 290,
+   "eftp_wkg": 3.59,
    "prs": [
     {
      "rider": "Kyle",
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.0,
+     "hours": 1.5,
      "miles": 0,
-     "rides": 0
+     "rides": 1
     }
    ],
    "trend": [
@@ -425,12 +425,23 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 48.0,
-     "fatigue": 42.0,
-     "form": 6.0
+     "fitness": 48.6,
+     "fatigue": 45.7,
+     "form": 3.0
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-30T17:05:19",
+     "date": "2026-11-30",
+     "name": "Endurance",
+     "type": "VirtualRide",
+     "hours": 1.5,
+     "miles": null,
+     "avg_watts": 178,
+     "np": 181,
+     "load": 93
+    },
     {
      "start": "2026-11-26T07:29:42",
      "date": "2026-11-26",
@@ -529,17 +540,6 @@
      "avg_watts": 192,
      "np": 242,
      "load": 195
-    },
-    {
-     "start": "2026-11-15T10:19:47",
-     "date": "2026-11-15",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 0.2,
-     "miles": 3.6,
-     "avg_watts": 176,
-     "np": 196,
-     "load": 10
     }
    ],
    "planned": [
@@ -2688,13 +2688,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 1.5,
    "hours_last_week": 11.1,
-   "hours_month": 19.6,
-   "hours_ytd": 188.2,
+   "hours_month": 21.1,
+   "hours_ytd": 189.7,
    "miles_ytd": 2679,
    "fitness": 42,
-   "form": -17,
+   "form": -14,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -2743,9 +2743,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.0,
+     "hours": 1.5,
      "miles": 0,
-     "rides": 0
+     "rides": 1
     }
    ],
    "trend": [
@@ -3081,12 +3081,23 @@
     },
     {
      "date": "2026-11-30",
-     "fitness": 42.5,
-     "fatigue": 59.0,
-     "form": -16.5
+     "fitness": 41.9,
+     "fatigue": 55.6,
+     "form": -13.8
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-11-30T17:03:36",
+     "date": "2026-11-30",
+     "name": "Indoor Cycling",
+     "type": "VirtualRide",
+     "hours": 1.5,
+     "miles": null,
+     "avg_watts": 119,
+     "np": 120,
+     "load": 40
+    },
     {
      "start": "2026-11-29T13:02:16",
      "date": "2026-11-29",
@@ -3185,17 +3196,6 @@
      "avg_watts": null,
      "np": null,
      "load": 40
-    },
-    {
-     "start": "2026-11-06T17:20:18",
-     "date": "2026-11-06",
-     "name": "Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 0.5,
-     "miles": null,
-     "avg_watts": null,
-     "np": null,
-     "load": 31
     }
    ],
    "planned": [
@@ -3341,6 +3341,26 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Kyle",
+   "start": "2026-11-30T17:05:19",
+   "date": "2026-11-30",
+   "name": "Endurance",
+   "type": "VirtualRide",
+   "hours": 1.5,
+   "miles": null,
+   "load": 93
+  },
+  {
+   "rider": "Tin",
+   "start": "2026-11-30T17:03:36",
+   "date": "2026-11-30",
+   "name": "Indoor Cycling",
+   "type": "VirtualRide",
+   "hours": 1.5,
+   "miles": null,
+   "load": 40
+  },
   {
    "rider": "Will",
    "start": "2026-11-30T16:19:01",
