@@ -1,6 +1,6 @@
 {
- "updated": "Mon Nov 30, 11:03 PM",
- "today": "2026-11-30",
+ "updated": "Tue Dec 1, 1:22 AM",
+ "today": "2026-12-01",
  "riders": [
   {
    "id": "i285485",
@@ -9,11 +9,11 @@
    "hidden_strava": 20,
    "hours_this_week": 1.5,
    "hours_last_week": 3.6,
-   "hours_month": 32.7,
+   "hours_month": 0.0,
    "hours_ytd": 370.1,
    "miles_ytd": 5184,
    "fitness": 49,
-   "form": 3,
+   "form": 2,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -93,12 +93,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-06",
-     "fitness": 54.5,
-     "fatigue": 57.6,
-     "form": -3.1
-    },
     {
      "date": "2026-10-07",
      "fitness": 53.4,
@@ -428,6 +422,12 @@
      "fitness": 48.6,
      "fatigue": 45.7,
      "form": 3.0
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 48.8,
+     "fatigue": 46.8,
+     "form": 2.0
     }
    ],
    "recent_rides": [
@@ -544,22 +544,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
      "date": "2026-12-01",
      "category": "WORKOUT",
      "name": "Endurance",
@@ -660,329 +644,6 @@
    "p20m_pr": false
   },
   {
-   "id": "i793826",
-   "rider": "Carmelo",
-   "state": "ok",
-   "hidden_strava": 0,
-   "hours_this_week": 0.0,
-   "hours_last_week": 0.1,
-   "hours_month": 2.2,
-   "hours_ytd": 2.2,
-   "miles_ytd": 6,
-   "fitness": 3,
-   "form": -8,
-   "eftp_watts": 179,
-   "eftp_wkg": 2.32,
-   "prs": [
-    {
-     "rider": "Carmelo",
-     "duration": "5 s",
-     "watts": 422,
-     "wkg": 5.5,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
-    },
-    {
-     "rider": "Carmelo",
-     "duration": "1 min",
-     "watts": 303,
-     "wkg": 3.9,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
-    },
-    {
-     "rider": "Carmelo",
-     "duration": "3 min",
-     "watts": 253,
-     "wkg": 3.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
-    },
-    {
-     "rider": "Carmelo",
-     "duration": "12 min",
-     "watts": 179,
-     "wkg": 2.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
-    },
-    {
-     "rider": "Carmelo",
-     "duration": "20 min",
-     "watts": 178,
-     "wkg": 2.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
-    }
-   ],
-   "weeks": [
-    {
-     "week": "2026-10-12",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
-     "week": "2026-10-19",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
-     "week": "2026-10-26",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
-     "week": "2026-11-02",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    },
-    {
-     "week": "2026-11-09",
-     "hours": 1.4,
-     "miles": 3,
-     "rides": 3
-    },
-    {
-     "week": "2026-11-16",
-     "hours": 0.6,
-     "miles": 2,
-     "rides": 2
-    },
-    {
-     "week": "2026-11-23",
-     "hours": 0.1,
-     "miles": 1,
-     "rides": 1
-    },
-    {
-     "week": "2026-11-30",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
-    }
-   ],
-   "trend": [
-    {
-     "date": "2026-11-10",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
-    {
-     "date": "2026-11-11",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
-    {
-     "date": "2026-11-12",
-     "fitness": 0.6,
-     "fatigue": 3.9,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-13",
-     "fitness": 0.7,
-     "fatigue": 3.9,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-14",
-     "fitness": 0.7,
-     "fatigue": 3.4,
-     "form": -2.7
-    },
-    {
-     "date": "2026-11-15",
-     "fitness": 0.7,
-     "fatigue": 2.9,
-     "form": -2.2
-    },
-    {
-     "date": "2026-11-16",
-     "fitness": 1.1,
-     "fatigue": 5.2,
-     "form": -4.1
-    },
-    {
-     "date": "2026-11-17",
-     "fitness": 1.4,
-     "fatigue": 6.1,
-     "form": -4.7
-    },
-    {
-     "date": "2026-11-18",
-     "fitness": 1.4,
-     "fatigue": 5.3,
-     "form": -3.9
-    },
-    {
-     "date": "2026-11-19",
-     "fitness": 1.3,
-     "fatigue": 4.6,
-     "form": -3.3
-    },
-    {
-     "date": "2026-11-20",
-     "fitness": 1.3,
-     "fatigue": 4.0,
-     "form": -2.7
-    },
-    {
-     "date": "2026-11-21",
-     "fitness": 1.8,
-     "fatigue": 6.6,
-     "form": -4.8
-    },
-    {
-     "date": "2026-11-22",
-     "fitness": 1.8,
-     "fatigue": 5.8,
-     "form": -4.0
-    },
-    {
-     "date": "2026-11-23",
-     "fitness": 1.7,
-     "fatigue": 5.0,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-24",
-     "fitness": 1.7,
-     "fatigue": 4.3,
-     "form": -2.6
-    },
-    {
-     "date": "2026-11-25",
-     "fitness": 1.7,
-     "fatigue": 3.7,
-     "form": -2.1
-    },
-    {
-     "date": "2026-11-26",
-     "fitness": 1.6,
-     "fatigue": 3.2,
-     "form": -1.6
-    },
-    {
-     "date": "2026-11-27",
-     "fitness": 1.8,
-     "fatigue": 4.1,
-     "form": -2.3
-    },
-    {
-     "date": "2026-11-28",
-     "fitness": 1.8,
-     "fatigue": 3.6,
-     "form": -1.8
-    },
-    {
-     "date": "2026-11-29",
-     "fitness": 1.7,
-     "fatigue": 3.1,
-     "form": -1.4
-    },
-    {
-     "date": "2026-11-30",
-     "fitness": 3.2,
-     "fatigue": 11.4,
-     "form": -8.1
-    }
-   ],
-   "recent_rides": [
-    {
-     "start": "2026-11-27T13:44:25",
-     "date": "2026-11-27",
-     "name": "St Joseph County Running",
-     "type": "Run",
-     "hours": 0.1,
-     "miles": 1.1,
-     "avg_watts": null,
-     "np": null,
-     "load": 10
-    },
-    {
-     "start": "2026-11-17T19:17:12",
-     "date": "2026-11-17",
-     "name": "Bloomington Running",
-     "type": "Run",
-     "hours": 0.3,
-     "miles": 2.0,
-     "avg_watts": null,
-     "np": null,
-     "load": 12
-    },
-    {
-     "start": "2026-11-16T21:34:43",
-     "date": "2026-11-16",
-     "name": "Bloomington Cycling",
-     "type": "Ride",
-     "hours": 0.3,
-     "miles": 0.0,
-     "avg_watts": null,
-     "np": null,
-     "load": 20
-    },
-    {
-     "start": "2026-11-12T18:16:43",
-     "date": "2026-11-12",
-     "name": "Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 0.5,
-     "miles": null,
-     "avg_watts": 158,
-     "np": 194,
-     "load": 27
-    },
-    {
-     "start": "2026-11-10T18:37:19",
-     "date": "2026-11-10",
-     "name": "Bloomington Running",
-     "type": "Run",
-     "hours": 0.4,
-     "miles": 2.5,
-     "avg_watts": null,
-     "np": null,
-     "load": 16
-    },
-    {
-     "start": "2026-11-10T15:49:05",
-     "date": "2026-11-10",
-     "name": "Bloomington Cycling",
-     "type": "Ride",
-     "hours": 0.5,
-     "miles": null,
-     "avg_watts": 84,
-     "np": 86,
-     "load": 6
-    }
-   ],
-   "planned": [
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    }
-   ],
-   "p5s": 422,
-   "p5s_pr": true,
-   "p1m": 303,
-   "p1m_pr": true,
-   "p3m": 253,
-   "p3m_pr": true,
-   "p12m": 179,
-   "p12m_pr": true,
-   "p20m": 178,
-   "p20m_pr": true
-  },
-  {
    "id": "i801718",
    "rider": "Lilly",
    "state": "ok",
@@ -992,8 +653,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 2,
-   "form": -7,
+   "fitness": 1,
+   "form": -6,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1048,12 +709,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-06",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-07",
      "fitness": 0.0,
@@ -1383,19 +1038,16 @@
      "fitness": 1.5,
      "fatigue": 8.7,
      "form": -7.1
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 1.5,
+     "fatigue": 7.5,
+     "form": -6.0
     }
    ],
    "recent_rides": [],
-   "planned": [
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    }
-   ],
+   "planned": [],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1417,8 +1069,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 2,
-   "form": -7,
+   "fitness": 1,
+   "form": -6,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1514,19 +1166,16 @@
      "fitness": 1.5,
      "fatigue": 8.7,
      "form": -7.1
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 1.5,
+     "fatigue": 7.5,
+     "form": -6.0
     }
    ],
    "recent_rides": [],
-   "planned": [
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    }
-   ],
+   "planned": [],
    "p5s": null,
    "p5s_pr": false,
    "p1m": null,
@@ -1545,11 +1194,11 @@
    "hidden_strava": 0,
    "hours_this_week": 0.9,
    "hours_last_week": 1.9,
-   "hours_month": 13.2,
+   "hours_month": 0.0,
    "hours_ytd": 85.1,
    "miles_ytd": 1120,
-   "fitness": 28,
-   "form": -1,
+   "fitness": 27,
+   "form": 2,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1629,12 +1278,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-06",
-     "fitness": 22.0,
-     "fatigue": 36.1,
-     "form": -14.2
-    },
     {
      "date": "2026-10-07",
      "fitness": 21.5,
@@ -1964,6 +1607,12 @@
      "fitness": 27.9,
      "fatigue": 29.2,
      "form": -1.3
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 27.2,
+     "fatigue": 25.3,
+     "form": 1.9
     }
    ],
    "recent_rides": [
@@ -2078,16 +1727,7 @@
      "load": 90
     }
    ],
-   "planned": [
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    }
-   ],
+   "planned": [],
    "p5s": 726,
    "p5s_pr": true,
    "p1m": 359,
@@ -2109,8 +1749,8 @@
    "hours_month": 0.0,
    "hours_ytd": 179.6,
    "miles_ytd": 2510,
-   "fitness": 4,
-   "form": -4,
+   "fitness": 6,
+   "form": -11,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -2165,12 +1805,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-06",
-     "fitness": 0.8,
-     "fatigue": 0.0,
-     "form": 0.8
-    },
     {
      "date": "2026-10-07",
      "fitness": 0.7,
@@ -2500,6 +2134,12 @@
      "fitness": 4.4,
      "fatigue": 8.8,
      "form": -4.3
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 5.9,
+     "fatigue": 16.5,
+     "form": -10.6
     }
    ],
    "recent_rides": [
@@ -2616,22 +2256,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Mobility — 9 min",
-     "type": "Workout",
-     "minutes": 9,
-     "load": null
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    },
-    {
      "date": "2026-12-01",
      "category": "WORKOUT",
      "name": "Sweet Spot 2×10",
@@ -2690,11 +2314,11 @@
    "hidden_strava": 0,
    "hours_this_week": 1.5,
    "hours_last_week": 11.1,
-   "hours_month": 21.1,
+   "hours_month": 0.0,
    "hours_ytd": 189.7,
    "miles_ytd": 2679,
-   "fitness": 42,
-   "form": -14,
+   "fitness": 43,
+   "form": -16,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -2749,12 +2373,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-06",
-     "fitness": 33.4,
-     "fatigue": 26.5,
-     "form": 6.9
-    },
     {
      "date": "2026-10-07",
      "fitness": 33.2,
@@ -3084,6 +2702,12 @@
      "fitness": 41.9,
      "fatigue": 55.6,
      "form": -13.8
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 42.8,
+     "fatigue": 58.9,
+     "form": -16.1
     }
    ],
    "recent_rides": [
@@ -3200,30 +2824,6 @@
    ],
    "planned": [
     {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
-     "type": "Workout",
-     "minutes": 5,
-     "load": null
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
-     "date": "2026-11-30",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    },
-    {
      "date": "2026-12-01",
      "category": "WORKOUT",
      "name": "Mobility — 5 min",
@@ -3330,6 +2930,326 @@
    "p12m_pr": false,
    "p20m": 192,
    "p20m_pr": false
+  },
+  {
+   "id": "i793826",
+   "rider": "Carmelo",
+   "state": "ok",
+   "hidden_strava": 0,
+   "hours_this_week": 0.0,
+   "hours_last_week": 0.1,
+   "hours_month": 0.0,
+   "hours_ytd": 2.2,
+   "miles_ytd": 6,
+   "fitness": 3,
+   "form": -7,
+   "eftp_watts": 179,
+   "eftp_wkg": 2.32,
+   "prs": [
+    {
+     "rider": "Carmelo",
+     "duration": "5 s",
+     "watts": 422,
+     "wkg": 5.5,
+     "date": "2026-11-12",
+     "ride": "Indoor Cycling"
+    },
+    {
+     "rider": "Carmelo",
+     "duration": "1 min",
+     "watts": 303,
+     "wkg": 3.9,
+     "date": "2026-11-12",
+     "ride": "Indoor Cycling"
+    },
+    {
+     "rider": "Carmelo",
+     "duration": "3 min",
+     "watts": 253,
+     "wkg": 3.3,
+     "date": "2026-11-12",
+     "ride": "Indoor Cycling"
+    },
+    {
+     "rider": "Carmelo",
+     "duration": "12 min",
+     "watts": 179,
+     "wkg": 2.3,
+     "date": "2026-11-12",
+     "ride": "Indoor Cycling"
+    },
+    {
+     "rider": "Carmelo",
+     "duration": "20 min",
+     "watts": 178,
+     "wkg": 2.3,
+     "date": "2026-11-12",
+     "ride": "Indoor Cycling"
+    }
+   ],
+   "weeks": [
+    {
+     "week": "2026-10-12",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    },
+    {
+     "week": "2026-10-19",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    },
+    {
+     "week": "2026-10-26",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    },
+    {
+     "week": "2026-11-02",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    },
+    {
+     "week": "2026-11-09",
+     "hours": 1.4,
+     "miles": 3,
+     "rides": 3
+    },
+    {
+     "week": "2026-11-16",
+     "hours": 0.6,
+     "miles": 2,
+     "rides": 2
+    },
+    {
+     "week": "2026-11-23",
+     "hours": 0.1,
+     "miles": 1,
+     "rides": 1
+    },
+    {
+     "week": "2026-11-30",
+     "hours": 0.0,
+     "miles": 0,
+     "rides": 0
+    }
+   ],
+   "trend": [
+    {
+     "date": "2026-11-10",
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
+    },
+    {
+     "date": "2026-11-11",
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
+    },
+    {
+     "date": "2026-11-12",
+     "fitness": 0.6,
+     "fatigue": 3.9,
+     "form": -3.2
+    },
+    {
+     "date": "2026-11-13",
+     "fitness": 0.7,
+     "fatigue": 3.9,
+     "form": -3.2
+    },
+    {
+     "date": "2026-11-14",
+     "fitness": 0.7,
+     "fatigue": 3.4,
+     "form": -2.7
+    },
+    {
+     "date": "2026-11-15",
+     "fitness": 0.7,
+     "fatigue": 2.9,
+     "form": -2.2
+    },
+    {
+     "date": "2026-11-16",
+     "fitness": 1.1,
+     "fatigue": 5.2,
+     "form": -4.1
+    },
+    {
+     "date": "2026-11-17",
+     "fitness": 1.4,
+     "fatigue": 6.1,
+     "form": -4.7
+    },
+    {
+     "date": "2026-11-18",
+     "fitness": 1.4,
+     "fatigue": 5.3,
+     "form": -3.9
+    },
+    {
+     "date": "2026-11-19",
+     "fitness": 1.3,
+     "fatigue": 4.6,
+     "form": -3.3
+    },
+    {
+     "date": "2026-11-20",
+     "fitness": 1.3,
+     "fatigue": 4.0,
+     "form": -2.7
+    },
+    {
+     "date": "2026-11-21",
+     "fitness": 1.8,
+     "fatigue": 6.6,
+     "form": -4.8
+    },
+    {
+     "date": "2026-11-22",
+     "fitness": 1.8,
+     "fatigue": 5.8,
+     "form": -4.0
+    },
+    {
+     "date": "2026-11-23",
+     "fitness": 1.7,
+     "fatigue": 5.0,
+     "form": -3.2
+    },
+    {
+     "date": "2026-11-24",
+     "fitness": 1.7,
+     "fatigue": 4.3,
+     "form": -2.6
+    },
+    {
+     "date": "2026-11-25",
+     "fitness": 1.7,
+     "fatigue": 3.7,
+     "form": -2.1
+    },
+    {
+     "date": "2026-11-26",
+     "fitness": 1.6,
+     "fatigue": 3.2,
+     "form": -1.6
+    },
+    {
+     "date": "2026-11-27",
+     "fitness": 1.8,
+     "fatigue": 4.1,
+     "form": -2.3
+    },
+    {
+     "date": "2026-11-28",
+     "fitness": 1.8,
+     "fatigue": 3.6,
+     "form": -1.8
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 1.7,
+     "fatigue": 3.1,
+     "form": -1.4
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 3.2,
+     "fatigue": 11.4,
+     "form": -8.1
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 3.1,
+     "fatigue": 9.8,
+     "form": -6.7
+    }
+   ],
+   "recent_rides": [
+    {
+     "start": "2026-11-27T13:44:25",
+     "date": "2026-11-27",
+     "name": "St Joseph County Running",
+     "type": "Run",
+     "hours": 0.1,
+     "miles": 1.1,
+     "avg_watts": null,
+     "np": null,
+     "load": 10
+    },
+    {
+     "start": "2026-11-17T19:17:12",
+     "date": "2026-11-17",
+     "name": "Bloomington Running",
+     "type": "Run",
+     "hours": 0.3,
+     "miles": 2.0,
+     "avg_watts": null,
+     "np": null,
+     "load": 12
+    },
+    {
+     "start": "2026-11-16T21:34:43",
+     "date": "2026-11-16",
+     "name": "Bloomington Cycling",
+     "type": "Ride",
+     "hours": 0.3,
+     "miles": 0.0,
+     "avg_watts": null,
+     "np": null,
+     "load": 20
+    },
+    {
+     "start": "2026-11-12T18:16:43",
+     "date": "2026-11-12",
+     "name": "Indoor Cycling",
+     "type": "VirtualRide",
+     "hours": 0.5,
+     "miles": null,
+     "avg_watts": 158,
+     "np": 194,
+     "load": 27
+    },
+    {
+     "start": "2026-11-10T18:37:19",
+     "date": "2026-11-10",
+     "name": "Bloomington Running",
+     "type": "Run",
+     "hours": 0.4,
+     "miles": 2.5,
+     "avg_watts": null,
+     "np": null,
+     "load": 16
+    },
+    {
+     "start": "2026-11-10T15:49:05",
+     "date": "2026-11-10",
+     "name": "Bloomington Cycling",
+     "type": "Ride",
+     "hours": 0.5,
+     "miles": null,
+     "avg_watts": 84,
+     "np": 86,
+     "load": 6
+    }
+   ],
+   "planned": [],
+   "p5s": 422,
+   "p5s_pr": true,
+   "p1m": 303,
+   "p1m_pr": true,
+   "p3m": 253,
+   "p3m_pr": true,
+   "p12m": 179,
+   "p12m_pr": true,
+   "p20m": 178,
+   "p20m_pr": true
   }
  ],
  "feed": [
@@ -3592,26 +3512,6 @@
    "hours": 1.8,
    "miles": 28.6,
    "load": 52
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-11-17T19:17:12",
-   "date": "2026-11-17",
-   "name": "Bloomington Running",
-   "type": "Run",
-   "hours": 0.3,
-   "miles": 2.0,
-   "load": 12
-  },
-  {
-   "rider": "Will",
-   "start": "2026-11-17T17:10:07",
-   "date": "2026-11-17",
-   "name": "MyWhoosh - 90 Minute Endurance",
-   "type": "VirtualRide",
-   "hours": 1.2,
-   "miles": 18.2,
-   "load": 54
   }
  ]
 }
