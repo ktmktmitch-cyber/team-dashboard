@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 3:01 PM",
+ "updated": "Tue Dec 1, 4:58 PM",
  "today": "2026-12-01",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 0.0,
    "hours_ytd": 370.1,
    "miles_ytd": 5184,
-   "fitness": 49,
-   "form": 1,
+   "fitness": 48,
+   "form": 8,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 49.0,
-     "fatigue": 48.3,
-     "form": 0.8
+     "fitness": 47.5,
+     "fatigue": 39.6,
+     "form": 7.9
     }
    ],
    "recent_rides": [
@@ -556,8 +556,8 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 58,
-     "load": 65
+     "minutes": null,
+     "load": null
     },
     {
      "date": "2026-12-02",
@@ -580,8 +580,8 @@
      "category": "WORKOUT",
      "name": "6×5",
      "type": "Ride",
-     "minutes": 70,
-     "load": 67
+     "minutes": null,
+     "load": null
     },
     {
      "date": "2026-12-04",
@@ -649,6 +649,110 @@
     },
     {
      "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
+     "load": null
+    },
+    {
+     "date": "2026-12-08",
+     "category": "WORKOUT",
+     "name": "30/15s 3×15",
+     "type": "Ride",
+     "minutes": 120,
+     "load": 121
+    },
+    {
+     "date": "2026-12-08",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-10",
+     "category": "WORKOUT",
+     "name": "Over-Unders 4×12min",
+     "type": "Ride",
+     "minutes": 118,
+     "load": 121
+    },
+    {
+     "date": "2026-12-10",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 125,
+     "load": 91
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Mobility — 7 min",
+     "type": "Workout",
+     "minutes": 7,
+     "load": null
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 150,
+     "load": 110
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
+     "name": "Strength — Max Strength A",
+     "type": "WeightTraining",
+     "minutes": 50,
+     "load": null
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 125,
+     "load": 91
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Mobility — 7 min",
+     "type": "Workout",
+     "minutes": 7,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Endurance + 8 Sprints",
+     "type": "Ride",
+     "minutes": 126,
+     "load": 96
+    },
+    {
+     "date": "2026-12-14",
      "category": "WORKOUT",
      "name": "Strength — Max Strength B",
      "type": "WeightTraining",
@@ -1124,13 +1228,46 @@
    "hours_this_week": 0.0,
    "hours_last_week": 0.0,
    "hours_month": 0.0,
-   "hours_ytd": 0.0,
-   "miles_ytd": 0,
-   "fitness": 2,
+   "hours_ytd": 5.8,
+   "miles_ytd": 60,
+   "fitness": 4,
    "form": -7,
    "eftp_watts": null,
    "eftp_wkg": null,
-   "prs": [],
+   "prs": [
+    {
+     "rider": "Luke",
+     "duration": "1 min",
+     "watts": 233,
+     "wkg": 3.5,
+     "date": "2026-11-18",
+     "ride": "Bloomington Ciclismo en ruta"
+    },
+    {
+     "rider": "Luke",
+     "duration": "3 min",
+     "watts": 209,
+     "wkg": 3.2,
+     "date": "2026-11-18",
+     "ride": "Bloomington Ciclismo en ruta"
+    },
+    {
+     "rider": "Luke",
+     "duration": "12 min",
+     "watts": 199,
+     "wkg": 3.0,
+     "date": "2026-11-18",
+     "ride": "Bloomington Ciclismo en ruta"
+    },
+    {
+     "rider": "Luke",
+     "duration": "20 min",
+     "watts": 187,
+     "wkg": 2.8,
+     "date": "2026-11-18",
+     "ride": "Bloomington Ciclismo en ruta"
+    }
+   ],
    "weeks": [
     {
      "week": "2026-10-12",
@@ -1164,9 +1301,9 @@
     },
     {
      "week": "2026-11-16",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 1.9,
+     "miles": 30,
+     "rides": 1
     },
     {
      "week": "2026-11-23",
@@ -1183,55 +1320,388 @@
    ],
    "trend": [
     {
+     "date": "2026-10-07",
+     "fitness": 1.3,
+     "fatigue": 2.5,
+     "form": -1.2
+    },
+    {
+     "date": "2026-10-08",
+     "fitness": 1.2,
+     "fatigue": 2.1,
+     "form": -0.9
+    },
+    {
+     "date": "2026-10-09",
+     "fitness": 1.2,
+     "fatigue": 1.9,
+     "form": -0.6
+    },
+    {
+     "date": "2026-10-10",
+     "fitness": 1.2,
+     "fatigue": 1.6,
+     "form": -0.4
+    },
+    {
+     "date": "2026-10-11",
+     "fitness": 1.2,
+     "fatigue": 1.4,
+     "form": -0.2
+    },
+    {
+     "date": "2026-10-12",
+     "fitness": 1.1,
+     "fatigue": 1.2,
+     "form": -0.1
+    },
+    {
+     "date": "2026-10-13",
+     "fitness": 1.1,
+     "fatigue": 1.0,
+     "form": 0.1
+    },
+    {
+     "date": "2026-10-14",
+     "fitness": 1.1,
+     "fatigue": 0.9,
+     "form": 0.2
+    },
+    {
+     "date": "2026-10-15",
+     "fitness": 1.1,
+     "fatigue": 0.8,
+     "form": 0.3
+    },
+    {
+     "date": "2026-10-16",
+     "fitness": 1.0,
+     "fatigue": 0.7,
+     "form": 0.3
+    },
+    {
+     "date": "2026-10-17",
+     "fitness": 1.0,
+     "fatigue": 0.6,
+     "form": 0.4
+    },
+    {
+     "date": "2026-10-18",
+     "fitness": 1.0,
+     "fatigue": 0.5,
+     "form": 0.5
+    },
+    {
+     "date": "2026-10-19",
+     "fitness": 1.0,
+     "fatigue": 0.4,
+     "form": 0.5
+    },
+    {
+     "date": "2026-10-20",
+     "fitness": 0.9,
+     "fatigue": 0.4,
+     "form": 0.5
+    },
+    {
+     "date": "2026-10-21",
+     "fitness": 0.9,
+     "fatigue": 0.3,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-22",
+     "fitness": 0.9,
+     "fatigue": 0.3,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-23",
+     "fitness": 0.9,
+     "fatigue": 0.3,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-24",
+     "fitness": 0.8,
+     "fatigue": 0.2,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-25",
+     "fitness": 0.8,
+     "fatigue": 0.2,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-26",
+     "fitness": 0.8,
+     "fatigue": 0.2,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-27",
+     "fitness": 0.8,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-28",
+     "fitness": 0.8,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-29",
+     "fitness": 0.8,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-30",
+     "fitness": 0.7,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-10-31",
+     "fitness": 0.7,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-01",
+     "fitness": 0.7,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-02",
+     "fitness": 0.7,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-03",
+     "fitness": 0.7,
+     "fatigue": 0.1,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-04",
+     "fitness": 0.7,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-05",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-06",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-07",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-08",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-09",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-10",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-11",
+     "fitness": 0.6,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-12",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-13",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-14",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-15",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-16",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-17",
+     "fitness": 0.5,
+     "fatigue": 0.0,
+     "form": 0.5
+    },
+    {
+     "date": "2026-11-18",
+     "fitness": 3.1,
+     "fatigue": 14.8,
+     "form": -11.7
+    },
+    {
+     "date": "2026-11-19",
+     "fitness": 3.0,
+     "fatigue": 12.8,
+     "form": -9.8
+    },
+    {
+     "date": "2026-11-20",
+     "fitness": 2.9,
+     "fatigue": 11.1,
+     "form": -8.2
+    },
+    {
+     "date": "2026-11-21",
+     "fitness": 2.9,
+     "fatigue": 9.6,
+     "form": -6.8
+    },
+    {
+     "date": "2026-11-22",
+     "fitness": 2.8,
+     "fatigue": 8.3,
+     "form": -5.5
+    },
+    {
+     "date": "2026-11-23",
+     "fitness": 2.7,
+     "fatigue": 7.2,
+     "form": -4.5
+    },
+    {
      "date": "2026-11-24",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.7,
+     "fatigue": 6.3,
+     "form": -3.6
     },
     {
      "date": "2026-11-25",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.6,
+     "fatigue": 5.4,
+     "form": -2.8
     },
     {
      "date": "2026-11-26",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.5,
+     "fatigue": 4.7,
+     "form": -2.2
     },
     {
      "date": "2026-11-27",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.5,
+     "fatigue": 4.1,
+     "form": -1.6
     },
     {
      "date": "2026-11-28",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.4,
+     "fatigue": 3.5,
+     "form": -1.1
     },
     {
      "date": "2026-11-29",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.4,
+     "fatigue": 3.1,
+     "form": -0.7
     },
     {
      "date": "2026-11-30",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
+     "fitness": 2.3,
+     "fatigue": 2.7,
+     "form": -0.3
     },
     {
      "date": "2026-12-01",
-     "fitness": 1.5,
-     "fatigue": 8.7,
-     "form": -7.1
+     "fitness": 3.8,
+     "fatigue": 11.0,
+     "form": -7.2
     }
    ],
-   "recent_rides": [],
+   "recent_rides": [
+    {
+     "start": "2026-11-18T14:38:21",
+     "date": "2026-11-18",
+     "name": "Bloomington Ciclismo en ruta",
+     "type": "Ride",
+     "hours": 1.9,
+     "miles": 29.7,
+     "avg_watts": 156,
+     "np": 170,
+     "load": 111
+    },
+    {
+     "start": "2026-10-01T16:16:05",
+     "date": "2026-10-01",
+     "name": "Bloomington Ciclismo en ruta",
+     "type": "Ride",
+     "hours": 1.5,
+     "miles": null,
+     "avg_watts": null,
+     "np": null,
+     "load": 0
+    },
+    {
+     "start": "2026-09-28T13:14:58",
+     "date": "2026-09-28",
+     "name": "Bloomington Ciclismo en ruta",
+     "type": "Ride",
+     "hours": 1.0,
+     "miles": 14.8,
+     "avg_watts": null,
+     "np": null,
+     "load": 67
+    },
+    {
+     "start": "2026-08-13T15:52:00",
+     "date": "2026-08-13",
+     "name": "Champlin Ciclismo en ruta",
+     "type": "Ride",
+     "hours": 1.4,
+     "miles": 15.0,
+     "avg_watts": 106,
+     "np": 135,
+     "load": 54
+    }
+   ],
    "planned": [
     {
      "date": "2026-12-01",
@@ -1242,12 +1712,28 @@
      "load": 65
     },
     {
+     "date": "2026-12-01",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
      "date": "2026-12-02",
      "category": "WORKOUT",
      "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
     },
     {
      "date": "2026-12-03",
@@ -1258,24 +1744,64 @@
      "load": 78
     },
     {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
      "date": "2026-12-05",
      "category": "WORKOUT",
      "name": "3×12",
      "type": "Ride",
      "minutes": 71,
      "load": 63
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 45,
+     "load": 31
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 61
     }
    ],
-   "p5s": null,
+   "p5s": 323,
    "p5s_pr": false,
-   "p1m": null,
-   "p1m_pr": false,
-   "p3m": null,
-   "p3m_pr": false,
-   "p12m": null,
-   "p12m_pr": false,
-   "p20m": null,
-   "p20m_pr": false
+   "p1m": 233,
+   "p1m_pr": true,
+   "p3m": 209,
+   "p3m_pr": true,
+   "p12m": 199,
+   "p12m_pr": true,
+   "p20m": 187,
+   "p20m_pr": true
   },
   {
    "id": "i803017",
@@ -3732,6 +4258,16 @@
    "hours": 1.8,
    "miles": 28.6,
    "load": 52
+  },
+  {
+   "rider": "Luke",
+   "start": "2026-11-18T14:38:21",
+   "date": "2026-11-18",
+   "name": "Bloomington Ciclismo en ruta",
+   "type": "Ride",
+   "hours": 1.9,
+   "miles": 29.7,
+   "load": 111
   }
  ]
 }
