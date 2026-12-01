@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 12:59 PM",
+ "updated": "Tue Dec 1, 3:01 PM",
  "today": "2026-12-01",
  "riders": [
   {
@@ -13,7 +13,7 @@
    "hours_ytd": 370.1,
    "miles_ytd": 5184,
    "fitness": 49,
-   "form": 2,
+   "form": 1,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 48.7,
-     "fatigue": 46.5,
-     "form": 2.2
+     "fitness": 49.0,
+     "fatigue": 48.3,
+     "form": 0.8
     }
    ],
    "recent_rides": [
@@ -546,53 +546,21 @@
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "6×4",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 52
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
      "name": "Mobility — 7 min",
      "type": "Workout",
      "minutes": 7,
      "load": null
     },
     {
-     "date": "2026-12-02",
+     "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-02",
-     "category": "WORKOUT",
-     "name": "1h Recovery",
+     "name": "6×4",
      "type": "Ride",
-     "minutes": 60,
-     "load": 25
+     "minutes": 58,
+     "load": 65
     },
     {
-     "date": "2026-12-03",
-     "category": "WORKOUT",
-     "name": "6×5",
-     "type": "Ride",
-     "minutes": 73,
-     "load": 70
-    },
-    {
-     "date": "2026-12-03",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-04",
+     "date": "2026-12-02",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -600,12 +568,52 @@
      "load": null
     },
     {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 67
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
      "date": "2026-12-05",
      "category": "WORKOUT",
-     "name": "3×12",
+     "name": "3×(4:30 Z2-3 + 30s Z6)",
      "type": "Ride",
-     "minutes": 76,
-     "load": 61
+     "minutes": null,
+     "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×12 (Vets, Kyle, Tin)",
+     "type": "Ride",
+     "minutes": 95,
+     "load": 73
     },
     {
      "date": "2026-12-05",
@@ -1057,9 +1065,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 1.6,
-     "fatigue": 8.9,
-     "form": -7.3
+     "fitness": 1.5,
+     "fatigue": 8.7,
+     "form": -7.1
     }
    ],
    "recent_rides": [],
@@ -1069,16 +1077,32 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 67
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 78
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×12",
+     "type": "Ride",
+     "minutes": 71,
+     "load": 63
     }
    ],
    "p5s": null,
@@ -1202,9 +1226,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 1.6,
-     "fatigue": 9.1,
-     "form": -7.5
+     "fitness": 1.5,
+     "fatigue": 8.7,
+     "form": -7.1
     }
    ],
    "recent_rides": [],
@@ -1214,16 +1238,32 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 68
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 78
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×12",
+     "type": "Ride",
+     "minutes": 71,
+     "load": 63
     }
    ],
    "p5s": null,
@@ -1661,8 +1701,8 @@
     {
      "date": "2026-12-01",
      "fitness": 28.8,
-     "fatigue": 34.3,
-     "form": -5.4
+     "fatigue": 34.0,
+     "form": -5.2
     }
    ],
    "recent_rides": [
@@ -1783,16 +1823,32 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 67
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 79
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×(4:30 Z2-3 + 30s Z6)",
+     "type": "Ride",
+     "minutes": 85,
+     "load": 78
     }
    ],
    "p5s": 726,
@@ -1816,8 +1872,8 @@
    "hours_month": 0.0,
    "hours_ytd": 179.6,
    "miles_ytd": 2510,
-   "fitness": 6,
-   "form": -12,
+   "fitness": 4,
+   "form": -4,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -2204,9 +2260,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 6.0,
-     "fatigue": 17.9,
-     "form": -11.9
+     "fitness": 4.4,
+     "fatigue": 8.8,
+     "form": -4.4
     }
    ],
    "recent_rides": [
@@ -2325,45 +2381,13 @@
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "Sweet Spot 2×10",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 67
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 67
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-02",
-     "category": "WORKOUT",
-     "name": "Recovery Spin",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 25
-    },
-    {
-     "date": "2026-12-03",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
@@ -2371,12 +2395,84 @@
      "load": null
     },
     {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "1h Recovery",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
      "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 78
+    },
+    {
+     "date": "2026-12-04",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×(4:30 Z2-3 + 30s Z6)",
+     "type": "Ride",
+     "minutes": 85,
+     "load": 79
+    },
+    {
+     "date": "2026-12-06",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 55,
-     "load": 39
+     "minutes": 45,
+     "load": 31
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Tempo 2×15",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 66
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
     }
    ],
    "p5s": null,
@@ -2400,8 +2496,8 @@
    "hours_month": 0.0,
    "hours_ytd": 189.7,
    "miles_ytd": 2679,
-   "fitness": 44,
-   "form": -24,
+   "fitness": 42,
+   "form": -14,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -2788,9 +2884,9 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 44.4,
-     "fatigue": 67.9,
-     "form": -23.6
+     "fitness": 42.4,
+     "fatigue": 56.9,
+     "form": -14.5
     }
    ],
    "recent_rides": [
@@ -2917,14 +3013,6 @@
     {
      "date": "2026-12-01",
      "category": "WORKOUT",
-     "name": "Tempo 2×20",
-     "type": "Ride",
-     "minutes": 90,
-     "load": 80
-    },
-    {
-     "date": "2026-12-01",
-     "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation A",
      "type": "WeightTraining",
      "minutes": 45,
@@ -2935,8 +3023,8 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 68
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
@@ -2949,7 +3037,7 @@
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
@@ -2965,18 +3053,18 @@
     {
      "date": "2026-12-03",
      "category": "WORKOUT",
-     "name": "Sweet Spot 2×12",
-     "type": "Ride",
-     "minutes": 74,
-     "load": 68
-    },
-    {
-     "date": "2026-12-03",
-     "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
      "minutes": 45,
      "load": null
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 78
     },
     {
      "date": "2026-12-04",
@@ -2989,18 +3077,18 @@
     {
      "date": "2026-12-05",
      "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 125,
-     "load": 91
-    },
-    {
-     "date": "2026-12-05",
-     "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
      "minutes": 6,
      "load": null
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×(4:30 Z2-3 + 30s Z6)",
+     "type": "Ride",
+     "minutes": 85,
+     "load": 79
     },
     {
      "date": "2026-12-06",
@@ -3266,8 +3354,8 @@
     {
      "date": "2026-12-01",
      "fitness": 3.2,
-     "fatigue": 11.3,
-     "form": -8.0
+     "fatigue": 11.0,
+     "form": -7.8
     }
    ],
    "recent_rides": [
@@ -3344,16 +3432,32 @@
      "category": "WORKOUT",
      "name": "6×4",
      "type": "Ride",
-     "minutes": 62,
-     "load": 67
+     "minutes": 58,
+     "load": 65
     },
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "1h Recovery",
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-03",
+     "category": "WORKOUT",
+     "name": "6×5",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 78
+    },
+    {
+     "date": "2026-12-05",
+     "category": "WORKOUT",
+     "name": "3×(4:30 Z2-3 + 30s Z6)",
+     "type": "Ride",
+     "minutes": 85,
+     "load": 79
     }
    ],
    "p5s": 422,
