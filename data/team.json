@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 4:58 PM",
+ "updated": "Tue Dec 1, 6:48 PM",
  "today": "2026-12-01",
  "riders": [
   {
@@ -578,18 +578,18 @@
     {
      "date": "2026-12-03",
      "category": "WORKOUT",
-     "name": "6×5",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": null,
-     "load": null
+     "minutes": 120,
+     "load": 87
     },
     {
      "date": "2026-12-04",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 60,
-     "load": 25
+     "minutes": 120,
+     "load": 87
     },
     {
      "date": "2026-12-04",
@@ -1808,13 +1808,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.9,
+   "hours_this_week": 1.8,
    "hours_last_week": 1.9,
-   "hours_month": 0.0,
-   "hours_ytd": 85.1,
-   "miles_ytd": 1120,
+   "hours_month": 0.9,
+   "hours_ytd": 86.0,
+   "miles_ytd": 1135,
    "fitness": 29,
-   "form": -5,
+   "form": -8,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1829,10 +1829,10 @@
     {
      "rider": "Will",
      "duration": "1 min",
-     "watts": 359,
+     "watts": 363,
      "wkg": 4.7,
-     "date": "2026-11-03",
-     "ride": "Dubai Virtual Cycling"
+     "date": "2026-12-01",
+     "ride": "Bloomington Road Cycling"
     },
     {
      "rider": "Will",
@@ -1888,9 +1888,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.9,
-     "miles": 15,
-     "rides": 1
+     "hours": 1.8,
+     "miles": 30,
+     "rides": 2
     }
    ],
    "trend": [
@@ -2226,12 +2226,23 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 28.8,
-     "fatigue": 34.0,
-     "form": -5.2
+     "fitness": 29.3,
+     "fatigue": 36.9,
+     "form": -7.6
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-01T16:26:59",
+     "date": "2026-12-01",
+     "name": "Bloomington Road Cycling",
+     "type": "Ride",
+     "hours": 0.9,
+     "miles": 14.9,
+     "avg_watts": 174,
+     "np": 205,
+     "load": 87
+    },
     {
      "start": "2026-11-30T16:19:01",
      "date": "2026-11-30",
@@ -2330,17 +2341,6 @@
      "avg_watts": 156,
      "np": 180,
      "load": 134
-    },
-    {
-     "start": "2026-11-03T16:35:48",
-     "date": "2026-11-03",
-     "name": "Dubai Virtual Cycling",
-     "type": "VirtualRide",
-     "hours": 1.2,
-     "miles": 21.0,
-     "avg_watts": 131,
-     "np": 177,
-     "load": 90
     }
    ],
    "planned": [
@@ -2379,13 +2379,13 @@
    ],
    "p5s": 726,
    "p5s_pr": true,
-   "p1m": 359,
+   "p1m": 363,
    "p1m_pr": true,
    "p3m": 293,
    "p3m_pr": true,
    "p12m": 228,
    "p12m_pr": false,
-   "p20m": 190,
+   "p20m": 192,
    "p20m_pr": false
   },
   {
@@ -3999,6 +3999,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-12-01T16:26:59",
+   "date": "2026-12-01",
+   "name": "Bloomington Road Cycling",
+   "type": "Ride",
+   "hours": 0.9,
+   "miles": 14.9,
+   "load": 87
+  },
   {
    "rider": "Kyle",
    "start": "2026-11-30T17:05:19",
