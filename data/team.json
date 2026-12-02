@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 2, 2:03 PM",
+ "updated": "Wed Dec 2, 4:10 PM",
  "today": "2026-12-02",
  "riders": [
   {
@@ -7,11 +7,11 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 1.5,
+   "hours_this_week": 2.7,
    "hours_last_week": 3.6,
-   "hours_month": 0.0,
-   "hours_ytd": 370.1,
-   "miles_ytd": 5184,
+   "hours_month": 1.2,
+   "hours_ytd": 371.3,
+   "miles_ytd": 5205,
    "fitness": 48,
    "form": 4,
    "eftp_watts": 290,
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 1.5,
-     "miles": 0,
-     "rides": 1
+     "hours": 2.7,
+     "miles": 21,
+     "rides": 2
     }
    ],
    "trend": [
@@ -425,12 +425,23 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 48.2,
-     "fatigue": 44.6,
-     "form": 3.6
+     "fitness": 48.0,
+     "fatigue": 43.7,
+     "form": 4.4
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-02T14:11:18",
+     "date": "2026-12-02",
+     "name": "Tempo 2×20",
+     "type": "Ride",
+     "hours": 1.2,
+     "miles": 21.2,
+     "avg_watts": 198,
+     "np": 213,
+     "load": 70
+    },
     {
      "start": "2026-11-30T17:05:19",
      "date": "2026-11-30",
@@ -529,17 +540,6 @@
      "avg_watts": 202,
      "np": 212,
      "load": 86
-    },
-    {
-     "start": "2026-11-15T10:42:44",
-     "date": "2026-11-15",
-     "name": "Advanced Flat Repair 2",
-     "type": "Ride",
-     "hours": 3.2,
-     "miles": 62.0,
-     "avg_watts": 192,
-     "np": 242,
-     "load": 195
     }
    ],
    "planned": [
@@ -1784,13 +1784,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 1.8,
+   "hours_this_week": 3.3,
    "hours_last_week": 1.9,
-   "hours_month": 0.9,
-   "hours_ytd": 86.0,
-   "miles_ytd": 1135,
-   "fitness": 29,
-   "form": -6,
+   "hours_month": 2.4,
+   "hours_ytd": 87.5,
+   "miles_ytd": 1160,
+   "fitness": 31,
+   "form": -16,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1864,9 +1864,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 1.8,
-     "miles": 30,
-     "rides": 2
+     "hours": 3.3,
+     "miles": 55,
+     "rides": 3
     }
    ],
    "trend": [
@@ -2202,12 +2202,23 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 29.2,
-     "fatigue": 35.3,
-     "form": -6.1
+     "fitness": 31.4,
+     "fatigue": 47.8,
+     "form": -16.4
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-02T14:11:19",
+     "date": "2026-12-02",
+     "name": "Bloomington - 1h Recovery",
+     "type": "Ride",
+     "hours": 1.6,
+     "miles": 25.1,
+     "avg_watts": 146,
+     "np": 161,
+     "load": 94
+    },
     {
      "start": "2026-12-01T16:26:59",
      "date": "2026-12-01",
@@ -2306,17 +2317,6 @@
      "avg_watts": 142,
      "np": 145,
      "load": 54
-    },
-    {
-     "start": "2026-11-04T14:46:48",
-     "date": "2026-11-04",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.8,
-     "miles": 30.1,
-     "avg_watts": 156,
-     "np": 180,
-     "load": 134
     }
    ],
    "planned": [
@@ -2361,23 +2361,23 @@
    "rider": "Rishabh",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.9,
+   "hours_this_week": 2.5,
    "hours_last_week": 0.0,
-   "hours_month": 0.9,
-   "hours_ytd": 184.0,
-   "miles_ytd": 2562,
-   "fitness": 5,
-   "form": -3,
-   "eftp_watts": null,
-   "eftp_wkg": null,
+   "hours_month": 2.5,
+   "hours_ytd": 185.6,
+   "miles_ytd": 2587,
+   "fitness": 7,
+   "form": -11,
+   "eftp_watts": 174,
+   "eftp_wkg": 2.07,
    "prs": [
     {
      "rider": "Rishabh",
      "duration": "5 s",
-     "watts": 293,
-     "wkg": 3.5,
-     "date": "2026-12-01",
-     "ride": "Road Cycling"
+     "watts": 446,
+     "wkg": 5.3,
+     "date": "2026-12-02",
+     "ride": "Bloomington - 1h Recovery"
     },
     {
      "rider": "Rishabh",
@@ -2398,18 +2398,18 @@
     {
      "rider": "Rishabh",
      "duration": "12 min",
-     "watts": 161,
-     "wkg": 1.9,
-     "date": "2026-12-01",
-     "ride": "Road Cycling"
+     "watts": 174,
+     "wkg": 2.1,
+     "date": "2026-12-02",
+     "ride": "Bloomington - 1h Recovery"
     },
     {
      "rider": "Rishabh",
      "duration": "20 min",
-     "watts": 149,
-     "wkg": 1.8,
-     "date": "2026-12-01",
-     "ride": "Road Cycling"
+     "watts": 174,
+     "wkg": 2.1,
+     "date": "2026-12-02",
+     "ride": "Bloomington - 1h Recovery"
     }
    ],
    "weeks": [
@@ -2457,9 +2457,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.9,
-     "miles": 0,
-     "rides": 1
+     "hours": 2.5,
+     "miles": 25,
+     "rides": 2
     }
    ],
    "trend": [
@@ -2795,12 +2795,23 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 5.3,
-     "fatigue": 8.5,
-     "form": -3.2
+     "fitness": 7.1,
+     "fatigue": 18.3,
+     "form": -11.2
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-02T14:03:48",
+     "date": "2026-12-02",
+     "name": "Bloomington - 1h Recovery",
+     "type": "Ride",
+     "hours": 1.6,
+     "miles": 25.3,
+     "avg_watts": 154,
+     "np": 170,
+     "load": 73
+    },
     {
      "start": "2026-12-01T19:35:22",
      "date": "2026-12-01",
@@ -2899,17 +2910,6 @@
      "avg_watts": null,
      "np": null,
      "load": 73
-    },
-    {
-     "start": "2026-10-15T16:47:44",
-     "date": "2026-10-15",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.4,
-     "miles": 23.4,
-     "avg_watts": null,
-     "np": null,
-     "load": null
     }
    ],
    "planned": [
@@ -3098,15 +3098,15 @@
      "load": null
     }
    ],
-   "p5s": 293,
+   "p5s": 446,
    "p5s_pr": true,
    "p1m": 252,
    "p1m_pr": true,
    "p3m": 234,
    "p3m_pr": true,
-   "p12m": 161,
+   "p12m": 174,
    "p12m_pr": true,
-   "p20m": 149,
+   "p20m": 174,
    "p20m_pr": true
   },
   {
@@ -4230,6 +4230,36 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-12-02T14:11:19",
+   "date": "2026-12-02",
+   "name": "Bloomington - 1h Recovery",
+   "type": "Ride",
+   "hours": 1.6,
+   "miles": 25.1,
+   "load": 94
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-02T14:11:18",
+   "date": "2026-12-02",
+   "name": "Tempo 2×20",
+   "type": "Ride",
+   "hours": 1.2,
+   "miles": 21.2,
+   "load": 70
+  },
+  {
+   "rider": "Rishabh",
+   "start": "2026-12-02T14:03:48",
+   "date": "2026-12-02",
+   "name": "Bloomington - 1h Recovery",
+   "type": "Ride",
+   "hours": 1.6,
+   "miles": 25.3,
+   "load": 73
+  },
   {
    "rider": "Rishabh",
    "start": "2026-12-01T19:35:22",
