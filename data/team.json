@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 2, 2:23 AM",
+ "updated": "Wed Dec 2, 5:37 AM",
  "today": "2026-12-02",
  "riders": [
   {
@@ -3112,7 +3112,7 @@
    "hours_ytd": 189.7,
    "miles_ytd": 2679,
    "fitness": 42,
-   "form": -11,
+   "form": -10,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -3493,15 +3493,15 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 42.4,
-     "fatigue": 56.9,
-     "form": -14.5
+     "fitness": 40.9,
+     "fatigue": 48.2,
+     "form": -7.3
     },
     {
      "date": "2026-12-02",
-     "fitness": 42.0,
-     "fatigue": 52.6,
-     "form": -10.6
+     "fitness": 41.7,
+     "fatigue": 51.5,
+     "form": -9.9
     }
    ],
    "recent_rides": [
@@ -3620,9 +3620,9 @@
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
      "load": null
     },
     {
@@ -3632,6 +3632,14 @@
      "type": "Ride",
      "minutes": 60,
      "load": 25
+    },
+    {
+     "date": "2026-12-02",
+     "category": "WORKOUT",
+     "name": "Hill repeats 8×60s",
+     "type": "Run",
+     "minutes": 50,
+     "load": 48
     },
     {
      "date": "2026-12-03",
@@ -3644,7 +3652,7 @@
     {
      "date": "2026-12-03",
      "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
+     "name": "Strength — Anatomical Adaptation A",
      "type": "WeightTraining",
      "minutes": 45,
      "load": null
@@ -3684,17 +3692,169 @@
     {
      "date": "2026-12-06",
      "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 165,
+     "load": 121
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
      "name": "Long easy run",
      "type": "Run",
      "minutes": 40,
      "load": 39
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
+     "load": null
+    },
+    {
+     "date": "2026-12-08",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
      "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 3×10",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 67
+    },
+    {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Mobility — 4 min",
+     "type": "Workout",
+     "minutes": 4,
+     "load": null
+    },
+    {
+     "date": "2026-12-10",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Endurance + 6 Sprints",
+     "type": "Ride",
+     "minutes": 89,
+     "load": 69
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Tempo 3×12 min",
+     "type": "Run",
+     "minutes": 65,
+     "load": 73
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 115,
+     "load": 84
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Long easy run",
+     "type": "Run",
+     "minutes": 40,
+     "load": 39
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Tempo 2×20",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 69
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-15",
+     "category": "WORKOUT",
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
      "load": null
     }
    ],
