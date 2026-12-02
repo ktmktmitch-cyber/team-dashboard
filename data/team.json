@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 2, 11:24 AM",
+ "updated": "Wed Dec 2, 2:03 PM",
  "today": "2026-12-02",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 0.0,
    "hours_ytd": 370.1,
    "miles_ytd": 5184,
-   "fitness": 46,
-   "form": 12,
+   "fitness": 48,
+   "form": 4,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 46.4,
-     "fatigue": 34.3,
-     "form": 12.0
+     "fitness": 48.2,
+     "fatigue": 44.6,
+     "form": 3.6
     }
    ],
    "recent_rides": [
@@ -546,18 +546,18 @@
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "1h Recovery",
-     "type": "Ride",
-     "minutes": null,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
      "date": "2026-12-02",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
+     "name": "Tempo 2×20",
+     "type": "Ride",
+     "minutes": 90,
+     "load": 77
     },
     {
      "date": "2026-12-03",
@@ -580,8 +580,8 @@
      "category": "WORKOUT",
      "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 65,
-     "load": 46
+     "minutes": 100,
+     "load": 72
     },
     {
      "date": "2026-12-04",
@@ -644,8 +644,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 65,
-     "load": 46
+     "minutes": 100,
+     "load": 72
     },
     {
      "date": "2026-12-08",
