@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 9:07 PM",
+ "updated": "Tue Dec 1, 11:27 PM",
  "today": "2026-12-01",
  "riders": [
   {
@@ -2393,16 +2393,57 @@
    "rider": "Rishabh",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 0.9,
    "hours_last_week": 0.0,
-   "hours_month": 0.0,
-   "hours_ytd": 179.6,
-   "miles_ytd": 2510,
-   "fitness": 4,
-   "form": -4,
+   "hours_month": 0.9,
+   "hours_ytd": 184.0,
+   "miles_ytd": 2562,
+   "fitness": 5,
+   "form": -1,
    "eftp_watts": null,
    "eftp_wkg": null,
-   "prs": [],
+   "prs": [
+    {
+     "rider": "Rishabh",
+     "duration": "5 s",
+     "watts": 293,
+     "wkg": 3.5,
+     "date": "2026-12-01",
+     "ride": "Road Cycling"
+    },
+    {
+     "rider": "Rishabh",
+     "duration": "1 min",
+     "watts": 252,
+     "wkg": 3.0,
+     "date": "2026-12-01",
+     "ride": "Road Cycling"
+    },
+    {
+     "rider": "Rishabh",
+     "duration": "3 min",
+     "watts": 234,
+     "wkg": 2.8,
+     "date": "2026-12-01",
+     "ride": "Road Cycling"
+    },
+    {
+     "rider": "Rishabh",
+     "duration": "12 min",
+     "watts": 161,
+     "wkg": 1.9,
+     "date": "2026-12-01",
+     "ride": "Road Cycling"
+    },
+    {
+     "rider": "Rishabh",
+     "duration": "20 min",
+     "watts": 149,
+     "wkg": 1.8,
+     "date": "2026-12-01",
+     "ride": "Road Cycling"
+    }
+   ],
    "weeks": [
     {
      "week": "2026-10-12",
@@ -2418,15 +2459,15 @@
     },
     {
      "week": "2026-10-26",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 1.0,
+     "miles": 17,
+     "rides": 1
     },
     {
      "week": "2026-11-02",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 2.4,
+     "miles": 35,
+     "rides": 1
     },
     {
      "week": "2026-11-09",
@@ -2448,9 +2489,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 0.0,
+     "hours": 0.9,
      "miles": 0,
-     "rides": 0
+     "rides": 1
     }
    ],
    "trend": [
@@ -2612,186 +2653,219 @@
     },
     {
      "date": "2026-11-02",
-     "fitness": 5.7,
-     "fatigue": 6.9,
-     "form": -1.3
+     "fitness": 7.7,
+     "fatigue": 18.3,
+     "form": -10.6
     },
     {
      "date": "2026-11-03",
-     "fitness": 5.5,
-     "fatigue": 6.0,
-     "form": -0.5
+     "fitness": 7.5,
+     "fatigue": 15.8,
+     "form": -8.3
     },
     {
      "date": "2026-11-04",
-     "fitness": 5.4,
-     "fatigue": 5.2,
-     "form": 0.2
+     "fitness": 7.3,
+     "fatigue": 13.7,
+     "form": -6.4
     },
     {
      "date": "2026-11-05",
-     "fitness": 5.3,
-     "fatigue": 4.5,
-     "form": 0.8
+     "fitness": 7.1,
+     "fatigue": 11.9,
+     "form": -4.7
     },
     {
      "date": "2026-11-06",
-     "fitness": 5.2,
-     "fatigue": 3.9,
-     "form": 1.2
+     "fitness": 7.0,
+     "fatigue": 10.3,
+     "form": -3.3
     },
     {
      "date": "2026-11-07",
-     "fitness": 5.0,
-     "fatigue": 3.4,
-     "form": 1.6
+     "fitness": 6.8,
+     "fatigue": 8.9,
+     "form": -2.1
     },
     {
      "date": "2026-11-08",
-     "fitness": 4.9,
-     "fatigue": 2.9,
-     "form": 2.0
+     "fitness": 6.7,
+     "fatigue": 7.8,
+     "form": -1.1
     },
     {
      "date": "2026-11-09",
-     "fitness": 4.8,
-     "fatigue": 2.6,
-     "form": 2.2
+     "fitness": 6.5,
+     "fatigue": 6.7,
+     "form": -0.2
     },
     {
      "date": "2026-11-10",
-     "fitness": 4.7,
-     "fatigue": 2.2,
-     "form": 2.5
+     "fitness": 6.3,
+     "fatigue": 5.8,
+     "form": 0.5
     },
     {
      "date": "2026-11-11",
-     "fitness": 4.6,
-     "fatigue": 1.9,
-     "form": 2.7
+     "fitness": 6.2,
+     "fatigue": 5.0,
+     "form": 1.1
     },
     {
      "date": "2026-11-12",
-     "fitness": 4.5,
-     "fatigue": 1.7,
-     "form": 2.8
+     "fitness": 6.1,
+     "fatigue": 4.4,
+     "form": 1.7
     },
     {
      "date": "2026-11-13",
-     "fitness": 4.4,
-     "fatigue": 1.4,
-     "form": 2.9
+     "fitness": 5.9,
+     "fatigue": 3.8,
+     "form": 2.1
     },
     {
      "date": "2026-11-14",
-     "fitness": 4.3,
-     "fatigue": 1.3,
-     "form": 3.0
+     "fitness": 5.8,
+     "fatigue": 3.3,
+     "form": 2.5
     },
     {
      "date": "2026-11-15",
-     "fitness": 4.2,
-     "fatigue": 1.1,
-     "form": 3.1
+     "fitness": 5.6,
+     "fatigue": 2.9,
+     "form": 2.8
     },
     {
      "date": "2026-11-16",
-     "fitness": 4.1,
-     "fatigue": 0.9,
-     "form": 3.1
+     "fitness": 5.5,
+     "fatigue": 2.5,
+     "form": 3.0
     },
     {
      "date": "2026-11-17",
-     "fitness": 4.0,
-     "fatigue": 0.8,
+     "fitness": 5.4,
+     "fatigue": 2.1,
      "form": 3.2
     },
     {
      "date": "2026-11-18",
-     "fitness": 3.9,
-     "fatigue": 0.7,
-     "form": 3.2
+     "fitness": 5.2,
+     "fatigue": 1.9,
+     "form": 3.4
     },
     {
      "date": "2026-11-19",
-     "fitness": 3.8,
-     "fatigue": 0.6,
-     "form": 3.2
+     "fitness": 5.1,
+     "fatigue": 1.6,
+     "form": 3.5
     },
     {
      "date": "2026-11-20",
-     "fitness": 3.7,
-     "fatigue": 0.5,
-     "form": 3.2
+     "fitness": 5.0,
+     "fatigue": 1.4,
+     "form": 3.6
     },
     {
      "date": "2026-11-21",
-     "fitness": 3.6,
-     "fatigue": 0.5,
-     "form": 3.2
+     "fitness": 4.9,
+     "fatigue": 1.2,
+     "form": 3.7
     },
     {
      "date": "2026-11-22",
-     "fitness": 3.5,
-     "fatigue": 0.4,
-     "form": 3.1
+     "fitness": 4.8,
+     "fatigue": 1.0,
+     "form": 3.7
     },
     {
      "date": "2026-11-23",
-     "fitness": 3.4,
-     "fatigue": 0.3,
-     "form": 3.1
+     "fitness": 4.7,
+     "fatigue": 0.9,
+     "form": 3.7
     },
     {
      "date": "2026-11-24",
-     "fitness": 3.4,
-     "fatigue": 0.3,
-     "form": 3.1
+     "fitness": 4.5,
+     "fatigue": 0.8,
+     "form": 3.8
     },
     {
      "date": "2026-11-25",
-     "fitness": 3.3,
-     "fatigue": 0.3,
-     "form": 3.0
+     "fitness": 4.4,
+     "fatigue": 0.7,
+     "form": 3.8
     },
     {
      "date": "2026-11-26",
-     "fitness": 3.2,
-     "fatigue": 0.2,
-     "form": 3.0
+     "fitness": 4.3,
+     "fatigue": 0.6,
+     "form": 3.7
     },
     {
      "date": "2026-11-27",
-     "fitness": 3.1,
-     "fatigue": 0.2,
-     "form": 2.9
+     "fitness": 4.2,
+     "fatigue": 0.5,
+     "form": 3.7
     },
     {
      "date": "2026-11-28",
-     "fitness": 3.1,
-     "fatigue": 0.2,
-     "form": 2.9
+     "fitness": 4.1,
+     "fatigue": 0.4,
+     "form": 3.7
     },
     {
      "date": "2026-11-29",
-     "fitness": 3.0,
-     "fatigue": 0.1,
-     "form": 2.8
+     "fitness": 4.0,
+     "fatigue": 0.4,
+     "form": 3.7
     },
     {
      "date": "2026-11-30",
-     "fitness": 2.9,
-     "fatigue": 0.1,
-     "form": 2.8
+     "fitness": 3.9,
+     "fatigue": 0.3,
+     "form": 3.6
     },
     {
      "date": "2026-12-01",
-     "fitness": 4.4,
-     "fatigue": 8.8,
-     "form": -4.4
+     "fitness": 4.9,
+     "fatigue": 6.0,
+     "form": -1.2
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-01T19:35:22",
+     "date": "2026-12-01",
+     "name": "Road Cycling",
+     "type": "Ride",
+     "hours": 0.9,
+     "miles": null,
+     "avg_watts": 151,
+     "np": 171,
+     "load": 43
+    },
+    {
+     "start": "2026-11-02T13:19:17",
+     "date": "2026-11-02",
+     "name": "Bloomington Road Cycling",
+     "type": "Ride",
+     "hours": 2.4,
+     "miles": 34.7,
+     "avg_watts": null,
+     "np": null,
+     "load": 85
+    },
+    {
+     "start": "2026-10-29T16:41:37",
+     "date": "2026-10-29",
+     "name": "Bloomington Road Cycling",
+     "type": "Ride",
+     "hours": 1.0,
+     "miles": 17.4,
+     "avg_watts": null,
+     "np": null,
+     "load": null
+    },
     {
      "start": "2026-10-25T15:21:59",
      "date": "2026-10-25",
@@ -2865,39 +2939,6 @@
      "type": "Ride",
      "hours": 1.4,
      "miles": 23.4,
-     "avg_watts": null,
-     "np": null,
-     "load": null
-    },
-    {
-     "start": "2026-10-12T17:18:57",
-     "date": "2026-10-12",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.6,
-     "miles": 25.8,
-     "avg_watts": null,
-     "np": null,
-     "load": null
-    },
-    {
-     "start": "2026-10-10T15:22:25",
-     "date": "2026-10-10",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 2.4,
-     "miles": 40.3,
-     "avg_watts": null,
-     "np": null,
-     "load": null
-    },
-    {
-     "start": "2026-10-09T18:01:44",
-     "date": "2026-10-09",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.1,
-     "miles": 18.8,
      "avg_watts": null,
      "np": null,
      "load": null
@@ -3105,16 +3146,16 @@
      "load": null
     }
    ],
-   "p5s": null,
-   "p5s_pr": false,
-   "p1m": null,
-   "p1m_pr": false,
-   "p3m": null,
-   "p3m_pr": false,
-   "p12m": null,
-   "p12m_pr": false,
-   "p20m": null,
-   "p20m_pr": false
+   "p5s": 293,
+   "p5s_pr": true,
+   "p1m": 252,
+   "p1m_pr": true,
+   "p3m": 234,
+   "p3m_pr": true,
+   "p12m": 161,
+   "p12m_pr": true,
+   "p20m": 149,
+   "p20m_pr": true
   },
   {
    "id": "i793870",
@@ -4103,6 +4144,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Rishabh",
+   "start": "2026-12-01T19:35:22",
+   "date": "2026-12-01",
+   "name": "Road Cycling",
+   "type": "Ride",
+   "hours": 0.9,
+   "miles": null,
+   "load": 43
+  },
   {
    "rider": "Will",
    "start": "2026-12-01T16:26:59",
