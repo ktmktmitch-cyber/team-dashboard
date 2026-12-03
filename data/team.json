@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 2, 6:58 PM",
+ "updated": "Wed Dec 2, 9:23 PM",
  "today": "2026-12-02",
  "riders": [
   {
@@ -3887,8 +3887,8 @@
    "hours_month": 0.0,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
-   "fitness": 4,
-   "form": -9,
+   "fitness": 2,
+   "form": -3,
    "eftp_watts": 179,
    "eftp_wkg": 2.32,
    "prs": [
@@ -4112,15 +4112,15 @@
     },
     {
      "date": "2026-12-01",
-     "fitness": 3.2,
-     "fatigue": 11.0,
-     "form": -7.8
+     "fitness": 1.7,
+     "fatigue": 2.3,
+     "form": -0.7
     },
     {
      "date": "2026-12-02",
-     "fitness": 3.7,
-     "fatigue": 12.9,
-     "form": -9.2
+     "fitness": 2.2,
+     "fatigue": 5.4,
+     "form": -3.2
     }
    ],
    "recent_rides": [
