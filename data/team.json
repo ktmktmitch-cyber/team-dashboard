@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 3, 12:05 PM",
+ "updated": "Thu Dec 3, 2:06 PM",
  "today": "2026-12-03",
  "riders": [
   {
@@ -3708,10 +3708,10 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Sweet Spot 3×10",
+     "name": "Sweet Spot 2×12",
      "type": "Ride",
-     "minutes": 67,
-     "load": 61
+     "minutes": 74,
+     "load": 68
     },
     {
      "date": "2026-12-10",
