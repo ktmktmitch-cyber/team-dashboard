@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 3, 6:51 PM",
+ "updated": "Thu Dec 3, 9:19 PM",
  "today": "2026-12-03",
  "riders": [
   {
@@ -1765,8 +1765,8 @@
    "hours_month": 2.4,
    "hours_ytd": 87.5,
    "miles_ytd": 1160,
-   "fitness": 33,
-   "form": -19,
+   "fitness": 32,
+   "form": -17,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -2172,15 +2172,15 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 31.4,
-     "fatigue": 47.8,
-     "form": -16.4
+     "fitness": 30.8,
+     "fatigue": 44.5,
+     "form": -13.7
     },
     {
      "date": "2026-12-03",
-     "fitness": 32.5,
-     "fatigue": 52.0,
-     "form": -19.5
+     "fitness": 32.0,
+     "fatigue": 49.1,
+     "form": -17.2
     }
    ],
    "recent_rides": [
@@ -2334,8 +2334,8 @@
    "hours_month": 2.5,
    "hours_ytd": 185.6,
    "miles_ytd": 2587,
-   "fitness": 9,
-   "form": -17,
+   "fitness": 8,
+   "form": -15,
    "eftp_watts": 174,
    "eftp_wkg": 2.07,
    "prs": [
@@ -2757,15 +2757,15 @@
     },
     {
      "date": "2026-12-02",
-     "fitness": 7.1,
-     "fatigue": 18.3,
-     "form": -11.2
+     "fitness": 6.5,
+     "fatigue": 14.9,
+     "form": -8.5
     },
     {
      "date": "2026-12-03",
-     "fitness": 8.7,
-     "fatigue": 26.2,
-     "form": -17.5
+     "fitness": 8.1,
+     "fatigue": 23.3,
+     "form": -15.2
     }
    ],
    "recent_rides": [
