@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 4, 5:58 PM",
+ "updated": "Fri Dec 4, 6:57 PM",
  "today": "2026-12-04",
  "riders": [
   {
@@ -7,15 +7,15 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 2.7,
+   "hours_this_week": 6.3,
    "hours_last_week": 3.6,
-   "hours_month": 1.2,
-   "hours_ytd": 371.3,
-   "miles_ytd": 5205,
-   "fitness": 46,
-   "form": 13,
-   "eftp_watts": 290,
-   "eftp_wkg": 3.59,
+   "hours_month": 4.8,
+   "hours_ytd": 374.9,
+   "miles_ytd": 5262,
+   "fitness": 49,
+   "form": -2,
+   "eftp_watts": 289,
+   "eftp_wkg": 3.58,
    "prs": [
     {
      "rider": "Kyle",
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 2.7,
-     "miles": 21,
-     "rides": 2
+     "hours": 6.3,
+     "miles": 78,
+     "rides": 3
     }
    ],
    "trend": [
@@ -425,12 +425,23 @@
     },
     {
      "date": "2026-12-04",
-     "fitness": 45.8,
-     "fatigue": 32.8,
-     "form": 13.0
+     "fitness": 48.9,
+     "fatigue": 50.5,
+     "form": -1.6
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-04T12:43:00",
+     "date": "2026-12-04",
+     "name": "Banquet Ride",
+     "type": "Ride",
+     "hours": 3.6,
+     "miles": 56.9,
+     "avg_watts": 176,
+     "np": 195,
+     "load": 133
+    },
     {
      "start": "2026-12-02T14:11:18",
      "date": "2026-12-02",
@@ -529,17 +540,6 @@
      "avg_watts": 173,
      "np": 190,
      "load": 52
-    },
-    {
-     "start": "2026-11-16T15:19:57",
-     "date": "2026-11-16",
-     "name": "JOIN Cycling - Sweet spot tempo",
-     "type": "VirtualRide",
-     "hours": 1.5,
-     "miles": null,
-     "avg_watts": 202,
-     "np": 212,
-     "load": 86
     }
    ],
    "planned": [
@@ -594,26 +594,18 @@
     {
      "date": "2026-12-07",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 10,
      "load": null
-    },
-    {
-     "date": "2026-12-07",
-     "category": "WORKOUT",
-     "name": "Recovery Spin",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 25
     },
     {
      "date": "2026-12-08",
      "category": "WORKOUT",
      "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 100,
-     "load": 72
+     "minutes": 65,
+     "load": 46
     },
     {
      "date": "2026-12-08",
@@ -636,8 +628,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 100,
-     "load": 72
+     "minutes": 65,
+     "load": 46
     },
     {
      "date": "2026-12-10",
@@ -653,7 +645,7 @@
      "name": "Endurance + 8 Sprints",
      "type": "Ride",
      "minutes": 126,
-     "load": 97
+     "load": 96
     },
     {
      "date": "2026-12-11",
@@ -693,7 +685,7 @@
      "name": "30/15s 3×15",
      "type": "Ride",
      "minutes": 120,
-     "load": 130
+     "load": 121
     },
     {
      "date": "2026-12-14",
@@ -725,7 +717,7 @@
      "name": "Over-Unders 4×12min",
      "type": "Ride",
      "minutes": 118,
-     "load": 135
+     "load": 121
     },
     {
      "date": "2026-12-16",
@@ -741,7 +733,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 125,
-     "load": 90
+     "load": 91
     },
     {
      "date": "2026-12-17",
@@ -3018,13 +3010,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 2.6,
+   "hours_this_week": 6.3,
    "hours_last_week": 11.1,
-   "hours_month": 1.1,
-   "hours_ytd": 190.8,
-   "miles_ytd": 2699,
-   "fitness": 41,
-   "form": -6,
+   "hours_month": 4.8,
+   "hours_ytd": 194.4,
+   "miles_ytd": 2756,
+   "fitness": 44,
+   "form": -19,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -3073,9 +3065,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 2.6,
-     "miles": 20,
-     "rides": 3
+     "hours": 6.3,
+     "miles": 78,
+     "rides": 4
     }
    ],
    "trend": [
@@ -3405,18 +3397,29 @@
     },
     {
      "date": "2026-12-03",
-     "fitness": 42.3,
-     "fatigue": 54.3,
-     "form": -12.1
+     "fitness": 40.4,
+     "fatigue": 44.0,
+     "form": -3.5
     },
     {
      "date": "2026-12-04",
-     "fitness": 41.3,
-     "fatigue": 47.1,
-     "form": -5.8
+     "fitness": 43.9,
+     "fatigue": 63.1,
+     "form": -19.2
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-04T12:41:56",
+     "date": "2026-12-04",
+     "name": "Nashville Road Cycling",
+     "type": "Ride",
+     "hours": 3.6,
+     "miles": 57.4,
+     "avg_watts": 148,
+     "np": 166,
+     "load": 188
+    },
     {
      "start": "2026-12-03T11:05:54",
      "date": "2026-12-03",
@@ -3515,17 +3518,6 @@
      "avg_watts": null,
      "np": null,
      "load": 82
-    },
-    {
-     "start": "2026-11-19T15:06:14",
-     "date": "2026-11-19",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 3.0,
-     "miles": 42.9,
-     "avg_watts": null,
-     "np": null,
-     "load": 114
     }
    ],
    "planned": [
@@ -4123,6 +4115,26 @@
    "hours": 1.0,
    "miles": 17.5,
    "load": 58
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-04T12:43:00",
+   "date": "2026-12-04",
+   "name": "Banquet Ride",
+   "type": "Ride",
+   "hours": 3.6,
+   "miles": 56.9,
+   "load": 133
+  },
+  {
+   "rider": "Tin",
+   "start": "2026-12-04T12:41:56",
+   "date": "2026-12-04",
+   "name": "Nashville Road Cycling",
+   "type": "Ride",
+   "hours": 3.6,
+   "miles": 57.4,
+   "load": 188
   },
   {
    "rider": "Tin",
