@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 4, 2:12 PM",
+ "updated": "Fri Dec 4, 3:56 PM",
  "today": "2026-12-04",
  "riders": [
   {
@@ -1728,13 +1728,13 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 3.3,
+   "hours_this_week": 4.3,
    "hours_last_week": 1.9,
-   "hours_month": 2.4,
-   "hours_ytd": 87.5,
-   "miles_ytd": 1160,
+   "hours_month": 3.4,
+   "hours_ytd": 88.6,
+   "miles_ytd": 1178,
    "fitness": 31,
-   "form": -11,
+   "form": -10,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1808,9 +1808,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 3.3,
-     "miles": 55,
-     "rides": 3
+     "hours": 4.3,
+     "miles": 72,
+     "rides": 4
     }
    ],
    "trend": [
@@ -2140,18 +2140,29 @@
     },
     {
      "date": "2026-12-03",
-     "fitness": 32.0,
-     "fatigue": 49.1,
-     "form": -17.2
+     "fitness": 30.1,
+     "fatigue": 38.6,
+     "form": -8.5
     },
     {
      "date": "2026-12-04",
-     "fitness": 31.2,
-     "fatigue": 42.6,
-     "form": -11.4
+     "fitness": 30.7,
+     "fatigue": 41.2,
+     "form": -10.4
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-04T13:23:01",
+     "date": "2026-12-04",
+     "name": "MyWhoosh - Lake Lucerne Loop",
+     "type": "VirtualRide",
+     "hours": 1.0,
+     "miles": 17.5,
+     "avg_watts": 134,
+     "np": 157,
+     "load": 58
+    },
     {
      "start": "2026-12-02T14:11:19",
      "date": "2026-12-02",
@@ -2250,17 +2261,6 @@
      "avg_watts": 134,
      "np": 142,
      "load": 94
-    },
-    {
-     "start": "2026-11-06T19:30:37",
-     "date": "2026-11-06",
-     "name": "Dubai Virtual Cycling",
-     "type": "VirtualRide",
-     "hours": 1.1,
-     "miles": 20.1,
-     "avg_watts": 142,
-     "np": 145,
-     "load": 54
     }
    ],
    "planned": [
@@ -4114,6 +4114,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Will",
+   "start": "2026-12-04T13:23:01",
+   "date": "2026-12-04",
+   "name": "MyWhoosh - Lake Lucerne Loop",
+   "type": "VirtualRide",
+   "hours": 1.0,
+   "miles": 17.5,
+   "load": 58
+  },
   {
    "rider": "Tin",
    "start": "2026-12-03T11:05:54",
