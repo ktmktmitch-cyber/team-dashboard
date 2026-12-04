@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 4, 11:08 AM",
+ "updated": "Fri Dec 4, 1:03 PM",
  "today": "2026-12-04",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 1.2,
    "hours_ytd": 371.3,
    "miles_ytd": 5205,
-   "fitness": 50,
-   "form": -4,
+   "fitness": 46,
+   "form": 13,
    "eftp_watts": 290,
    "eftp_wkg": 3.59,
    "prs": [
@@ -419,15 +419,15 @@
     },
     {
      "date": "2026-12-03",
-     "fitness": 48.9,
-     "fatigue": 49.0,
-     "form": -0.1
+     "fitness": 46.9,
+     "fatigue": 37.8,
+     "form": 9.1
     },
     {
      "date": "2026-12-04",
-     "fitness": 49.7,
-     "fatigue": 53.7,
-     "form": -4.0
+     "fitness": 45.8,
+     "fatigue": 32.8,
+     "form": 13.0
     }
    ],
    "recent_rides": [
@@ -546,17 +546,9 @@
     {
      "date": "2026-12-04",
      "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
-     "type": "Ride",
-     "minutes": 115,
-     "load": 84
-    },
-    {
-     "date": "2026-12-04",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 6,
+     "minutes": 10,
      "load": null
     },
     {
@@ -618,10 +610,10 @@
     {
      "date": "2026-12-08",
      "category": "WORKOUT",
-     "name": "VO2max 4×4",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 118,
-     "load": 104
+     "minutes": 100,
+     "load": 72
     },
     {
      "date": "2026-12-08",
@@ -642,10 +634,10 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "30/15s 3×15",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 120,
-     "load": 121
+     "minutes": 100,
+     "load": 72
     },
     {
      "date": "2026-12-10",
@@ -658,10 +650,10 @@
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Endurance + 8 Sprints",
      "type": "Ride",
-     "minutes": 125,
-     "load": 91
+     "minutes": 126,
+     "load": 97
     },
     {
      "date": "2026-12-11",
@@ -698,10 +690,10 @@
     {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Over-Unders 4×12min",
+     "name": "30/15s 3×15",
      "type": "Ride",
-     "minutes": 118,
-     "load": 121
+     "minutes": 120,
+     "load": 130
     },
     {
      "date": "2026-12-14",
@@ -730,10 +722,10 @@
     {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Endurance + 8 Sprints",
+     "name": "Over-Unders 4×12min",
      "type": "Ride",
-     "minutes": 126,
-     "load": 96
+     "minutes": 118,
+     "load": 135
     },
     {
      "date": "2026-12-16",
@@ -741,6 +733,22 @@
      "name": "Strength — Max Strength B",
      "type": "WeightTraining",
      "minutes": 50,
+     "load": null
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 125,
+     "load": 90
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
      "load": null
     }
    ],
