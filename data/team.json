@@ -1,12 +1,12 @@
 {
- "updated": "Sat Dec 5, 1:55 PM",
+ "updated": "Sat Dec 5, 2:58 PM",
  "today": "2026-12-05",
  "riders": [
   {
    "id": "i285485",
    "rider": "Kyle",
    "state": "ok",
-   "hidden_strava": 22,
+   "hidden_strava": 20,
    "hours_this_week": 6.3,
    "hours_last_week": 3.6,
    "hours_month": 4.8,
