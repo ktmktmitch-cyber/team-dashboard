@@ -1,6 +1,6 @@
 {
- "updated": "Fri Dec 4, 11:07 PM",
- "today": "2026-12-04",
+ "updated": "Sat Dec 5, 1:03 AM",
+ "today": "2026-12-05",
  "riders": [
   {
    "id": "i285485",
@@ -13,7 +13,7 @@
    "hours_ytd": 374.9,
    "miles_ytd": 5262,
    "fitness": 49,
-   "form": -2,
+   "form": -4,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -93,12 +93,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 53.1,
-     "fatigue": 51.7,
-     "form": 1.4
-    },
     {
      "date": "2026-10-11",
      "fitness": 52.8,
@@ -428,6 +422,12 @@
      "fitness": 48.9,
      "fatigue": 50.5,
      "form": -1.6
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 49.5,
+     "fatigue": 53.5,
+     "form": -4.0
     }
    ],
    "recent_rides": [
@@ -543,14 +543,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-04",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-05",
      "category": "WORKOUT",
@@ -765,8 +757,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 0,
-   "form": 0,
+   "fitness": 1,
+   "form": -7,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -821,12 +813,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-11",
      "fitness": 0.0,
@@ -1156,6 +1142,12 @@
      "fitness": 0.0,
      "fatigue": 0,
      "form": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 1.5,
+     "fatigue": 8.4,
+     "form": -6.9
     }
    ],
    "recent_rides": [],
@@ -1190,8 +1182,8 @@
    "hours_month": 0.0,
    "hours_ytd": 5.8,
    "miles_ytd": 60,
-   "fitness": 2,
-   "form": 1,
+   "fitness": 4,
+   "form": -6,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [
@@ -1279,12 +1271,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 1.2,
-     "fatigue": 1.6,
-     "form": -0.4
-    },
     {
      "date": "2026-10-11",
      "fitness": 1.2,
@@ -1614,6 +1600,12 @@
      "fitness": 2.1,
      "fatigue": 1.5,
      "form": 0.6
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 3.5,
+     "fatigue": 9.7,
+     "form": -6.2
     }
    ],
    "recent_rides": [
@@ -1663,14 +1655,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-04",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-05",
      "category": "WORKOUT",
@@ -1725,8 +1709,8 @@
    "hours_month": 3.4,
    "hours_ytd": 88.6,
    "miles_ytd": 1178,
-   "fitness": 31,
-   "form": -10,
+   "fitness": 32,
+   "form": -14,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1798,12 +1782,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 25.0,
-     "fatigue": 48.8,
-     "form": -23.8
-    },
     {
      "date": "2026-10-11",
      "fitness": 24.4,
@@ -2133,6 +2111,12 @@
      "fitness": 30.7,
      "fatigue": 41.2,
      "form": -10.4
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 31.9,
+     "fatigue": 46.1,
+     "form": -14.2
     }
    ],
    "recent_rides": [
@@ -2278,8 +2262,8 @@
    "hours_month": 2.5,
    "hours_ytd": 185.6,
    "miles_ytd": 2587,
-   "fitness": 6,
-   "form": -5,
+   "fitness": 8,
+   "form": -12,
    "eftp_watts": 174,
    "eftp_wkg": 2.07,
    "prs": [
@@ -2375,12 +2359,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 0.7,
-     "fatigue": 0.0,
-     "form": 0.7
-    },
     {
      "date": "2026-10-11",
      "fitness": 0.7,
@@ -2710,6 +2688,12 @@
      "fitness": 6.2,
      "fatigue": 11.2,
      "form": -5.1
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 7.9,
+     "fatigue": 20.2,
+     "form": -12.4
     }
    ],
    "recent_rides": [
@@ -2825,14 +2809,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-04",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-05",
      "category": "WORKOUT",
@@ -3007,8 +2983,8 @@
    "hours_month": 4.8,
    "hours_ytd": 194.4,
    "miles_ytd": 2756,
-   "fitness": 44,
-   "form": -19,
+   "fitness": 45,
+   "form": -21,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [],
@@ -3063,12 +3039,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-10",
-     "fitness": 32.6,
-     "fatigue": 24.9,
-     "form": 7.8
-    },
     {
      "date": "2026-10-11",
      "fitness": 35.6,
@@ -3398,6 +3368,12 @@
      "fitness": 43.9,
      "fatigue": 63.1,
      "form": -19.2
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 44.7,
+     "fatigue": 65.2,
+     "form": -20.5
     }
    ],
    "recent_rides": [
@@ -3513,14 +3489,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-04",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-05",
      "category": "WORKOUT",
@@ -3775,8 +3743,8 @@
    "hours_month": 0.0,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
-   "fitness": 2,
-   "form": 0,
+   "fitness": 3,
+   "form": -8,
    "eftp_watts": 179,
    "eftp_wkg": 2.32,
    "prs": [
@@ -4021,6 +3989,12 @@
      "fitness": 1.5,
      "fatigue": 1.5,
      "form": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 3.4,
+     "fatigue": 11.8,
+     "form": -8.5
     }
    ],
    "recent_rides": [
@@ -4383,36 +4357,6 @@
    "hours": 1.0,
    "miles": null,
    "load": 33
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-21T13:27:12",
-   "date": "2026-11-21",
-   "name": "Cambridge Road Cycling",
-   "type": "Ride",
-   "hours": 2.4,
-   "miles": 37.0,
-   "load": 48
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-11-21T13:21:53",
-   "date": "2026-11-21",
-   "name": "Mameyes II Hiking",
-   "type": "Hike",
-   "hours": 0.7,
-   "miles": 2.2,
-   "load": 10
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-11-21T10:27:36",
-   "date": "2026-11-21",
-   "name": "Mameyes II Hiking",
-   "type": "Hike",
-   "hours": 1.4,
-   "miles": 2.5,
-   "load": 14
   }
  ]
 }
