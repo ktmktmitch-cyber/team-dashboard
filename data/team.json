@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 5, 9:15 AM",
+ "updated": "Sat Dec 5, 10:51 AM",
  "today": "2026-12-05",
  "riders": [
   {
@@ -570,39 +570,47 @@
     {
      "date": "2026-12-06",
      "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-06",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
      "minutes": 150,
      "load": 110
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-08",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-08",
      "category": "WORKOUT",
      "name": "Strength — Max Strength A",
-     "type": "WeightTraining",
-     "minutes": 50,
-     "load": null
-    },
-    {
-     "date": "2026-12-07",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 46
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -618,10 +626,10 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 65,
-     "load": 46
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-10",
@@ -634,17 +642,17 @@
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
-     "name": "Endurance + 8 Sprints",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 126,
-     "load": 96
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
-     "name": "Mobility — 7 min",
-     "type": "Workout",
-     "minutes": 7,
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
@@ -733,6 +741,22 @@
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-18",
+     "category": "WORKOUT",
+     "name": "Endurance + 8 Sprints",
+     "type": "Ride",
+     "minutes": 126,
+     "load": 97
+    },
+    {
+     "date": "2026-12-18",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     }
    ],
