@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 5, 4:52 PM",
+ "updated": "Sat Dec 5, 5:49 PM",
  "today": "2026-12-05",
  "riders": [
   {
@@ -7,13 +7,13 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 6.3,
+   "hours_this_week": 9.1,
    "hours_last_week": 3.6,
-   "hours_month": 4.8,
-   "hours_ytd": 374.9,
-   "miles_ytd": 5262,
+   "hours_month": 7.6,
+   "hours_ytd": 377.7,
+   "miles_ytd": 5307,
    "fitness": 51,
-   "form": -9,
+   "form": -11,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 6.3,
-     "miles": 78,
-     "rides": 3
+     "hours": 9.1,
+     "miles": 124,
+     "rides": 4
     }
    ],
    "trend": [
@@ -425,12 +425,23 @@
     },
     {
      "date": "2026-12-05",
-     "fitness": 50.6,
-     "fatigue": 59.9,
-     "form": -9.3
+     "fitness": 51.0,
+     "fatigue": 62.2,
+     "form": -11.1
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-05T13:16:48",
+     "date": "2026-12-05",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "hours": 2.8,
+     "miles": 45.8,
+     "avg_watts": 186,
+     "np": 216,
+     "load": 138
+    },
     {
      "start": "2026-12-04T12:43:00",
      "date": "2026-12-04",
@@ -529,17 +540,6 @@
      "avg_watts": 215,
      "np": 251,
      "load": 59
-    },
-    {
-     "start": "2026-11-18T14:40:31",
-     "date": "2026-11-18",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.8,
-     "miles": 28.6,
-     "avg_watts": 173,
-     "np": 190,
-     "load": 52
     }
    ],
    "planned": [
@@ -1720,16 +1720,24 @@
    "rider": "Will",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 4.3,
+   "hours_this_week": 7.1,
    "hours_last_week": 1.9,
-   "hours_month": 3.4,
-   "hours_ytd": 88.6,
-   "miles_ytd": 1178,
-   "fitness": 32,
-   "form": -14,
+   "hours_month": 6.2,
+   "hours_ytd": 91.3,
+   "miles_ytd": 1224,
+   "fitness": 36,
+   "form": -34,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
+    {
+     "rider": "Will",
+     "duration": "5 s",
+     "watts": 727,
+     "wkg": 9.4,
+     "date": "2026-12-05",
+     "ride": "Williamson County Road Cycling"
+    },
     {
      "rider": "Will",
      "duration": "1 min",
@@ -1792,9 +1800,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 4.3,
-     "miles": 72,
-     "rides": 4
+     "hours": 7.1,
+     "miles": 118,
+     "rides": 5
     }
    ],
    "trend": [
@@ -2130,12 +2138,23 @@
     },
     {
      "date": "2026-12-05",
-     "fitness": 31.9,
-     "fatigue": 46.1,
-     "form": -14.2
+     "fitness": 36.2,
+     "fatigue": 70.4,
+     "form": -34.3
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-05T13:16:55",
+     "date": "2026-12-05",
+     "name": "Williamson County Road Cycling",
+     "type": "Ride",
+     "hours": 2.7,
+     "miles": 45.9,
+     "avg_watts": 145,
+     "np": 169,
+     "load": 183
+    },
     {
      "start": "2026-12-04T13:23:01",
      "date": "2026-12-04",
@@ -2234,17 +2253,6 @@
      "avg_watts": 131,
      "np": 139,
      "load": 54
-    },
-    {
-     "start": "2026-11-16T14:57:37",
-     "date": "2026-11-16",
-     "name": "MyWhoosh - Lake Lucerne Loop",
-     "type": "VirtualRide",
-     "hours": 2.0,
-     "miles": 34.7,
-     "avg_watts": 134,
-     "np": 142,
-     "load": 94
     }
    ],
    "planned": [
@@ -2425,8 +2433,8 @@
      "load": null
     }
    ],
-   "p5s": 697,
-   "p5s_pr": false,
+   "p5s": 727,
+   "p5s_pr": true,
    "p1m": 363,
    "p1m_pr": true,
    "p3m": 293,
@@ -3162,16 +3170,25 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 6.3,
+   "hours_this_week": 9.0,
    "hours_last_week": 11.1,
-   "hours_month": 4.8,
-   "hours_ytd": 194.4,
-   "miles_ytd": 2756,
-   "fitness": 45,
-   "form": -21,
+   "hours_month": 7.5,
+   "hours_ytd": 197.2,
+   "miles_ytd": 2802,
+   "fitness": 49,
+   "form": -38,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
-   "prs": [],
+   "prs": [
+    {
+     "rider": "Tin",
+     "duration": "5 s",
+     "watts": 894,
+     "wkg": 13.1,
+     "date": "2026-12-05",
+     "ride": "Williamson County Road Cycling"
+    }
+   ],
    "weeks": [
     {
      "week": "2026-10-12",
@@ -3217,9 +3234,9 @@
     },
     {
      "week": "2026-11-30",
-     "hours": 6.3,
-     "miles": 78,
-     "rides": 4
+     "hours": 9.0,
+     "miles": 123,
+     "rides": 5
     }
    ],
    "trend": [
@@ -3555,12 +3572,23 @@
     },
     {
      "date": "2026-12-05",
-     "fitness": 44.7,
-     "fatigue": 65.2,
-     "form": -20.5
+     "fitness": 48.5,
+     "fatigue": 86.7,
+     "form": -38.2
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-05T13:16:58",
+     "date": "2026-12-05",
+     "name": "Williamson County Road Cycling",
+     "type": "Ride",
+     "hours": 2.8,
+     "miles": 45.9,
+     "avg_watts": 142,
+     "np": 176,
+     "load": 161
+    },
     {
      "start": "2026-12-04T12:41:56",
      "date": "2026-12-04",
@@ -3659,17 +3687,6 @@
      "avg_watts": 128,
      "np": 133,
      "load": 33
-    },
-    {
-     "start": "2026-11-20T14:57:55",
-     "date": "2026-11-20",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 1.8,
-     "miles": 29.3,
-     "avg_watts": null,
-     "np": null,
-     "load": 82
     }
    ],
    "planned": [
@@ -3906,11 +3923,11 @@
      "load": null
     }
    ],
-   "p5s": 729,
-   "p5s_pr": false,
-   "p1m": 412,
+   "p5s": 894,
+   "p5s_pr": true,
+   "p1m": 471,
    "p1m_pr": false,
-   "p3m": 284,
+   "p3m": 291,
    "p3m_pr": false,
    "p12m": 198,
    "p12m_pr": false,
@@ -4272,6 +4289,36 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Tin",
+   "start": "2026-12-05T13:16:58",
+   "date": "2026-12-05",
+   "name": "Williamson County Road Cycling",
+   "type": "Ride",
+   "hours": 2.8,
+   "miles": 45.9,
+   "load": 161
+  },
+  {
+   "rider": "Will",
+   "start": "2026-12-05T13:16:55",
+   "date": "2026-12-05",
+   "name": "Williamson County Road Cycling",
+   "type": "Ride",
+   "hours": 2.7,
+   "miles": 45.9,
+   "load": 183
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-05T13:16:48",
+   "date": "2026-12-05",
+   "name": "Long Endurance",
+   "type": "Ride",
+   "hours": 2.8,
+   "miles": 45.8,
+   "load": 138
+  },
   {
    "rider": "Will",
    "start": "2026-12-04T13:23:01",
