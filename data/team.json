@@ -1,12 +1,12 @@
 {
- "updated": "Fri Dec 4, 10:02 PM",
+ "updated": "Fri Dec 4, 11:07 PM",
  "today": "2026-12-04",
  "riders": [
   {
    "id": "i285485",
    "rider": "Kyle",
    "state": "ok",
-   "hidden_strava": 20,
+   "hidden_strava": 22,
    "hours_this_week": 6.3,
    "hours_last_week": 3.6,
    "hours_month": 4.8,
@@ -765,8 +765,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 2,
-   "form": -7,
+   "fitness": 0,
+   "form": 0,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1147,15 +1147,15 @@
     },
     {
      "date": "2026-12-03",
-     "fitness": 1.8,
-     "fatigue": 10.4,
-     "form": -8.5
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     },
     {
      "date": "2026-12-04",
-     "fitness": 1.8,
-     "fatigue": 9.0,
-     "form": -7.2
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     }
    ],
    "recent_rides": [],
@@ -1190,8 +1190,8 @@
    "hours_month": 0.0,
    "hours_ytd": 5.8,
    "miles_ytd": 60,
-   "fitness": 4,
-   "form": -7,
+   "fitness": 2,
+   "form": 1,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [
@@ -1605,15 +1605,15 @@
     },
     {
      "date": "2026-12-03",
-     "fitness": 4.0,
-     "fatigue": 12.1,
-     "form": -8.1
+     "fitness": 2.2,
+     "fatigue": 1.7,
+     "form": 0.4
     },
     {
      "date": "2026-12-04",
-     "fitness": 3.9,
-     "fatigue": 10.5,
-     "form": -6.6
+     "fitness": 2.1,
+     "fatigue": 1.5,
+     "form": 0.6
     }
    ],
    "recent_rides": [
