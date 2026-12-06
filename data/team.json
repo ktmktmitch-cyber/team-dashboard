@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 6, 5:51 PM",
+ "updated": "Sun Dec 6, 6:49 PM",
  "today": "2026-12-06",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 7.6,
    "hours_ytd": 377.7,
    "miles_ytd": 5307,
-   "fitness": 52,
-   "form": -14,
+   "fitness": 50,
+   "form": -4,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-06",
-     "fitness": 51.9,
-     "fatigue": 65.5,
-     "form": -13.6
+     "fitness": 49.8,
+     "fatigue": 53.9,
+     "form": -4.1
     }
    ],
    "recent_rides": [
@@ -546,49 +546,41 @@
     {
      "date": "2026-12-06",
      "category": "WORKOUT",
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Endurance + 6 Sprints",
+     "type": "Ride",
+     "minutes": 104,
+     "load": 79
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
      "load": null
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-08",
      "category": "WORKOUT",
-     "name": "Endurance + 6 Sprints",
+     "name": "VO2max 5×3",
      "type": "Ride",
-     "minutes": 114,
-     "load": 87
+     "minutes": 75,
+     "load": 83
     },
     {
-     "date": "2026-12-07",
-     "category": "WORKOUT",
-     "name": "VO2max 4×4",
-     "type": "Ride",
-     "minutes": 148,
-     "load": 143
-    },
-    {
-     "date": "2026-12-07",
+     "date": "2026-12-08",
      "category": "WORKOUT",
      "name": "Strength — Max Strength A",
      "type": "WeightTraining",
      "minutes": 50,
-     "load": null
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Recovery Spin",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 25
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
      "load": null
     },
     {
@@ -602,10 +594,10 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Threshold 4×10",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 115,
-     "load": 122
+     "minutes": 105,
+     "load": 76
     },
     {
      "date": "2026-12-10",
@@ -618,10 +610,10 @@
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 25
+     "minutes": 105,
+     "load": 76
     },
     {
      "date": "2026-12-11",
