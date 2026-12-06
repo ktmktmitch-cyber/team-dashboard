@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 6, 11:53 AM",
+ "updated": "Sun Dec 6, 12:51 PM",
  "today": "2026-12-06",
  "riders": [
   {
@@ -669,7 +669,7 @@
      "name": "30/15s 3×15",
      "type": "Ride",
      "minutes": 120,
-     "load": 130
+     "load": 121
     },
     {
      "date": "2026-12-15",
@@ -701,7 +701,7 @@
      "name": "Over-Unders 4×12min",
      "type": "Ride",
      "minutes": 118,
-     "load": 135
+     "load": 121
     },
     {
      "date": "2026-12-17",
