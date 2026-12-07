@@ -1,5 +1,5 @@
 {
- "updated": "Mon Dec 7, 3:59 PM",
+ "updated": "Mon Dec 7, 5:04 PM",
  "today": "2026-12-07",
  "riders": [
   {
@@ -546,9 +546,9 @@
     {
      "date": "2026-12-07",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
+     "name": "Strength — Max Strength A",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
@@ -562,17 +562,9 @@
     {
      "date": "2026-12-08",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
-     "type": "WeightTraining",
-     "minutes": 50,
-     "load": null
-    },
-    {
-     "date": "2026-12-09",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 6,
      "load": null
     },
     {
@@ -581,6 +573,14 @@
      "name": "1h Endurance",
      "type": "Ride",
      "minutes": null,
+     "load": null
+    },
+    {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
      "load": null
     },
     {
@@ -642,10 +642,10 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Long Endurance",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 150,
-     "load": 110
+     "minutes": 45,
+     "load": 31
     },
     {
      "date": "2026-12-14",
@@ -658,9 +658,9 @@
     {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
-     "type": "WeightTraining",
-     "minutes": 50,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
@@ -714,9 +714,9 @@
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
+     "name": "Strength — Max Strength A",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
@@ -3962,56 +3962,56 @@
    "id": "i793826",
    "rider": "Carmelo",
    "state": "ok",
-   "hidden_strava": 0,
+   "hidden_strava": 40,
    "hours_this_week": 0.0,
    "hours_last_week": 0.0,
    "hours_month": 0.0,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
-   "fitness": 1,
+   "fitness": 12,
    "form": 0,
-   "eftp_watts": 179,
-   "eftp_wkg": 2.32,
+   "eftp_watts": 200,
+   "eftp_wkg": 2.59,
    "prs": [
     {
      "rider": "Carmelo",
      "duration": "5 s",
-     "watts": 422,
-     "wkg": 5.5,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
+     "watts": 833,
+     "wkg": 10.8,
+     "date": "2026-11-03",
+     "ride": "Peloton - 20 min Just Ride"
     },
     {
      "rider": "Carmelo",
      "duration": "1 min",
-     "watts": 303,
-     "wkg": 3.9,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
+     "watts": 355,
+     "wkg": 4.6,
+     "date": "2026-11-03",
+     "ride": "Peloton - 20 min Just Ride"
     },
     {
      "rider": "Carmelo",
      "duration": "3 min",
-     "watts": 253,
-     "wkg": 3.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
+     "watts": 319,
+     "wkg": 4.1,
+     "date": "2026-11-03",
+     "ride": "Peloton - 20 min Just Ride"
     },
     {
      "rider": "Carmelo",
      "duration": "12 min",
-     "watts": 179,
-     "wkg": 2.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
+     "watts": 223,
+     "wkg": 2.9,
+     "date": "2026-11-03",
+     "ride": "Peloton - 24 min Just Ride"
     },
     {
      "rider": "Carmelo",
      "duration": "20 min",
-     "watts": 178,
-     "wkg": 2.3,
-     "date": "2026-11-12",
-     "ride": "Indoor Cycling"
+     "watts": 193,
+     "wkg": 2.5,
+     "date": "2026-12-06",
+     "ride": "Peloton - 45 min Just Ride"
     }
    ],
    "weeks": [
@@ -4066,179 +4066,347 @@
    ],
    "trend": [
     {
-     "date": "2026-11-10",
+     "date": "2026-10-13",
      "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
-    {
-     "date": "2026-11-11",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
-    {
-     "date": "2026-11-12",
-     "fitness": 0.6,
-     "fatigue": 3.9,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-13",
-     "fitness": 0.7,
-     "fatigue": 3.9,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-14",
-     "fitness": 0.7,
-     "fatigue": 3.4,
-     "form": -2.7
-    },
-    {
-     "date": "2026-11-15",
-     "fitness": 0.7,
-     "fatigue": 2.9,
-     "form": -2.2
-    },
-    {
-     "date": "2026-11-16",
-     "fitness": 1.1,
-     "fatigue": 5.2,
-     "form": -4.1
-    },
-    {
-     "date": "2026-11-17",
-     "fitness": 1.4,
-     "fatigue": 6.1,
-     "form": -4.7
-    },
-    {
-     "date": "2026-11-18",
-     "fitness": 1.4,
-     "fatigue": 5.3,
-     "form": -3.9
-    },
-    {
-     "date": "2026-11-19",
-     "fitness": 1.3,
-     "fatigue": 4.6,
-     "form": -3.3
-    },
-    {
-     "date": "2026-11-20",
-     "fitness": 1.3,
-     "fatigue": 4.0,
-     "form": -2.7
-    },
-    {
-     "date": "2026-11-21",
-     "fitness": 1.8,
-     "fatigue": 6.6,
-     "form": -4.8
-    },
-    {
-     "date": "2026-11-22",
-     "fitness": 1.8,
-     "fatigue": 5.8,
-     "form": -4.0
-    },
-    {
-     "date": "2026-11-23",
-     "fitness": 1.7,
-     "fatigue": 5.0,
-     "form": -3.2
-    },
-    {
-     "date": "2026-11-24",
-     "fitness": 1.7,
-     "fatigue": 4.3,
-     "form": -2.6
-    },
-    {
-     "date": "2026-11-25",
-     "fitness": 1.7,
-     "fatigue": 3.7,
-     "form": -2.1
-    },
-    {
-     "date": "2026-11-26",
-     "fitness": 1.6,
-     "fatigue": 3.2,
-     "form": -1.6
-    },
-    {
-     "date": "2026-11-27",
-     "fitness": 1.8,
-     "fatigue": 4.1,
-     "form": -2.3
-    },
-    {
-     "date": "2026-11-28",
-     "fitness": 1.8,
-     "fatigue": 3.6,
-     "form": -1.8
-    },
-    {
-     "date": "2026-11-29",
-     "fitness": 1.7,
-     "fatigue": 3.1,
-     "form": -1.4
-    },
-    {
-     "date": "2026-11-30",
-     "fitness": 1.7,
-     "fatigue": 2.7,
-     "form": -1.0
-    },
-    {
-     "date": "2026-12-01",
-     "fitness": 1.7,
-     "fatigue": 2.3,
-     "form": -0.7
-    },
-    {
-     "date": "2026-12-02",
-     "fitness": 1.6,
-     "fatigue": 2.0,
-     "form": -0.4
-    },
-    {
-     "date": "2026-12-03",
-     "fitness": 1.6,
-     "fatigue": 1.8,
+     "fatigue": 0.3,
      "form": -0.2
     },
     {
-     "date": "2026-12-04",
-     "fitness": 1.5,
-     "fatigue": 1.5,
-     "form": 0.0
+     "date": "2026-10-14",
+     "fitness": 0.0,
+     "fatigue": 2.5,
+     "form": -2.4
     },
     {
-     "date": "2026-12-05",
-     "fitness": 1.5,
-     "fatigue": 1.3,
+     "date": "2026-10-15",
+     "fitness": 0.0,
+     "fatigue": 2.2,
+     "form": -2.1
+    },
+    {
+     "date": "2026-10-16",
+     "fitness": 2.8,
+     "fatigue": 17.6,
+     "form": -14.8
+    },
+    {
+     "date": "2026-10-17",
+     "fitness": 2.8,
+     "fatigue": 15.2,
+     "form": -12.5
+    },
+    {
+     "date": "2026-10-18",
+     "fitness": 2.8,
+     "fatigue": 14.0,
+     "form": -11.2
+    },
+    {
+     "date": "2026-10-19",
+     "fitness": 2.9,
+     "fatigue": 12.9,
+     "form": -10.0
+    },
+    {
+     "date": "2026-10-20",
+     "fitness": 5.5,
+     "fatigue": 26.4,
+     "form": -20.9
+    },
+    {
+     "date": "2026-10-21",
+     "fitness": 5.6,
+     "fatigue": 24.1,
+     "form": -18.5
+    },
+    {
+     "date": "2026-10-22",
+     "fitness": 5.5,
+     "fatigue": 20.9,
+     "form": -15.4
+    },
+    {
+     "date": "2026-10-23",
+     "fitness": 6.2,
+     "fatigue": 22.8,
+     "form": -16.6
+    },
+    {
+     "date": "2026-10-24",
+     "fitness": 6.0,
+     "fatigue": 21.2,
+     "form": -15.2
+    },
+    {
+     "date": "2026-10-25",
+     "fitness": 8.0,
+     "fatigue": 30.4,
+     "form": -22.4
+    },
+    {
+     "date": "2026-10-26",
+     "fitness": 8.3,
+     "fatigue": 29.0,
+     "form": -20.7
+    },
+    {
+     "date": "2026-10-27",
+     "fitness": 8.2,
+     "fatigue": 26.6,
+     "form": -18.3
+    },
+    {
+     "date": "2026-10-28",
+     "fitness": 8.3,
+     "fatigue": 24.4,
+     "form": -16.1
+    },
+    {
+     "date": "2026-10-29",
+     "fitness": 9.0,
+     "fatigue": 26.3,
+     "form": -17.3
+    },
+    {
+     "date": "2026-10-30",
+     "fitness": 8.8,
+     "fatigue": 22.8,
+     "form": -14.0
+    },
+    {
+     "date": "2026-10-31",
+     "fitness": 8.6,
+     "fatigue": 19.8,
+     "form": -11.2
+    },
+    {
+     "date": "2026-11-01",
+     "fitness": 9.1,
+     "fatigue": 21.0,
+     "form": -11.9
+    },
+    {
+     "date": "2026-11-02",
+     "fitness": 8.9,
+     "fatigue": 20.1,
+     "form": -11.2
+    },
+    {
+     "date": "2026-11-03",
+     "fitness": 10.0,
+     "fatigue": 30.8,
+     "form": -20.9
+    },
+    {
+     "date": "2026-11-04",
+     "fitness": 9.7,
+     "fatigue": 26.7,
+     "form": -17.0
+    },
+    {
+     "date": "2026-11-05",
+     "fitness": 10.9,
+     "fatigue": 31.0,
+     "form": -20.1
+    },
+    {
+     "date": "2026-11-06",
+     "fitness": 10.6,
+     "fatigue": 26.9,
+     "form": -16.3
+    },
+    {
+     "date": "2026-11-07",
+     "fitness": 15.8,
+     "fatigue": 53.9,
+     "form": -38.1
+    },
+    {
+     "date": "2026-11-08",
+     "fitness": 15.4,
+     "fatigue": 46.8,
+     "form": -31.3
+    },
+    {
+     "date": "2026-11-09",
+     "fitness": 15.1,
+     "fatigue": 40.9,
+     "form": -25.8
+    },
+    {
+     "date": "2026-11-10",
+     "fitness": 15.3,
+     "fatigue": 38.4,
+     "form": -23.1
+    },
+    {
+     "date": "2026-11-11",
+     "fitness": 14.9,
+     "fatigue": 33.3,
+     "form": -18.4
+    },
+    {
+     "date": "2026-11-12",
+     "fitness": 15.2,
+     "fatigue": 32.7,
+     "form": -17.5
+    },
+    {
+     "date": "2026-11-13",
+     "fitness": 15.0,
+     "fatigue": 28.9,
+     "form": -13.9
+    },
+    {
+     "date": "2026-11-14",
+     "fitness": 14.6,
+     "fatigue": 25.1,
+     "form": -10.5
+    },
+    {
+     "date": "2026-11-15",
+     "fitness": 14.3,
+     "fatigue": 21.7,
+     "form": -7.5
+    },
+    {
+     "date": "2026-11-16",
+     "fitness": 14.4,
+     "fatigue": 21.5,
+     "form": -7.1
+    },
+    {
+     "date": "2026-11-17",
+     "fitness": 14.3,
+     "fatigue": 20.2,
+     "form": -5.9
+    },
+    {
+     "date": "2026-11-18",
+     "fitness": 14.0,
+     "fatigue": 17.5,
+     "form": -3.5
+    },
+    {
+     "date": "2026-11-19",
+     "fitness": 13.7,
+     "fatigue": 15.2,
+     "form": -1.5
+    },
+    {
+     "date": "2026-11-20",
+     "fitness": 13.3,
+     "fatigue": 13.2,
      "form": 0.2
     },
     {
+     "date": "2026-11-21",
+     "fitness": 13.6,
+     "fatigue": 14.6,
+     "form": -1.0
+    },
+    {
+     "date": "2026-11-22",
+     "fitness": 13.3,
+     "fatigue": 12.7,
+     "form": 0.6
+    },
+    {
+     "date": "2026-11-23",
+     "fitness": 13.0,
+     "fatigue": 11.0,
+     "form": 2.0
+    },
+    {
+     "date": "2026-11-24",
+     "fitness": 12.7,
+     "fatigue": 9.5,
+     "form": 3.1
+    },
+    {
+     "date": "2026-11-25",
+     "fitness": 12.4,
+     "fatigue": 8.3,
+     "form": 4.1
+    },
+    {
+     "date": "2026-11-26",
+     "fitness": 12.1,
+     "fatigue": 7.2,
+     "form": 4.9
+    },
+    {
+     "date": "2026-11-27",
+     "fitness": 12.0,
+     "fatigue": 7.5,
+     "form": 4.5
+    },
+    {
+     "date": "2026-11-28",
+     "fitness": 11.7,
+     "fatigue": 6.5,
+     "form": 5.2
+    },
+    {
+     "date": "2026-11-29",
+     "fitness": 12.1,
+     "fatigue": 9.5,
+     "form": 2.6
+    },
+    {
+     "date": "2026-11-30",
+     "fitness": 11.9,
+     "fatigue": 8.3,
+     "form": 3.6
+    },
+    {
+     "date": "2026-12-01",
+     "fitness": 11.6,
+     "fatigue": 7.2,
+     "form": 4.4
+    },
+    {
+     "date": "2026-12-02",
+     "fitness": 12.6,
+     "fatigue": 13.3,
+     "form": -0.7
+    },
+    {
+     "date": "2026-12-03",
+     "fitness": 12.3,
+     "fatigue": 11.5,
+     "form": 0.8
+    },
+    {
+     "date": "2026-12-04",
+     "fitness": 12.0,
+     "fatigue": 10.0,
+     "form": 2.0
+    },
+    {
+     "date": "2026-12-05",
+     "fitness": 11.7,
+     "fatigue": 8.6,
+     "form": 3.1
+    },
+    {
      "date": "2026-12-06",
-     "fitness": 1.5,
-     "fatigue": 1.1,
-     "form": 0.3
+     "fitness": 12.7,
+     "fatigue": 14.8,
+     "form": -2.1
     },
     {
      "date": "2026-12-07",
-     "fitness": 1.4,
-     "fatigue": 1.0,
-     "form": 0.4
+     "fitness": 12.4,
+     "fatigue": 12.8,
+     "form": -0.4
     }
    ],
    "recent_rides": [
     {
      "start": "2026-11-27T13:44:25",
      "date": "2026-11-27",
-     "name": "St Joseph County Running",
+     "name": "Afternoon Run",
      "type": "Run",
      "hours": 0.1,
      "miles": 1.1,
@@ -4249,7 +4417,7 @@
     {
      "start": "2026-11-17T19:17:12",
      "date": "2026-11-17",
-     "name": "Bloomington Running",
+     "name": "Evening Run",
      "type": "Run",
      "hours": 0.3,
      "miles": 2.0,
@@ -4260,7 +4428,7 @@
     {
      "start": "2026-11-16T21:34:43",
      "date": "2026-11-16",
-     "name": "Bloomington Cycling",
+     "name": "Night Ride",
      "type": "Ride",
      "hours": 0.3,
      "miles": 0.0,
@@ -4271,7 +4439,7 @@
     {
      "start": "2026-11-12T18:16:43",
      "date": "2026-11-12",
-     "name": "Indoor Cycling",
+     "name": "Evening Ride",
      "type": "VirtualRide",
      "hours": 0.5,
      "miles": null,
@@ -4282,7 +4450,7 @@
     {
      "start": "2026-11-10T18:37:19",
      "date": "2026-11-10",
-     "name": "Bloomington Running",
+     "name": "Evening Run",
      "type": "Run",
      "hours": 0.4,
      "miles": 2.5,
@@ -4293,7 +4461,7 @@
     {
      "start": "2026-11-10T15:49:05",
      "date": "2026-11-10",
-     "name": "Bloomington Cycling",
+     "name": "Afternoon Ride",
      "type": "Ride",
      "hours": 0.5,
      "miles": null,
@@ -4304,12 +4472,28 @@
    ],
    "planned": [
     {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
+     "load": null
+    },
+    {
      "date": "2026-12-08",
      "category": "WORKOUT",
      "name": "3h Endurance",
      "type": "Ride",
      "minutes": 180,
      "load": 135
+    },
+    {
+     "date": "2026-12-08",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
     },
     {
      "date": "2026-12-09",
@@ -4320,12 +4504,28 @@
      "load": 45
     },
     {
+     "date": "2026-12-09",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
      "date": "2026-12-10",
      "category": "WORKOUT",
      "name": "6×4 min Z5",
      "type": "Ride",
      "minutes": 64,
      "load": 86
+    },
+    {
+     "date": "2026-12-10",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
     },
     {
      "date": "2026-12-11",
@@ -4336,23 +4536,159 @@
      "load": 45
     },
     {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
      "date": "2026-12-12",
      "category": "WORKOUT",
      "name": "3h Endurance",
      "type": "Ride",
      "minutes": 180,
      "load": 135
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 45,
+     "load": 31
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 3×10",
+     "type": "Ride",
+     "minutes": 67,
+     "load": 67
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-15",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-16",
+     "category": "WORKOUT",
+     "name": "Tempo 2×20",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 70
+    },
+    {
+     "date": "2026-12-16",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 65,
+     "load": 47
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-18",
+     "category": "WORKOUT",
+     "name": "Endurance + 6 Sprints",
+     "type": "Ride",
+     "minutes": 64,
+     "load": 50
+    },
+    {
+     "date": "2026-12-18",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-19",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 150,
+     "load": 110
+    },
+    {
+     "date": "2026-12-19",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 65,
+     "load": 47
+    },
+    {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
     }
    ],
-   "p5s": 422,
+   "p5s": 833,
    "p5s_pr": true,
-   "p1m": 303,
+   "p1m": 355,
    "p1m_pr": true,
-   "p3m": 253,
+   "p3m": 319,
    "p3m_pr": true,
-   "p12m": 179,
+   "p12m": 223,
    "p12m_pr": true,
-   "p20m": 178,
+   "p20m": 193,
    "p20m_pr": true
   }
  ],
@@ -4601,7 +4937,7 @@
    "rider": "Carmelo",
    "start": "2026-11-27T13:44:25",
    "date": "2026-11-27",
-   "name": "St Joseph County Running",
+   "name": "Afternoon Run",
    "type": "Run",
    "hours": 0.1,
    "miles": 1.1,
