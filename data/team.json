@@ -1,5 +1,5 @@
 {
- "updated": "Mon Dec 7, 10:10 AM",
+ "updated": "Mon Dec 7, 12:08 PM",
  "today": "2026-12-07",
  "riders": [
   {
@@ -3102,8 +3102,8 @@
    "hours_month": 7.5,
    "hours_ytd": 197.2,
    "miles_ytd": 2802,
-   "fitness": 47,
-   "form": -23,
+   "fitness": 46,
+   "form": -18,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [
@@ -3493,15 +3493,15 @@
     },
     {
      "date": "2026-12-06",
-     "fitness": 46.5,
-     "fatigue": 71.2,
-     "form": -24.7
+     "fitness": 45.6,
+     "fatigue": 66.0,
+     "form": -20.5
     },
     {
      "date": "2026-12-07",
-     "fitness": 46.9,
-     "fatigue": 70.4,
-     "form": -23.5
+     "fitness": 45.7,
+     "fatigue": 64.2,
+     "form": -18.4
     }
    ],
    "recent_rides": [
@@ -3620,33 +3620,41 @@
     {
      "date": "2026-12-07",
      "category": "WORKOUT",
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
+     "load": null
+    },
+    {
+     "date": "2026-12-07",
+     "category": "WORKOUT",
+     "name": "Tempo 2×10 min",
+     "type": "Run",
+     "minutes": 50,
+     "load": 52
+    },
+    {
+     "date": "2026-12-08",
+     "category": "WORKOUT",
      "name": "Mobility — 4 min",
      "type": "Workout",
      "minutes": 4,
      "load": null
     },
     {
-     "date": "2026-12-07",
+     "date": "2026-12-08",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Sweet Spot 2×10",
      "type": "Ride",
-     "minutes": 90,
-     "load": 65
-    },
-    {
-     "date": "2026-12-07",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
+     "minutes": 75,
+     "load": 66
     },
     {
      "date": "2026-12-08",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
      "load": null
     },
     {
@@ -3660,37 +3668,21 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-11",
-     "category": "WORKOUT",
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
      "load": null
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
+     "name": "Tempo 2×15",
      "type": "Ride",
-     "minutes": 85,
-     "load": 61
+     "minutes": 75,
+     "load": 65
     },
     {
-     "date": "2026-12-11",
-     "category": "WORKOUT",
-     "name": "Easy run",
-     "type": "Run",
-     "minutes": 50,
-     "load": 47
-    },
-    {
-     "date": "2026-12-11",
+     "date": "2026-12-10",
      "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
@@ -3698,12 +3690,20 @@
      "load": null
     },
     {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
      "date": "2026-12-12",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 115,
-     "load": 84
+     "minutes": 105,
+     "load": 76
     },
     {
      "date": "2026-12-12",
@@ -3724,33 +3724,25 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Recovery Spin",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 25
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
      "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-14",
-     "category": "WORKOUT",
-     "name": "Sweet Spot 2×12",
-     "type": "Ride",
-     "minutes": 74,
-     "load": 63
-    },
-    {
-     "date": "2026-12-14",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
-     "date": "2026-12-14",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
-     "type": "Workout",
-     "minutes": 5,
      "load": null
     },
     {
@@ -3764,50 +3756,50 @@
     {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Tempo 2×20",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 66
-    },
-    {
-     "date": "2026-12-16",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 5,
-     "load": null
-    },
-    {
-     "date": "2026-12-16",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
-     "type": "WeightTraining",
-     "minutes": 45,
+     "minutes": 10,
      "load": null
     },
     {
      "date": "2026-12-17",
      "category": "WORKOUT",
-     "name": "Mobility — 9 min",
+     "name": "Mobility — 5 min",
      "type": "Workout",
-     "minutes": 9,
+     "minutes": 5,
      "load": null
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-17",
      "category": "WORKOUT",
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 89,
-     "load": 68
+     "minutes": 64,
+     "load": 49
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Strength — Deload A",
+     "type": "WeightTraining",
+     "minutes": 30,
+     "load": null
+    },
+    {
+     "date": "2026-12-17",
+     "category": "WORKOUT",
+     "name": "Easy run + 4 strides",
+     "type": "Run",
+     "minutes": 50,
+     "load": 47
     },
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Tempo 3×12 min",
-     "type": "Run",
+     "name": "Endurance",
+     "type": "Ride",
      "minutes": 65,
-     "load": 73
+     "load": 46
     },
     {
      "date": "2026-12-18",
@@ -3815,6 +3807,38 @@
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-19",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 90,
+     "load": 65
+    },
+    {
+     "date": "2026-12-19",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Long easy run",
+     "type": "Run",
+     "minutes": 40,
+     "load": 39
+    },
+    {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
      "load": null
     }
    ],
