@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 8, 2:04 PM",
+ "updated": "Tue Dec 8, 3:12 PM",
  "today": "2026-12-08",
  "riders": [
   {
@@ -586,18 +586,10 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "6×4 min Z5",
+     "name": "Sweet Spot 3×15",
      "type": "Ride",
-     "minutes": 64,
-     "load": 86
-    },
-    {
-     "date": "2026-12-11",
-     "category": "WORKOUT",
-     "name": "1h Endurance",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 45
+     "minutes": 150,
+     "load": 131
     },
     {
      "date": "2026-12-11",
@@ -606,6 +598,14 @@
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
+    },
+    {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-12",
@@ -690,10 +690,10 @@
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-18",
@@ -706,10 +706,10 @@
     {
      "date": "2026-12-19",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-19",
@@ -724,8 +724,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 250,
-     "load": 185
+     "minutes": 265,
+     "load": 196
     },
     {
      "date": "2026-12-20",
@@ -740,8 +740,8 @@
      "category": "WORKOUT",
      "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-21",
