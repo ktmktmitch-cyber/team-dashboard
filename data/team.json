@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 8, 5:00 PM",
+ "updated": "Tue Dec 8, 6:04 PM",
  "today": "2026-12-08",
  "riders": [
   {
@@ -3298,13 +3298,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 3.2,
    "hours_last_week": 9.0,
-   "hours_month": 7.5,
-   "hours_ytd": 197.2,
-   "miles_ytd": 2802,
-   "fitness": 48,
-   "form": -29,
+   "hours_month": 10.8,
+   "hours_ytd": 200.4,
+   "miles_ytd": 2853,
+   "fitness": 49,
+   "form": -30,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [
@@ -3362,9 +3362,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 3.2,
+     "miles": 50,
+     "rides": 1
     }
    ],
    "trend": [
@@ -3700,12 +3700,23 @@
     },
     {
      "date": "2026-12-08",
-     "fitness": 48.3,
-     "fatigue": 77.3,
-     "form": -29.0
+     "fitness": 48.6,
+     "fatigue": 79.0,
+     "form": -30.4
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-08T14:32:44",
+     "date": "2026-12-08",
+     "name": "Bloomington Road Cycling",
+     "type": "Ride",
+     "hours": 3.2,
+     "miles": 50.3,
+     "avg_watts": 141,
+     "np": 156,
+     "load": 148
+    },
     {
      "start": "2026-12-05T13:16:58",
      "date": "2026-12-05",
@@ -3804,17 +3815,6 @@
      "avg_watts": 146,
      "np": 181,
      "load": 174
-    },
-    {
-     "start": "2026-11-23T14:14:42",
-     "date": "2026-11-23",
-     "name": "Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 1.0,
-     "miles": null,
-     "avg_watts": 128,
-     "np": 133,
-     "load": 33
     }
    ],
    "planned": [
@@ -4798,6 +4798,16 @@
  ],
  "feed": [
   {
+   "rider": "Tin",
+   "start": "2026-12-08T14:32:44",
+   "date": "2026-12-08",
+   "name": "Bloomington Road Cycling",
+   "type": "Ride",
+   "hours": 3.2,
+   "miles": 50.3,
+   "load": 148
+  },
+  {
    "rider": "Will",
    "start": "2026-12-08T09:16:45",
    "date": "2026-12-08",
@@ -5086,16 +5096,6 @@
    "hours": 2.0,
    "miles": null,
    "load": 75
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-25T12:04:08",
-   "date": "2026-11-25",
-   "name": "Sweet Spot 3×15",
-   "type": "VirtualRide",
-   "hours": 2.0,
-   "miles": null,
-   "load": 123
   }
  ]
 }
