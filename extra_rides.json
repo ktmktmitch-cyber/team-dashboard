@@ -1,0 +1,6 @@
+{
+  "_about": "Rides intervals.icu can't share through its API (imported from Strava), copied by hand from the intervals.icu website so they count on the leaderboard. Keyed by athlete id. minutes = moving time. Only hours/miles/rides use these; fitness comes from intervals.icu, which already counts them.",
+  "i793826": [
+    {"start": "2026-12-02T14:02:00", "name": "Peloton - 50 min Just Ride", "type": "VirtualRide", "minutes": 50, "miles": 15.33, "np": 199, "load": 53}
+  ]
+}

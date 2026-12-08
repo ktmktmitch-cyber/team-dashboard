@@ -192,6 +192,19 @@ def planned_workouts(aid, today):
     return sorted(out, key=lambda x: x["date"])[:30]
 
 
+def load_extra_rides():
+    """Rides copied by hand (Strava imports the API hides), keyed by athlete id."""
+    path = os.path.join(HERE, "extra_rides.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return {k: v for k, v in data.items() if not k.startswith("_")}
+
+
+EXTRA_RIDES = None
+
+
 def rider_summary(aid, name, today):
     print(f"- {name} ({aid})")
     monday = today - dt.timedelta(days=today.weekday())
@@ -237,6 +250,24 @@ def rider_summary(aid, name, today):
                 "miles": round(rec["meters"] / 1609.344, 1) if rec["meters"] else None,
                 "load": a.get("icu_training_load"),
             })
+
+    global EXTRA_RIDES
+    if EXTRA_RIDES is None:
+        EXTRA_RIDES = load_extra_rides()
+    for x in EXTRA_RIDES.get(aid, []):
+        day = dt.date.fromisoformat(x["start"][:10])
+        if day < oldest or day > today:
+            continue
+        hidden = max(0, hidden - 1)  # it was one of the hidden Strava rides
+        secs = round(x.get("minutes", 0) * 60)
+        meters = round(x["miles"] * 1609.344) if x.get("miles") else 0
+        typ = x.get("type") or "Ride"
+        rides.append({"day": day, "is_ride": counts(typ), "secs": secs, "meters": meters})
+        item = {"start": x["start"], "date": day.isoformat(), "name": x.get("name") or "", "type": typ,
+                "hours": round(secs / 3600, 1), "miles": x.get("miles"), "load": x.get("load"), "manual_copy": True}
+        recent_rides.append({**item, "avg_watts": x.get("avg_watts"), "np": x.get("np")})
+        if day >= today - dt.timedelta(days=13):
+            feed.append({"rider": name, **item})
 
     def hours(start, end=None):
         secs = sum(r["secs"] for r in rides if r["is_ride"] and r["day"] >= start and (end is None or r["day"] < end))
