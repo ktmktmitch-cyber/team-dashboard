@@ -1,19 +1,19 @@
 {
- "updated": "Tue Dec 8, 10:16 PM",
- "today": "2026-12-08",
+ "updated": "Wed Dec 9, 12:38 AM",
+ "today": "2026-12-09",
  "riders": [
   {
    "id": "i285485",
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 0.0,
+   "hours_this_week": 0.5,
    "hours_last_week": 9.1,
-   "hours_month": 7.6,
-   "hours_ytd": 377.7,
-   "miles_ytd": 5307,
+   "hours_month": 8.1,
+   "hours_ytd": 378.2,
+   "miles_ytd": 5318,
    "fitness": 49,
-   "form": -4,
+   "form": -1,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -87,18 +87,12 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 0.5,
+     "miles": 11,
+     "rides": 1
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 49.1,
-     "fatigue": 32.6,
-     "form": 16.6
-    },
     {
      "date": "2026-10-15",
      "fitness": 48.0,
@@ -425,12 +419,29 @@
     },
     {
      "date": "2026-12-08",
-     "fitness": 49.5,
-     "fatigue": 53.9,
-     "form": -4.4
+     "fitness": 50.1,
+     "fatigue": 57.6,
+     "form": -7.5
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 48.9,
+     "fatigue": 49.9,
+     "form": -1.0
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-08T22:03:47",
+     "date": "2026-12-08",
+     "name": "Bloomington - Sweet Spot 3×15",
+     "type": "Ride",
+     "hours": 0.5,
+     "miles": 10.9,
+     "avg_watts": 221,
+     "np": 228,
+     "load": 28
+    },
     {
      "start": "2026-12-05T13:16:48",
      "date": "2026-12-05",
@@ -529,36 +540,9 @@
      "avg_watts": 182,
      "np": 270,
      "load": 42
-    },
-    {
-     "start": "2026-11-19T11:48:24",
-     "date": "2026-11-19",
-     "name": "Lunch Ride",
-     "type": "Ride",
-     "hours": 1.0,
-     "miles": null,
-     "avg_watts": 215,
-     "np": 251,
-     "load": 59
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Sweet Spot 3×15",
-     "type": "Ride",
-     "minutes": 85,
-     "load": 83
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -773,8 +757,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 3,
-   "form": -15,
+   "fitness": 4,
+   "form": -17,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -829,12 +813,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-15",
      "fitness": 0.0,
@@ -1164,18 +1142,16 @@
      "fitness": 3.2,
      "fatigue": 18.0,
      "form": -14.8
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 4.2,
+     "fatigue": 21.6,
+     "form": -17.4
     }
    ],
    "recent_rides": [],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 135
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -1230,8 +1206,8 @@
    "hours_month": 0.0,
    "hours_ytd": 5.8,
    "miles_ytd": 60,
-   "fitness": 5,
-   "form": -14,
+   "fitness": 3,
+   "form": -4,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [
@@ -1319,12 +1295,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 1.1,
-     "fatigue": 0.9,
-     "form": 0.2
-    },
     {
      "date": "2026-10-15",
      "fitness": 1.1,
@@ -1651,9 +1621,15 @@
     },
     {
      "date": "2026-12-08",
-     "fitness": 5.1,
-     "fatigue": 18.7,
-     "form": -13.6
+     "fitness": 1.9,
+     "fatigue": 0.8,
+     "form": 1.1
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 2.9,
+     "fatigue": 6.7,
+     "form": -3.8
     }
    ],
    "recent_rides": [
@@ -1703,14 +1679,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 134
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -1765,8 +1733,8 @@
    "hours_month": 10.2,
    "hours_ytd": 95.3,
    "miles_ytd": 1289,
-   "fitness": 35,
-   "form": -22,
+   "fitness": 34,
+   "form": -15,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -1846,12 +1814,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 22.9,
-     "fatigue": 28.5,
-     "form": -5.6
-    },
     {
      "date": "2026-10-15",
      "fitness": 22.3,
@@ -2181,6 +2143,12 @@
      "fitness": 35.3,
      "fatigue": 57.6,
      "form": -22.3
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 34.5,
+     "fatigue": 49.9,
+     "form": -15.5
     }
    ],
    "recent_rides": [
@@ -2296,22 +2264,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 135
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -2526,7 +2478,7 @@
    "hours_month": 5.7,
    "hours_ytd": 188.7,
    "miles_ytd": 2625,
-   "fitness": 12,
+   "fitness": 13,
    "form": -25,
    "eftp_watts": 174,
    "eftp_wkg": 2.07,
@@ -2623,12 +2575,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 0.6,
-     "fatigue": 0.0,
-     "form": 0.6
-    },
     {
      "date": "2026-10-15",
      "fitness": 0.6,
@@ -2958,6 +2904,12 @@
      "fitness": 12.4,
      "fatigue": 37.0,
      "form": -24.6
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 13.2,
+     "fatigue": 38.1,
+     "form": -24.9
     }
    ],
    "recent_rides": [
@@ -3073,22 +3025,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 135
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -3304,7 +3240,7 @@
    "hours_ytd": 200.4,
    "miles_ytd": 2853,
    "fitness": 49,
-   "form": -30,
+   "form": -26,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
    "prs": [
@@ -3368,12 +3304,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 35.1,
-     "fatigue": 37.0,
-     "form": -1.9
-    },
     {
      "date": "2026-10-15",
      "fitness": 34.3,
@@ -3703,6 +3633,12 @@
      "fitness": 48.6,
      "fatigue": 79.0,
      "form": -30.4
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 48.6,
+     "fatigue": 74.5,
+     "form": -25.9
     }
    ],
    "recent_rides": [
@@ -3818,30 +3754,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 135
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Tempo 3×12 min",
-     "type": "Run",
-     "minutes": 65,
-     "load": 73
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -4057,6 +3969,14 @@
      "type": "Workout",
      "minutes": 10,
      "load": null
+    },
+    {
+     "date": "2026-12-21",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
     }
    ],
    "p5s": 894,
@@ -4080,8 +4000,8 @@
    "hours_month": 0.0,
    "hours_ytd": 2.2,
    "miles_ytd": 6,
-   "fitness": 15,
-   "form": -14,
+   "fitness": 16,
+   "form": -15,
    "eftp_watts": 200,
    "eftp_wkg": 2.59,
    "prs": [
@@ -4177,12 +4097,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-14",
-     "fitness": 0.0,
-     "fatigue": 2.5,
-     "form": -2.4
-    },
     {
      "date": "2026-10-15",
      "fitness": 0.0,
@@ -4512,6 +4426,12 @@
      "fitness": 15.3,
      "fatigue": 29.1,
      "form": -13.8
+    },
+    {
+     "date": "2026-12-09",
+     "fitness": 16.0,
+     "fatigue": 31.2,
+     "form": -15.2
     }
    ],
    "recent_rides": [
@@ -4583,22 +4503,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 135
-    },
-    {
-     "date": "2026-12-08",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
     {
      "date": "2026-12-09",
      "category": "WORKOUT",
@@ -4797,6 +4701,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Kyle",
+   "start": "2026-12-08T22:03:47",
+   "date": "2026-12-08",
+   "name": "Bloomington - Sweet Spot 3×15",
+   "type": "Ride",
+   "hours": 0.5,
+   "miles": 10.9,
+   "load": 28
+  },
   {
    "rider": "Tin",
    "start": "2026-12-08T14:32:44",
@@ -5086,16 +5000,6 @@
    "hours": 0.8,
    "miles": 5.9,
    "load": 27
-  },
-  {
-   "rider": "Tin",
-   "start": "2026-11-25T15:22:39",
-   "date": "2026-11-25",
-   "name": "Indoor Cycling",
-   "type": "VirtualRide",
-   "hours": 2.0,
-   "miles": null,
-   "load": 75
   }
  ]
 }
