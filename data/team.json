@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 8, 6:04 PM",
+ "updated": "Tue Dec 8, 7:06 PM",
  "today": "2026-12-08",
  "riders": [
   {
@@ -3936,7 +3936,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 45,
-     "load": 32
+     "load": 31
     },
     {
      "date": "2026-12-14",
@@ -3949,10 +3949,10 @@
     {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Tempo 2×15 min",
+     "name": "Tempo 2×10 min",
      "type": "Run",
      "minutes": 75,
-     "load": 80
+     "load": 76
     },
     {
      "date": "2026-12-14",
