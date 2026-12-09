@@ -13,6 +13,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -311,6 +312,99 @@ def rider_summary(aid, name, today):
 
 # ---------------------------------------------------------------- build
 
+# ---------- calendar feeds (subscribe in Google / Apple / Outlook) ----------
+# site/cal/<athlete id>.ics: each rider's team rides and meetings (with start times), races and
+# planned workouts for the next 8 weeks. Team events a rider said "Not going" to in Training App
+# are left out. Anyone with the link can read it, like the dashboard itself.
+TEAM_EVENT = re.compile(r"^tacoach-(\d{4}-\d{2}-\d{2})-(teamride|meeting)-([a-z0-9]+)$")
+FEED_CATEGORIES = {"WORKOUT", "RACE_A", "RACE_B", "RACE_C"}
+
+
+def _ics_text(s):
+    return (s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\r", "").replace("\n", "\\n")
+
+
+def _fold(line):
+    out, cur = [], ""
+    for ch in line:
+        if len((cur + ch).encode("utf-8")) > 73:
+            out.append(cur)
+            cur = " " + ch
+        else:
+            cur += ch
+    out.append(cur)
+    return "\r\n".join(out)
+
+
+def rider_declined(aid):
+    """Team events this rider said they're not going to (from their synced Training App settings)."""
+    try:
+        evs = get(f"/athlete/{aid}/events", oldest="2099-12-31", newest="2099-12-31") or []
+    except SystemExit:
+        raise
+    except Exception:
+        return set()
+    for e in evs:
+        if e.get("external_id") == "trainingapp-settings":
+            try:
+                rsvp = json.loads(e.get("description") or "{}").get("data", {}).get("settings", {}).get("teamRsvp") or {}
+            except ValueError:
+                return set()
+            return {k for k, v in rsvp.items() if v == "not"}
+    return set()
+
+
+def calendar_feed(aid, name, today):
+    events = get(f"/athlete/{aid}/events", oldest=(today - dt.timedelta(days=7)).isoformat(),
+                 newest=(today + dt.timedelta(days=56)).isoformat()) or []
+    declined = rider_declined(aid)
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Training App//Team calendar//EN",
+             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{_ics_text(name)} - training",
+             "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"]
+    for e in events:
+        ext = e.get("external_id") or ""
+        team = TEAM_EVENT.match(ext)
+        if team and team.group(3) in declined:
+            continue
+        if not team and e.get("category") not in FEED_CATEGORIES:
+            continue
+        start = e.get("start_date_local") or ""
+        if len(start) < 10:
+            continue
+        day = dt.date.fromisoformat(start[:10])
+        secs = e.get("moving_time") or 0
+        uid = f"{ext or e.get('id')}@{aid}.training-app"
+        lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}"]
+        timed = team and len(start) >= 16 and start[11:16] != "00:00"
+        if timed:
+            local = dt.datetime.fromisoformat(start[:19]).replace(tzinfo=TZ)
+            mins = 60
+            m = re.search(r"^(?:Ride|Length): (?:(\d+)h(\d{2})?|(\d+) min)", e.get("description") or "", re.M)
+            if m:
+                mins = int(m.group(3)) if m.group(3) else int(m.group(1)) * 60 + int(m.group(2) or 0)
+            utc = lambda t: t.astimezone(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+            lines += [f"DTSTART:{utc(local)}", f"DTEND:{utc(local + dt.timedelta(minutes=mins))}"]
+        else:
+            lines += [f"DTSTART;VALUE=DATE:{day.strftime('%Y%m%d')}",
+                      f"DTEND;VALUE=DATE:{(day + dt.timedelta(days=1)).strftime('%Y%m%d')}"]
+        title = e.get("name") or e.get("category") or "Training"
+        if e.get("category", "").startswith("RACE_"):
+            title = f"Race ({e['category'][-1]}): {title}"
+        elif e.get("category") == "WORKOUT" and secs:
+            title = f"{title} ({secs // 3600}h{(secs % 3600) // 60:02d})" if secs >= 3600 else f"{title} ({secs // 60} min)"
+        lines.append(f"SUMMARY:{_ics_text(title)}")
+        desc = (e.get("description") or "").replace("\nReply Going / Not going in Training App.", "")
+        loc = re.search(r"^Where: (.+)$", desc, re.M)
+        if loc:
+            lines.append(f"LOCATION:{_ics_text(loc.group(1).strip())}")
+        if desc:
+            lines.append(f"DESCRIPTION:{_ics_text(desc[:3000])}")
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_fold(l) for l in lines) + "\r\n"
+
+
 def main():
     key = os.environ.get("INTERVALS_API_KEY", "").strip()
     print(f"API key loaded: {len(key)} characters (intervals.icu keys are usually about 24)")
@@ -344,6 +438,21 @@ def main():
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
     with open(os.path.join(HERE, "data", "team.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    # Calendar feeds riders subscribe to (Settings -> Your calendar app in Training App)
+    os.makedirs(os.path.join(HERE, "site", "cal"), exist_ok=True)
+    feeds = 0
+    for aid, name in riders.items():
+        try:
+            ics = calendar_feed(aid, name, today)
+        except SystemExit:
+            raise
+        except Exception as e:  # one rider's calendar failing shouldn't stop the dashboard
+            print(f"Calendar feed for {name}: {e}")
+            continue
+        with open(os.path.join(HERE, "site", "cal", f"{aid}.ics"), "w", encoding="utf-8", newline="") as f:
+            f.write(ics)
+        feeds += 1
+    print(f"Built {feeds} calendar feeds in site/cal/.")
     ok = sum(1 for r in rows if r["state"] == "ok")
     print(f"Built site/index.html with {ok} of {len(rows)} riders.")
 
