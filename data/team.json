@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 10, 2:29 PM",
+ "updated": "Thu Dec 10, 6:27 PM",
  "today": "2026-12-10",
  "riders": [
   {
@@ -2494,8 +2494,8 @@
    "hours_month": 5.7,
    "hours_ytd": 188.7,
    "miles_ytd": 2625,
-   "fitness": 12,
-   "form": -19,
+   "fitness": 11,
+   "form": -15,
    "eftp_watts": 174,
    "eftp_wkg": 2.07,
    "prs": [
@@ -2917,15 +2917,15 @@
     },
     {
      "date": "2026-12-09",
-     "fitness": 10.1,
-     "fatigue": 22.5,
-     "form": -12.4
+     "fitness": 9.0,
+     "fatigue": 16.5,
+     "form": -7.5
     },
     {
      "date": "2026-12-10",
-     "fitness": 11.8,
-     "fatigue": 31.0,
-     "form": -19.1
+     "fitness": 10.8,
+     "fatigue": 25.8,
+     "form": -14.9
     }
    ],
    "recent_rides": [
@@ -3092,41 +3092,41 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-13",
-     "category": "WORKOUT",
      "name": "3×10 min Z4",
      "type": "Ride",
      "minutes": 70,
      "load": 78
     },
     {
-     "date": "2026-12-14",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-15",
-     "category": "WORKOUT",
-     "name": "Sweet Spot 2×12",
-     "type": "Ride",
-     "minutes": 74,
-     "load": 69
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-13",
      "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
      "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 45,
+     "load": 31
+    },
+    {
+     "date": "2026-12-15",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
      "load": null
     },
     {
@@ -3143,14 +3143,14 @@
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
      "minutes": 64,
-     "load": 50
+     "load": 49
     },
     {
      "date": "2026-12-17",
      "category": "WORKOUT",
-     "name": "Strength — Deload A",
-     "type": "WeightTraining",
-     "minutes": 30,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
@@ -3158,8 +3158,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 65,
-     "load": 46
+     "minutes": 50,
+     "load": 35
     },
     {
      "date": "2026-12-18",
@@ -3174,8 +3174,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 110,
-     "load": 80
+     "minutes": 145,
+     "load": 106
     },
     {
      "date": "2026-12-19",
@@ -3188,41 +3188,57 @@
     {
      "date": "2026-12-20",
      "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 65,
+     "load": 47
+    },
+    {
+     "date": "2026-12-21",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 61
+    },
+    {
+     "date": "2026-12-21",
+     "category": "WORKOUT",
+     "name": "Strength — Deload A",
+     "type": "WeightTraining",
+     "minutes": 30,
+     "load": null
+    },
+    {
+     "date": "2026-12-22",
+     "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
      "minutes": 10,
      "load": null
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-23",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 65,
+     "load": 46
+    },
+    {
+     "date": "2026-12-23",
      "category": "WORKOUT",
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
-     "load": null
-    },
-    {
-     "date": "2026-12-21",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 47
-    },
-    {
-     "date": "2026-12-22",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 47
-    },
-    {
-     "date": "2026-12-22",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
      "load": null
     }
    ],
@@ -3242,12 +3258,12 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 3.2,
+   "hours_this_week": 4.3,
    "hours_last_week": 9.0,
-   "hours_month": 10.8,
-   "hours_ytd": 200.4,
-   "miles_ytd": 2853,
-   "fitness": 47,
+   "hours_month": 11.8,
+   "hours_ytd": 201.5,
+   "miles_ytd": 2872,
+   "fitness": 46,
    "form": -17,
    "eftp_watts": 225,
    "eftp_wkg": 3.31,
@@ -3306,9 +3322,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 3.2,
-     "miles": 50,
-     "rides": 1
+     "hours": 4.3,
+     "miles": 69,
+     "rides": 2
     }
    ],
    "trend": [
@@ -3644,12 +3660,23 @@
     },
     {
      "date": "2026-12-10",
-     "fitness": 46.7,
-     "fatigue": 63.4,
-     "form": -16.7
+     "fitness": 46.3,
+     "fatigue": 62.9,
+     "form": -16.6
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-10T14:08:13",
+     "date": "2026-12-10",
+     "name": "Zwift - Intervals icu: 6×4 min Z5",
+     "type": "VirtualRide",
+     "hours": 1.1,
+     "miles": 19.2,
+     "avg_watts": 143,
+     "np": 174,
+     "load": 64
+    },
     {
      "start": "2026-12-08T14:32:44",
      "date": "2026-12-08",
@@ -3748,17 +3775,6 @@
      "avg_watts": 138,
      "np": 141,
      "load": 75
-    },
-    {
-     "start": "2026-11-24T11:32:15",
-     "date": "2026-11-24",
-     "name": "Peoria Road Cycling",
-     "type": "Ride",
-     "hours": 2.8,
-     "miles": 43.9,
-     "avg_watts": 146,
-     "np": 181,
-     "load": 174
     }
    ],
    "planned": [
@@ -3837,9 +3853,9 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
+     "name": "Strength — Max Strength A",
      "type": "WeightTraining",
-     "minutes": 45,
+     "minutes": 50,
      "load": null
     },
     {
@@ -3869,9 +3885,9 @@
     {
      "date": "2026-12-15",
      "category": "WORKOUT",
-     "name": "Mobility — 9 min",
+     "name": "Mobility — 5 min",
      "type": "Workout",
-     "minutes": 9,
+     "minutes": 5,
      "load": null
     },
     {
@@ -3881,6 +3897,14 @@
      "type": "Run",
      "minutes": 50,
      "load": 47
+    },
+    {
+     "date": "2026-12-15",
+     "category": "WORKOUT",
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
+     "load": null
     },
     {
      "date": "2026-12-16",
@@ -3901,34 +3925,18 @@
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 10,
      "load": null
-    },
-    {
-     "date": "2026-12-18",
-     "category": "WORKOUT",
-     "name": "Endurance + 6 Sprints",
-     "type": "Ride",
-     "minutes": 59,
-     "load": 45
-    },
-    {
-     "date": "2026-12-18",
-     "category": "WORKOUT",
-     "name": "Easy run + 4 strides",
-     "type": "Run",
-     "minutes": 50,
-     "load": 47
     },
     {
      "date": "2026-12-19",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 90,
-     "load": 65
+     "minutes": 100,
+     "load": 72
     },
     {
      "date": "2026-12-19",
@@ -3991,8 +3999,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 42
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-23",
@@ -4001,6 +4009,14 @@
      "type": "Workout",
      "minutes": 5,
      "load": null
+    },
+    {
+     "date": "2026-12-23",
+     "category": "WORKOUT",
+     "name": "Easy run + 4 strides",
+     "type": "Run",
+     "minutes": 50,
+     "load": 47
     }
    ],
    "p5s": 894,
@@ -4754,6 +4770,26 @@
  ],
  "feed": [
   {
+   "rider": "Tin",
+   "start": "2026-12-10T16:01:50",
+   "date": "2026-12-10",
+   "name": "Strength",
+   "type": "WeightTraining",
+   "hours": 0.4,
+   "miles": null,
+   "load": 17
+  },
+  {
+   "rider": "Tin",
+   "start": "2026-12-10T14:08:13",
+   "date": "2026-12-10",
+   "name": "Zwift - Intervals icu: 6×4 min Z5",
+   "type": "VirtualRide",
+   "hours": 1.1,
+   "miles": 19.2,
+   "load": 64
+  },
+  {
    "rider": "Carmelo",
    "start": "2026-12-09T20:12:52",
    "date": "2026-12-09",
@@ -5032,26 +5068,6 @@
    "hours": 1.5,
    "miles": null,
    "load": 40
-  },
-  {
-   "rider": "Will",
-   "start": "2026-11-30T16:19:01",
-   "date": "2026-11-30",
-   "name": "Bloomington Road Cycling",
-   "type": "Ride",
-   "hours": 0.9,
-   "miles": 14.7,
-   "load": 78
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-30T13:00:44",
-   "date": "2026-11-30",
-   "name": "Strength",
-   "type": "WeightTraining",
-   "hours": 1.0,
-   "miles": null,
-   "load": 37
   }
  ]
 }
