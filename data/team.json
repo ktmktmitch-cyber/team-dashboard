@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 9, 9:58 PM",
+ "updated": "Wed Dec 9, 11:53 PM",
  "today": "2026-12-09",
  "riders": [
   {
@@ -570,10 +570,10 @@
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
-     "name": "Sweet Spot 3×15",
+     "name": "Long Endurance",
      "type": "Ride",
      "minutes": 150,
-     "load": 131
+     "load": 110
     },
     {
      "date": "2026-12-11",
@@ -660,8 +660,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 120,
-     "load": 87
+     "minutes": 135,
+     "load": 99
     },
     {
      "date": "2026-12-17",
@@ -698,9 +698,9 @@
     {
      "date": "2026-12-19",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
@@ -714,26 +714,26 @@
     {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
-     "type": "WeightTraining",
-     "minutes": 50,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
      "date": "2026-12-22",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-22",
