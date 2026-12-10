@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 9, 7:11 PM",
+ "updated": "Wed Dec 9, 9:58 PM",
  "today": "2026-12-09",
  "riders": [
   {
@@ -2347,26 +2347,34 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-13",
-     "category": "WORKOUT",
      "name": "3×10 min Z4",
      "type": "Ride",
      "minutes": 70,
      "load": 79
     },
     {
+     "date": "2026-12-13",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 5 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 5,
      "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 45,
+     "load": 31
     },
     {
      "date": "2026-12-15",
@@ -2377,27 +2385,11 @@
      "load": 61
     },
     {
-     "date": "2026-12-15",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Recovery Spin",
-     "type": "Ride",
-     "minutes": 60,
-     "load": 25
-    },
-    {
-     "date": "2026-12-16",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 6,
+     "minutes": 10,
      "load": null
     },
     {
@@ -2406,7 +2398,7 @@
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 75,
-     "load": 67
+     "load": 61
     },
     {
      "date": "2026-12-17",
@@ -2421,8 +2413,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 65,
-     "load": 47
+     "minutes": 80,
+     "load": 58
     },
     {
      "date": "2026-12-18",
@@ -2437,8 +2429,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 195,
-     "load": 144
+     "minutes": 185,
+     "load": 135
     },
     {
      "date": "2026-12-19",
@@ -2462,7 +2454,7 @@
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 75,
-     "load": 67
+     "load": 61
     },
     {
      "date": "2026-12-21",
@@ -2477,8 +2469,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 65,
-     "load": 47
+     "minutes": 80,
+     "load": 58
     },
     {
      "date": "2026-12-22",
@@ -3843,6 +3835,14 @@
      "load": 45
     },
     {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Long easy run",
+     "type": "Run",
+     "minutes": 40,
+     "load": 39
+    },
+    {
      "date": "2026-12-12",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
@@ -3869,14 +3869,6 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Long easy run",
-     "type": "Run",
-     "minutes": 40,
-     "load": 39
-    },
-    {
-     "date": "2026-12-13",
-     "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
      "minutes": 45,
@@ -3893,10 +3885,18 @@
     {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
      "load": null
+    },
+    {
+     "date": "2026-12-14",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 45,
+     "load": 32
     },
     {
      "date": "2026-12-15",
@@ -3999,8 +3999,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot 2×10",
      "type": "Ride",
-     "minutes": 90,
-     "load": 73
+     "minutes": 75,
+     "load": 66
     },
     {
      "date": "2026-12-21",
@@ -4035,13 +4035,13 @@
    "rider": "Carmelo",
    "state": "ok",
    "hidden_strava": 39,
-   "hours_this_week": 0.0,
+   "hours_this_week": 0.3,
    "hours_last_week": 2.4,
-   "hours_month": 1.4,
-   "hours_ytd": 4.6,
+   "hours_month": 1.7,
+   "hours_ytd": 4.8,
    "miles_ytd": 9,
    "fitness": 14,
-   "form": -7,
+   "form": -9,
    "eftp_watts": 199,
    "eftp_wkg": 2.58,
    "prs": [
@@ -4131,9 +4131,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 0.0,
+     "hours": 0.3,
      "miles": 0,
-     "rides": 0
+     "rides": 1
     }
    ],
    "trend": [
@@ -4469,12 +4469,23 @@
     },
     {
      "date": "2026-12-09",
-     "fitness": 13.5,
-     "fatigue": 20.4,
-     "form": -6.8
+     "fitness": 14.0,
+     "fatigue": 23.3,
+     "form": -9.3
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-09T20:12:52",
+     "date": "2026-12-09",
+     "name": "Bloomington Cycling",
+     "type": "Ride",
+     "hours": 0.3,
+     "miles": 0.1,
+     "avg_watts": 201,
+     "np": 222,
+     "load": 22
+    },
     {
      "start": "2026-12-06T19:08:58",
      "date": "2026-12-06",
@@ -4573,17 +4584,6 @@
      "avg_watts": 158,
      "np": 194,
      "load": 27
-    },
-    {
-     "start": "2026-11-10T18:37:19",
-     "date": "2026-11-10",
-     "name": "Evening Run",
-     "type": "Run",
-     "hours": 0.4,
-     "miles": 2.5,
-     "avg_watts": null,
-     "np": null,
-     "load": 16
     }
    ],
    "planned": [
@@ -4785,6 +4785,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Carmelo",
+   "start": "2026-12-09T20:12:52",
+   "date": "2026-12-09",
+   "name": "Bloomington Cycling",
+   "type": "Ride",
+   "hours": 0.3,
+   "miles": 0.1,
+   "load": 22
+  },
   {
    "rider": "Kyle",
    "start": "2026-12-08T22:03:47",
@@ -5074,16 +5084,6 @@
    "hours": 1.0,
    "miles": null,
    "load": 37
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-11-29T19:42:29",
-   "date": "2026-11-29",
-   "name": "Cardio",
-   "type": "Workout",
-   "hours": 0.5,
-   "miles": null,
-   "load": 32
   }
  ]
 }
