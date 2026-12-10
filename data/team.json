@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 10, 10:50 AM",
+ "updated": "Thu Dec 10, 12:39 PM",
  "today": "2026-12-10",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 8.1,
    "hours_ytd": 378.2,
    "miles_ytd": 5318,
-   "fitness": 49,
-   "form": -3,
+   "fitness": 48,
+   "form": 0,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-10",
-     "fitness": 48.9,
-     "fatigue": 51.7,
-     "form": -2.8
+     "fitness": 48.2,
+     "fatigue": 48.0,
+     "form": 0.2
     }
    ],
    "recent_rides": [
@@ -556,8 +556,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot with Surges 3×16",
      "type": "Ride",
-     "minutes": 119,
-     "load": 126
+     "minutes": 84,
+     "load": 98
     },
     {
      "date": "2026-12-11",
@@ -3877,10 +3877,10 @@
     {
      "date": "2026-12-15",
      "category": "WORKOUT",
-     "name": "Tempo 2×10 min",
+     "name": "Easy run",
      "type": "Run",
      "minutes": 50,
-     "load": 52
+     "load": 47
     },
     {
      "date": "2026-12-16",
@@ -3912,7 +3912,7 @@
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
      "minutes": 59,
-     "load": 46
+     "load": 45
     },
     {
      "date": "2026-12-18",
@@ -3992,7 +3992,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 60,
-     "load": 43
+     "load": 42
     },
     {
      "date": "2026-12-23",
