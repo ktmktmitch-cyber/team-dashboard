@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 10, 12:39 PM",
+ "updated": "Thu Dec 10, 2:29 PM",
  "today": "2026-12-10",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 8.1,
    "hours_ytd": 378.2,
    "miles_ytd": 5318,
-   "fitness": 48,
-   "form": 0,
+   "fitness": 49,
+   "form": -2,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-10",
-     "fitness": 48.2,
-     "fatigue": 48.0,
-     "form": 0.2
+     "fitness": 48.7,
+     "fatigue": 50.8,
+     "form": -2.1
     }
    ],
    "recent_rides": [
@@ -554,18 +554,18 @@
     {
      "date": "2026-12-10",
      "category": "WORKOUT",
-     "name": "Sweet Spot with Surges 3×16",
+     "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
-     "minutes": 84,
-     "load": 98
+     "minutes": 121,
+     "load": 119
     },
     {
      "date": "2026-12-11",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 120,
+     "load": 87
     },
     {
      "date": "2026-12-11",
@@ -580,8 +580,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 270,
-     "load": 200
+     "minutes": 255,
+     "load": 188
     },
     {
      "date": "2026-12-12",
@@ -594,10 +594,10 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Sweet Spot Micro-Surges 3×12",
+     "name": "Threshold 2×25",
      "type": "Ride",
-     "minutes": 121,
-     "load": 119
+     "minutes": 122,
+     "load": 125
     },
     {
      "date": "2026-12-13",
@@ -620,8 +620,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 75,
-     "load": 54
+     "minutes": 60,
+     "load": 42
     },
     {
      "date": "2026-12-15",
