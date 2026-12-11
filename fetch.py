@@ -376,11 +376,12 @@ def calendar_feed(aid, name, today):
         secs = e.get("moving_time") or 0
         uid = f"{ext or e.get('id')}@{aid}.training-app"
         lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}"]
-        timed = team and len(start) >= 16 and start[11:16] != "00:00"
+        # a team event, or a workout you gave a start time in the app: a timed event of its length
+        timed = len(start) >= 16 and start[11:16] != "00:00"
         if timed:
             local = dt.datetime.fromisoformat(start[:19]).replace(tzinfo=TZ)
-            mins = 60
-            m = re.search(r"^(?:Ride|Length): (?:(\d+)h(\d{2})?|(\d+) min)", e.get("description") or "", re.M)
+            mins = max(15, round(secs / 60)) if (secs and not team) else 60
+            m = team and re.search(r"^(?:Ride|Length): (?:(\d+)h(\d{2})?|(\d+) min)", e.get("description") or "", re.M)
             if m:
                 mins = int(m.group(3)) if m.group(3) else int(m.group(1)) * 60 + int(m.group(2) or 0)
             utc = lambda t: t.astimezone(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
