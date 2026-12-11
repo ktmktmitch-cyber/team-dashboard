@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 10, 6:27 PM",
+ "updated": "Thu Dec 10, 8:16 PM",
  "today": "2026-12-10",
  "riders": [
   {
@@ -7,13 +7,13 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 0.5,
+   "hours_this_week": 1.5,
    "hours_last_week": 9.1,
-   "hours_month": 8.1,
-   "hours_ytd": 378.2,
-   "miles_ytd": 5318,
-   "fitness": 49,
-   "form": -2,
+   "hours_month": 9.2,
+   "hours_ytd": 379.2,
+   "miles_ytd": 5336,
+   "fitness": 48,
+   "form": 2,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 0.5,
-     "miles": 11,
-     "rides": 1
+     "hours": 1.5,
+     "miles": 28,
+     "rides": 2
     }
    ],
    "trend": [
@@ -425,12 +425,23 @@
     },
     {
      "date": "2026-12-10",
-     "fitness": 48.7,
-     "fatigue": 50.8,
-     "form": -2.1
+     "fitness": 47.9,
+     "fatigue": 46.0,
+     "form": 1.9
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-10T18:02:59",
+     "date": "2026-12-10",
+     "name": "Endurance",
+     "type": "Ride",
+     "hours": 1.1,
+     "miles": 17.2,
+     "avg_watts": 220,
+     "np": 242,
+     "load": 83
+    },
     {
      "start": "2026-12-08T22:03:47",
      "date": "2026-12-08",
@@ -529,17 +540,6 @@
      "avg_watts": 130,
      "np": 157,
      "load": 48
-    },
-    {
-     "start": "2026-11-20T12:33:23",
-     "date": "2026-11-20",
-     "name": "You’ve Gotta Ask Yourself a Question: ‘Do I Feel Lucky?’",
-     "type": "Ride",
-     "hours": 1.0,
-     "miles": 16.6,
-     "avg_watts": 182,
-     "np": 270,
-     "load": 42
     }
    ],
    "planned": [
@@ -556,16 +556,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
-     "minutes": 121,
-     "load": 119
-    },
-    {
-     "date": "2026-12-11",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 120,
-     "load": 87
+     "minutes": 71,
+     "load": 81
     },
     {
      "date": "2026-12-11",
@@ -576,12 +568,20 @@
      "load": null
     },
     {
+     "date": "2026-12-11",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 150,
+     "load": 110
+    },
+    {
      "date": "2026-12-12",
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 255,
-     "load": 188
+     "minutes": 285,
+     "load": 211
     },
     {
      "date": "2026-12-12",
@@ -594,10 +594,10 @@
     {
      "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Threshold 2×25",
+     "name": "Sweet Spot 3×15",
      "type": "Ride",
-     "minutes": 122,
-     "load": 125
+     "minutes": 120,
+     "load": 109
     },
     {
      "date": "2026-12-13",
@@ -620,8 +620,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 42
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-15",
@@ -634,10 +634,10 @@
     {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Sweet Spot 3×15",
+     "name": "Sweet Spot Micro-Surges 2×15",
      "type": "Ride",
      "minutes": 120,
-     "load": 109
+     "load": 113
     },
     {
      "date": "2026-12-16",
@@ -690,7 +690,7 @@
     {
      "date": "2026-12-20",
      "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
+     "name": "Endurance",
      "type": "Ride",
      "minutes": 120,
      "load": 87
@@ -773,8 +773,8 @@
    "hours_month": 0.0,
    "hours_ytd": 0.0,
    "miles_ytd": 0,
-   "fitness": 3,
-   "form": -14,
+   "fitness": 2,
+   "form": -9,
    "eftp_watts": null,
    "eftp_wkg": null,
    "prs": [],
@@ -1155,15 +1155,15 @@
     },
     {
      "date": "2026-12-09",
-     "fitness": 1.1,
-     "fatigue": 6.0,
-     "form": -4.9
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     },
     {
      "date": "2026-12-10",
-     "fitness": 3.1,
-     "fatigue": 16.6,
-     "form": -13.6
+     "fitness": 2.0,
+     "fatigue": 11.4,
+     "form": -9.4
     }
    ],
    "recent_rides": [],
@@ -4040,10 +4040,10 @@
    "hours_month": 1.7,
    "hours_ytd": 4.8,
    "miles_ytd": 9,
-   "fitness": 16,
-   "form": -16,
-   "eftp_watts": 199,
-   "eftp_wkg": 2.58,
+   "fitness": 15,
+   "form": -12,
+   "eftp_watts": 198,
+   "eftp_wkg": 2.57,
    "prs": [
     {
      "rider": "Carmelo",
@@ -4463,15 +4463,15 @@
     },
     {
      "date": "2026-12-09",
-     "fitness": 14.0,
-     "fatigue": 23.3,
-     "form": -9.3
+     "fitness": 13.0,
+     "fatigue": 17.3,
+     "form": -4.3
     },
     {
      "date": "2026-12-10",
-     "fitness": 15.7,
-     "fatigue": 31.6,
-     "form": -15.9
+     "fitness": 14.7,
+     "fatigue": 26.6,
+     "form": -11.9
     }
    ],
    "recent_rides": [
@@ -4770,6 +4770,26 @@
  ],
  "feed": [
   {
+   "rider": "Carmelo",
+   "start": "2026-12-10T18:52:01",
+   "date": "2026-12-10",
+   "name": "Cardio",
+   "type": "Workout",
+   "hours": 0.2,
+   "miles": null,
+   "load": 1
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-10T18:02:59",
+   "date": "2026-12-10",
+   "name": "Endurance",
+   "type": "Ride",
+   "hours": 1.1,
+   "miles": 17.2,
+   "load": 83
+  },
+  {
    "rider": "Tin",
    "start": "2026-12-10T16:01:50",
    "date": "2026-12-10",
@@ -5048,26 +5068,6 @@
    "hours": 1.0,
    "miles": null,
    "load": 16
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-11-30T17:05:19",
-   "date": "2026-11-30",
-   "name": "Endurance",
-   "type": "VirtualRide",
-   "hours": 1.5,
-   "miles": null,
-   "load": 93
-  },
-  {
-   "rider": "Tin",
-   "start": "2026-11-30T17:03:36",
-   "date": "2026-11-30",
-   "name": "Indoor Cycling",
-   "type": "VirtualRide",
-   "hours": 1.5,
-   "miles": null,
-   "load": 40
   }
  ]
 }
