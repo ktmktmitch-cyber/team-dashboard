@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 10, 8:18 PM",
+ "updated": "Thu Dec 10, 8:27 PM",
  "today": "2026-12-10",
  "riders": [
   {
@@ -578,17 +578,25 @@
     {
      "date": "2026-12-12",
      "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2026-12-12",
+     "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
      "minutes": 285,
      "load": 211
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
@@ -598,14 +606,6 @@
      "type": "Ride",
      "minutes": 120,
      "load": 109
-    },
-    {
-     "date": "2026-12-13",
-     "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
-     "type": "WeightTraining",
-     "minutes": 50,
-     "load": null
     },
     {
      "date": "2026-12-14",
