@@ -378,8 +378,14 @@ def calendar_feed(aid, name, today):
         lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}"]
         # a team event, or a workout you gave a start time in the app: a timed event of its length
         timed = len(start) >= 16 and start[11:16] != "00:00"
+        local = dt.datetime.fromisoformat(start[:19]).replace(tzinfo=TZ) if timed else None
+        # intervals.icu keeps notes at midnight, so a team ride/meeting's time is read from its description
+        at = team and not timed and re.search(r"starts (\d{1,2}):(\d{2}) (AM|PM)", e.get("description") or "")
+        if at:
+            hour = int(at.group(1)) % 12 + (12 if at.group(3) == "PM" else 0)
+            local = dt.datetime.combine(day, dt.time(hour, int(at.group(2))), tzinfo=TZ)
+            timed = True
         if timed:
-            local = dt.datetime.fromisoformat(start[:19]).replace(tzinfo=TZ)
             mins = max(15, round(secs / 60)) if (secs and not team) else 60
             m = team and re.search(r"^(?:Ride|Length): (?:(\d+)h(\d{2})?|(\d+) min)", e.get("description") or "", re.M)
             if m:
