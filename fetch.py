@@ -193,6 +193,44 @@ def planned_workouts(aid, today):
     return sorted(out, key=lambda x: x["date"])[:30]
 
 
+REST_LOOKBACK_DAYS = 120  # the same history the app loads, so "last rest week" matches the rider's own app
+
+
+def is_hard(a):
+    """A hard session — the same test as the app (trends.ts isHardSession)."""
+    t = a.get("type") or ""
+    if not t or t == "WeightTraining":
+        return False
+    secs = a.get("moving_time") or 0
+    intensity = (a.get("icu_intensity") or 0) / 100
+    hrz = a.get("icu_hr_zone_times") or []
+    hr_high = sum(hrz[3:]) if hrz and all(isinstance(x, (int, float)) for x in hrz) else 0
+    if not re.search(r"ride|cycl|velomobile|handcycle|peloton|spin", t, re.I):
+        return (intensity >= 0.88 and secs >= 1200) or hr_high >= 900
+    z = [x.get("secs", 0) for x in (a.get("icu_zone_times") or []) if isinstance(x, dict) and str(x.get("id", "")).startswith("Z")]
+    if z and (sum(z[4:]) >= 360 or (z[3] if len(z) > 3 else 0) >= 1200):
+        return True
+    if intensity >= 0.85 and secs >= 2400:
+        return True
+    return not z and hr_high >= 900
+
+
+def week_loads(acts, today):
+    """Completed Monday weeks over the last REST_LOOKBACK_DAYS: summed activity training load (TSS) and
+    hard sessions — exactly how the app's planner totals a week to spot rest weeks (detectRestWeeks)."""
+    def monday_of(d):
+        return d - dt.timedelta(days=d.weekday())
+    dated = [(dt.date.fromisoformat(a["start_date_local"][:10]), a) for a in acts if a.get("start_date_local")]
+    out = []
+    monday = monday_of(today + dt.timedelta(days=6 - REST_LOOKBACK_DAYS))
+    while monday < monday_of(today):
+        week = [a for d, a in dated if monday <= d < monday + dt.timedelta(days=7)]
+        out.append({"week": monday.isoformat(), "load": round(sum(a.get("icu_training_load") or 0 for a in week)),
+                    "hard": sum(1 for a in week if is_hard(a))})
+        monday += dt.timedelta(days=7)
+    return out
+
+
 def rider_summary(aid, name, today):
     print(f"- {name} ({aid})")
     monday = today - dt.timedelta(days=today.weekday())
@@ -200,7 +238,7 @@ def rider_summary(aid, name, today):
     month_start = today.replace(day=1)
     year_start = today.replace(month=1, day=1)
     eight_weeks_start = monday - dt.timedelta(weeks=7)
-    oldest = min(year_start, eight_weeks_start, today - dt.timedelta(days=14))
+    oldest = min(year_start, eight_weeks_start, today - dt.timedelta(days=REST_LOOKBACK_DAYS))
 
     acts = get(f"/athlete/{aid}/activities", oldest=oldest.isoformat(), newest=today.isoformat())
     if acts is None:
@@ -295,6 +333,7 @@ def rider_summary(aid, name, today):
         "prs": [],
         "weeks": weeks,
         "trend": trend,
+        "weekly_load": week_loads(acts, today),
         "recent_rides": sorted(recent_rides, key=lambda r: r["start"], reverse=True)[:10],
         "planned": planned_workouts(aid, today),
     }
