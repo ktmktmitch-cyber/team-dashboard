@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 12, 2:39 AM",
+ "updated": "Sat Dec 12, 3:09 PM",
  "today": "2026-12-12",
  "riders": [
   {
@@ -7,13 +7,13 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 4.3,
+   "hours_this_week": 7.2,
    "hours_last_week": 9.1,
-   "hours_month": 11.9,
-   "hours_ytd": 382.0,
-   "miles_ytd": 5380,
+   "hours_month": 14.8,
+   "hours_ytd": 384.8,
+   "miles_ytd": 5437,
    "fitness": 53,
-   "form": -22,
+   "form": -20,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -87,9 +87,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 4.3,
-     "miles": 73,
-     "rides": 3
+     "hours": 7.2,
+     "miles": 129,
+     "rides": 4
     }
    ],
    "trend": [
@@ -425,12 +425,105 @@
     },
     {
      "date": "2026-12-12",
-     "fitness": 53.1,
-     "fatigue": 74.7,
-     "form": -21.6
+     "fitness": 52.7,
+     "fatigue": 72.4,
+     "form": -19.7
+    }
+   ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 214,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-24",
+     "load": 453,
+     "hard": 1
+    },
+    {
+     "week": "2026-08-31",
+     "load": 355,
+     "hard": 2
+    },
+    {
+     "week": "2026-09-07",
+     "load": 533,
+     "hard": 2
+    },
+    {
+     "week": "2026-09-14",
+     "load": 206,
+     "hard": 2
+    },
+    {
+     "week": "2026-09-21",
+     "load": 274,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-28",
+     "load": 485,
+     "hard": 1
+    },
+    {
+     "week": "2026-10-05",
+     "load": 267,
+     "hard": 1
+    },
+    {
+     "week": "2026-10-12",
+     "load": 206,
+     "hard": 1
+    },
+    {
+     "week": "2026-10-19",
+     "load": 400,
+     "hard": 3
+    },
+    {
+     "week": "2026-10-26",
+     "load": 208,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-02",
+     "load": 663,
+     "hard": 3
+    },
+    {
+     "week": "2026-11-09",
+     "load": 385,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-16",
+     "load": 287,
+     "hard": 2
+    },
+    {
+     "week": "2026-11-23",
+     "load": 190,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-30",
+     "load": 471,
+     "hard": 0
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-12T10:31:59",
+     "date": "2026-12-12",
+     "name": "Final Shootout?",
+     "type": "Ride",
+     "hours": 2.9,
+     "miles": 56.3,
+     "avg_watts": 192,
+     "np": 243,
+     "load": 168
+    },
     {
      "start": "2026-12-11T14:07:19",
      "date": "2026-12-11",
@@ -529,17 +622,6 @@
      "avg_watts": 210,
      "np": 223,
      "load": 123
-    },
-    {
-     "start": "2026-11-24T15:01:17",
-     "date": "2026-11-24",
-     "name": "Masabesic Rips",
-     "type": "MountainBikeRide",
-     "hours": 0.8,
-     "miles": 5.6,
-     "avg_watts": null,
-     "np": null,
-     "load": 28
     }
    ],
    "planned": [
@@ -586,10 +668,10 @@
     {
      "date": "2026-12-14",
      "category": "WORKOUT",
-     "name": "Endurance + 8 Sprints",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 91,
-     "load": 70
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-15",
@@ -605,7 +687,7 @@
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
      "minutes": 121,
-     "load": 129
+     "load": 119
     },
     {
      "date": "2026-12-16",
@@ -634,17 +716,17 @@
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Sweet Spot 3×20",
+     "name": "Endurance",
      "type": "Ride",
      "minutes": 120,
-     "load": 118
+     "load": 87
     },
     {
      "date": "2026-12-18",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
-     "type": "WeightTraining",
-     "minutes": 50,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
@@ -652,8 +734,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 90,
-     "load": 65
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-19",
@@ -666,10 +748,10 @@
     {
      "date": "2026-12-20",
      "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
+     "name": "Sweet Spot 3×20",
      "type": "Ride",
-     "minutes": 90,
-     "load": 65
+     "minutes": 120,
+     "load": 118
     },
     {
      "date": "2026-12-20",
@@ -690,7 +772,7 @@
     {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
+     "name": "Strength — Max Strength A",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -700,8 +782,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 90,
-     "load": 65
+     "minutes": 75,
+     "load": 54
     },
     {
      "date": "2026-12-22",
@@ -722,13 +804,21 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
+     "name": "Strength — Max Strength B",
+     "type": "WeightTraining",
+     "minutes": 50,
      "load": null
     },
     {
      "date": "2026-12-24",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-25",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -1148,6 +1238,88 @@
      "fitness": 4.2,
      "fatigue": 23.2,
      "form": -19.0
+    }
+   ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-24",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-31",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-07",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-14",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-21",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-28",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-05",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-12",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-19",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-26",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-02",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-09",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-23",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-30",
+     "load": 0,
+     "hard": 0
     }
    ],
    "recent_rides": [],
@@ -1614,6 +1786,88 @@
      "fitness": 4.9,
      "fatigue": 18.3,
      "form": -13.4
+    }
+   ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-24",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-31",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-07",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-14",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-21",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-28",
+     "load": 67,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-05",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-12",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-19",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-26",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-02",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-09",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 111,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-23",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-30",
+     "load": 0,
+     "hard": 0
     }
    ],
    "recent_rides": [
@@ -2117,6 +2371,88 @@
      "fitness": 36.3,
      "fatigue": 55.7,
      "form": -19.4
+    }
+   ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 140,
+     "hard": 1
+    },
+    {
+     "week": "2026-08-24",
+     "load": 72,
+     "hard": 1
+    },
+    {
+     "week": "2026-08-31",
+     "load": 76,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-07",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-14",
+     "load": 202,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-21",
+     "load": 350,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-28",
+     "load": 196,
+     "hard": 1
+    },
+    {
+     "week": "2026-10-05",
+     "load": 334,
+     "hard": 2
+    },
+    {
+     "week": "2026-10-12",
+     "load": 146,
+     "hard": 1
+    },
+    {
+     "week": "2026-10-19",
+     "load": 498,
+     "hard": 5
+    },
+    {
+     "week": "2026-10-26",
+     "load": 97,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-02",
+     "load": 376,
+     "hard": 3
+    },
+    {
+     "week": "2026-11-09",
+     "load": 6,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 268,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-23",
+     "load": 107,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-30",
+     "load": 500,
+     "hard": 5
     }
    ],
    "recent_rides": [
@@ -2848,6 +3184,88 @@
      "form": -24.4
     }
    ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-24",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-31",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-07",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-14",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-21",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-28",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-05",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-12",
+     "load": 116,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-19",
+     "load": 190,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-26",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-02",
+     "load": 85,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-09",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-23",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-30",
+     "load": 285,
+     "hard": 0
+    }
+   ],
    "recent_rides": [
     {
      "start": "2026-12-10T20:23:37",
@@ -3553,6 +3971,88 @@
      "form": -23.9
     }
    ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 249,
+     "hard": 2
+    },
+    {
+     "week": "2026-08-24",
+     "load": 225,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-31",
+     "load": 241,
+     "hard": 2
+    },
+    {
+     "week": "2026-09-07",
+     "load": 554,
+     "hard": 2
+    },
+    {
+     "week": "2026-09-14",
+     "load": 301,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-21",
+     "load": 180,
+     "hard": 1
+    },
+    {
+     "week": "2026-09-28",
+     "load": 251,
+     "hard": 2
+    },
+    {
+     "week": "2026-10-05",
+     "load": 260,
+     "hard": 2
+    },
+    {
+     "week": "2026-10-12",
+     "load": 466,
+     "hard": 3
+    },
+    {
+     "week": "2026-10-19",
+     "load": 449,
+     "hard": 3
+    },
+    {
+     "week": "2026-10-26",
+     "load": 429,
+     "hard": 1
+    },
+    {
+     "week": "2026-11-02",
+     "load": 82,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-09",
+     "load": 82,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 196,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-23",
+     "load": 535,
+     "hard": 2
+    },
+    {
+     "week": "2026-11-30",
+     "load": 451,
+     "hard": 0
+    }
+   ],
    "recent_rides": [
     {
      "start": "2026-12-11T14:22:49",
@@ -3891,13 +4391,13 @@
    "rider": "Carmelo",
    "state": "ok",
    "hidden_strava": 39,
-   "hours_this_week": 1.3,
+   "hours_this_week": 2.3,
    "hours_last_week": 2.4,
-   "hours_month": 2.7,
-   "hours_ytd": 5.8,
+   "hours_month": 3.7,
+   "hours_ytd": 6.8,
    "miles_ytd": 9,
-   "fitness": 17,
-   "form": -20,
+   "fitness": 16,
+   "form": -18,
    "eftp_watts": 198,
    "eftp_wkg": 2.57,
    "prs": [
@@ -3987,9 +4487,9 @@
     },
     {
      "week": "2026-12-07",
-     "hours": 1.3,
+     "hours": 2.3,
      "miles": 0,
-     "rides": 2
+     "rides": 3
     }
    ],
    "trend": [
@@ -4319,18 +4819,111 @@
     },
     {
      "date": "2026-12-11",
-     "fitness": 13.8,
-     "fatigue": 21.6,
-     "form": -7.8
+     "fitness": 12.8,
+     "fatigue": 15.7,
+     "form": -2.9
     },
     {
      "date": "2026-12-12",
-     "fitness": 16.7,
-     "fatigue": 36.7,
-     "form": -20.0
+     "fitness": 16.1,
+     "fatigue": 33.8,
+     "form": -17.7
+    }
+   ],
+   "weekly_load": [
+    {
+     "week": "2026-08-17",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-24",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-08-31",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-07",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-14",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-21",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-09-28",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-05",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-12",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-19",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-10-26",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-02",
+     "load": 0,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-09",
+     "load": 55,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-16",
+     "load": 56,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-23",
+     "load": 42,
+     "hard": 0
+    },
+    {
+     "week": "2026-11-30",
+     "load": 146,
+     "hard": 1
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-12T12:34:34",
+     "date": "2026-12-12",
+     "name": "Bloomington Cycling",
+     "type": "Ride",
+     "hours": 1.0,
+     "miles": null,
+     "avg_watts": 102,
+     "np": 103,
+     "load": 17
+    },
     {
      "start": "2026-12-11T20:22:56",
      "date": "2026-12-11",
@@ -4429,17 +5022,6 @@
      "avg_watts": null,
      "np": null,
      "load": 12
-    },
-    {
-     "start": "2026-11-16T21:34:43",
-     "date": "2026-11-16",
-     "name": "Night Ride",
-     "type": "Ride",
-     "hours": 0.3,
-     "miles": 0.0,
-     "avg_watts": null,
-     "np": null,
-     "load": 20
     }
    ],
    "planned": [
@@ -4593,6 +5175,26 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Carmelo",
+   "start": "2026-12-12T12:34:34",
+   "date": "2026-12-12",
+   "name": "Bloomington Cycling",
+   "type": "Ride",
+   "hours": 1.0,
+   "miles": null,
+   "load": 17
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-12T10:31:59",
+   "date": "2026-12-12",
+   "name": "Final Shootout?",
+   "type": "Ride",
+   "hours": 2.9,
+   "miles": 56.3,
+   "load": 168
+  },
   {
    "rider": "Carmelo",
    "start": "2026-12-11T20:22:56",
@@ -4872,26 +5474,6 @@
    "hours": 1.2,
    "miles": 21.2,
    "load": 70
-  },
-  {
-   "rider": "Rishabh",
-   "start": "2026-12-02T14:03:48",
-   "date": "2026-12-02",
-   "name": "Bloomington - 1h Recovery",
-   "type": "Ride",
-   "hours": 1.6,
-   "miles": 25.3,
-   "load": 73
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-12-02T14:02:13",
-   "date": "2026-12-02",
-   "name": "Cardio",
-   "type": "Workout",
-   "hours": 1.2,
-   "miles": null,
-   "load": 57
   }
  ]
 }
