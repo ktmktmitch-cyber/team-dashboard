@@ -2,9 +2,10 @@ name: Update dashboard
 
 on:
   schedule:
-    # Every hour at :07 (GitHub may start scheduled runs a few minutes late).
-    # The training app also adds your own newest rides live, so you see them right away.
-    - cron: "7 * * * *"
+    # Twice an hour. GitHub delays or drops scheduled runs when it's busy (some days only every
+    # few hours), so asking more often keeps the data close to hourly. The training app also
+    # adds your own newest rides live and rolls the weekly totals over on Mondays by itself.
+    - cron: "7,37 * * * *"
   workflow_dispatch: {}
 
 permissions:
