@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 16, 12:53 PM",
+ "updated": "Wed Dec 16, 6:57 PM",
  "today": "2026-12-16",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 17.5,
    "hours_ytd": 387.6,
    "miles_ytd": 5482,
-   "fitness": 52,
-   "form": -13,
+   "fitness": 51,
+   "form": -9,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -425,9 +425,9 @@
     },
     {
      "date": "2026-12-16",
-     "fitness": 52.3,
-     "fatigue": 65.1,
-     "form": -12.8
+     "fitness": 51.5,
+     "fatigue": 60.7,
+     "form": -9.2
     }
    ],
    "weekly_load": [
@@ -628,18 +628,10 @@
     {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 6,
+     "minutes": 10,
      "load": null
-    },
-    {
-     "date": "2026-12-16",
-     "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 45,
-     "load": 33
     },
     {
      "date": "2026-12-17",
@@ -647,7 +639,7 @@
      "name": "Threshold 3×15",
      "type": "Ride",
      "minutes": 120,
-     "load": 131
+     "load": 119
     },
     {
      "date": "2026-12-17",
@@ -670,8 +662,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 45,
-     "load": 33
+     "minutes": 60,
+     "load": 44
     },
     {
      "date": "2026-12-19",
@@ -708,10 +700,18 @@
     {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
      "load": null
+    },
+    {
+     "date": "2026-12-21",
+     "category": "WORKOUT",
+     "name": "Zone 2 Intervals 4×10",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 43
     },
     {
      "date": "2026-12-22",
@@ -719,7 +719,7 @@
      "name": "Sweet Spot Micro-Surges 2×15",
      "type": "Ride",
      "minutes": 150,
-     "load": 145
+     "load": 135
     },
     {
      "date": "2026-12-22",
@@ -732,10 +732,10 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Long Endurance",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 150,
-     "load": 110
+     "minutes": 120,
+     "load": 87
     },
     {
      "date": "2026-12-23",
@@ -3612,15 +3612,15 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.0,
+   "hours_this_week": 0.3,
    "hours_last_week": 6.1,
-   "hours_month": 13.7,
-   "hours_ytd": 203.3,
-   "miles_ytd": 2905,
-   "fitness": 45,
-   "form": -8,
-   "eftp_watts": 225,
-   "eftp_wkg": 3.31,
+   "hours_month": 14.0,
+   "hours_ytd": 203.7,
+   "miles_ytd": 2910,
+   "fitness": 44,
+   "form": -2,
+   "eftp_watts": 224,
+   "eftp_wkg": 3.29,
    "prs": [
     {
      "rider": "Tin",
@@ -3676,9 +3676,9 @@
     },
     {
      "week": "2026-12-14",
-     "hours": 0.0,
-     "miles": 0,
-     "rides": 0
+     "hours": 0.3,
+     "miles": 5,
+     "rides": 1
     }
    ],
    "trend": [
@@ -4008,15 +4008,15 @@
     },
     {
      "date": "2026-12-15",
-     "fitness": 45.5,
-     "fatigue": 55.5,
-     "form": -10.0
+     "fitness": 42.9,
+     "fatigue": 40.8,
+     "form": 2.1
     },
     {
      "date": "2026-12-16",
-     "fitness": 45.5,
-     "fatigue": 53.8,
-     "form": -8.4
+     "fitness": 43.7,
+     "fatigue": 45.2,
+     "form": -1.6
     }
    ],
    "weekly_load": [
@@ -4102,6 +4102,17 @@
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-16T12:43:24",
+     "date": "2026-12-16",
+     "name": "Zwift - Downtown Eruption in Watopia",
+     "type": "VirtualRide",
+     "hours": 0.3,
+     "miles": 4.6,
+     "avg_watts": 112,
+     "np": 114,
+     "load": 9
+    },
     {
      "start": "2026-12-12T10:31:36",
      "date": "2026-12-12",
@@ -4200,17 +4211,6 @@
      "avg_watts": 119,
      "np": 120,
      "load": 40
-    },
-    {
-     "start": "2026-11-29T13:02:16",
-     "date": "2026-11-29",
-     "name": "Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 1.0,
-     "miles": null,
-     "avg_watts": 143,
-     "np": 165,
-     "load": 51
     }
    ],
    "planned": [
@@ -4225,10 +4225,10 @@
     {
      "date": "2026-12-16",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 4×10",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 60,
-     "load": 43
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-17",
@@ -4241,10 +4241,10 @@
     {
      "date": "2026-12-17",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 60,
-     "load": 43
+     "minutes": 70,
+     "load": 50
     },
     {
      "date": "2026-12-18",
@@ -4273,10 +4273,10 @@
     {
      "date": "2026-12-20",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 4×10",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 43
+     "minutes": 120,
+     "load": 88
     },
     {
      "date": "2026-12-21",
@@ -4291,32 +4291,32 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 43
+     "minutes": 70,
+     "load": 51
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
+     "category": "WORKOUT",
+     "name": "Mobility — 5 min",
+     "type": "Workout",
+     "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-22",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 66
+    },
+    {
+     "date": "2026-12-22",
      "category": "WORKOUT",
      "name": "Strength — Deload A",
      "type": "WeightTraining",
      "minutes": 30,
      "load": null
-    },
-    {
-     "date": "2026-12-22",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-22",
-     "category": "WORKOUT",
-     "name": "Sweet Spot Micro-Surges 3×12",
-     "type": "Ride",
-     "minutes": 71,
-     "load": 81
     },
     {
      "date": "2026-12-23",
@@ -4353,7 +4353,7 @@
     {
      "date": "2026-12-24",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
+     "name": "Strength — Max Strength B",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -4369,18 +4369,18 @@
     {
      "date": "2026-12-25",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 5×10",
+     "name": "Zone 2 Intervals 6×10",
      "type": "Ride",
-     "minutes": 65,
-     "load": 48
+     "minutes": 75,
+     "load": 56
     },
     {
      "date": "2026-12-26",
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 200,
-     "load": 146
+     "minutes": 170,
+     "load": 124
     },
     {
      "date": "2026-12-26",
@@ -4393,23 +4393,31 @@
     {
      "date": "2026-12-27",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
      "load": null
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-27",
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 65,
-     "load": 46
+     "minutes": 75,
+     "load": 55
     },
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
+     "name": "Tempo / Sweet Spot Mixer 2×20",
+     "type": "Ride",
+     "minutes": 70,
+     "load": 71
+    },
+    {
+     "date": "2026-12-28",
+     "category": "WORKOUT",
+     "name": "Strength — Max Strength A",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -4420,6 +4428,14 @@
      "name": "Mobility — 5 min",
      "type": "Workout",
      "minutes": 5,
+     "load": null
+    },
+    {
+     "date": "2026-12-29",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
      "load": null
     }
    ],
@@ -5168,6 +5184,16 @@
  ],
  "feed": [
   {
+   "rider": "Tin",
+   "start": "2026-12-16T12:43:24",
+   "date": "2026-12-16",
+   "name": "Zwift - Downtown Eruption in Watopia",
+   "type": "VirtualRide",
+   "hours": 0.3,
+   "miles": 4.6,
+   "load": 9
+  },
+  {
    "rider": "Kyle",
    "start": "2026-12-15T16:51:38",
    "date": "2026-12-15",
@@ -5456,16 +5482,6 @@
    "hours": 0.7,
    "miles": null,
    "load": 43
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-12-05T16:01:26",
-   "date": "2026-12-05",
-   "name": "Bloomington Cycling",
-   "type": "Ride",
-   "hours": 0.2,
-   "miles": 0.0,
-   "load": 3
   }
  ]
 }
