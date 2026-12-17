@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 17, 1:19 PM",
+ "updated": "Thu Dec 17, 5:26 PM",
  "today": "2026-12-17",
  "riders": [
   {
@@ -7,13 +7,13 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 2.7,
+   "hours_this_week": 4.0,
    "hours_last_week": 7.2,
-   "hours_month": 17.5,
-   "hours_ytd": 387.6,
-   "miles_ytd": 5482,
-   "fitness": 54,
-   "form": -17,
+   "hours_month": 18.7,
+   "hours_ytd": 388.8,
+   "miles_ytd": 5506,
+   "fitness": 53,
+   "form": -16,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -40,6 +40,14 @@
      "wkg": 3.9,
      "date": "2026-11-03",
      "ride": "WAITER WAITER"
+    },
+    {
+     "rider": "Kyle",
+     "duration": "20 min",
+     "watts": 279,
+     "wkg": 3.5,
+     "date": "2026-12-17",
+     "ride": "2×20 min Threshold"
     }
    ],
    "weeks": [
@@ -87,9 +95,9 @@
     },
     {
      "week": "2026-12-14",
-     "hours": 2.7,
-     "miles": 45,
-     "rides": 2
+     "hours": 4.0,
+     "miles": 69,
+     "rides": 3
     }
    ],
    "trend": [
@@ -425,9 +433,9 @@
     },
     {
      "date": "2026-12-17",
-     "fitness": 53.5,
-     "fatigue": 71.0,
-     "form": -17.5
+     "fitness": 52.7,
+     "fatigue": 68.9,
+     "form": -16.2
     }
    ],
    "weekly_load": [
@@ -513,6 +521,17 @@
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-17T14:10:19",
+     "date": "2026-12-17",
+     "name": "2×20 min Threshold",
+     "type": "Ride",
+     "hours": 1.3,
+     "miles": 23.5,
+     "avg_watts": 225,
+     "np": 243,
+     "load": 104
+    },
     {
      "start": "2026-12-15T15:29:59",
      "date": "2026-12-15",
@@ -611,27 +630,16 @@
      "avg_watts": 198,
      "np": 213,
      "load": 70
-    },
-    {
-     "start": "2026-11-30T17:05:19",
-     "date": "2026-11-30",
-     "name": "Endurance",
-     "type": "VirtualRide",
-     "hours": 1.5,
-     "miles": null,
-     "avg_watts": 178,
-     "np": 181,
-     "load": 93
     }
    ],
    "planned": [
     {
      "date": "2026-12-17",
      "category": "WORKOUT",
-     "name": "Threshold 2×25",
+     "name": "2×20 min Threshold",
      "type": "Ride",
-     "minutes": 122,
-     "load": 138
+     "minutes": 67,
+     "load": 77
     },
     {
      "date": "2026-12-17",
@@ -654,8 +662,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 75,
-     "load": 55
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-19",
@@ -703,7 +711,7 @@
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
      "minutes": 151,
-     "load": 153
+     "load": 141
     },
     {
      "date": "2026-12-22",
@@ -716,10 +724,10 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 7×10",
+     "name": "Zone 2 Intervals 9×10",
      "type": "Ride",
-     "minutes": 90,
-     "load": 67
+     "minutes": 105,
+     "load": 78
     },
     {
      "date": "2026-12-23",
@@ -794,8 +802,8 @@
    "p3m_pr": true,
    "p12m": 315,
    "p12m_pr": true,
-   "p20m": 264,
-   "p20m_pr": false
+   "p20m": 279,
+   "p20m_pr": true
   },
   {
    "id": "i801718",
@@ -3556,13 +3564,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 0.3,
+   "hours_this_week": 1.3,
    "hours_last_week": 6.1,
-   "hours_month": 14.0,
-   "hours_ytd": 203.7,
-   "miles_ytd": 2910,
+   "hours_month": 15.0,
+   "hours_ytd": 204.7,
+   "miles_ytd": 2927,
    "fitness": 43,
-   "form": 3,
+   "form": -1,
    "eftp_watts": 224,
    "eftp_wkg": 3.29,
    "prs": [
@@ -3620,9 +3628,9 @@
     },
     {
      "week": "2026-12-14",
-     "hours": 0.3,
-     "miles": 5,
-     "rides": 1
+     "hours": 1.3,
+     "miles": 22,
+     "rides": 2
     }
    ],
    "trend": [
@@ -3958,9 +3966,9 @@
     },
     {
      "date": "2026-12-17",
-     "fitness": 42.5,
-     "fatigue": 39.4,
-     "form": 3.1
+     "fitness": 43.0,
+     "fatigue": 44.5,
+     "form": -1.5
     }
    ],
    "weekly_load": [
@@ -4046,6 +4054,17 @@
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-17T14:06:23",
+     "date": "2026-12-17",
+     "name": "Zwift - Cirque du Suffer in Paris",
+     "type": "VirtualRide",
+     "hours": 1.0,
+     "miles": 16.9,
+     "avg_watts": 101,
+     "np": 106,
+     "load": 22
+    },
     {
      "start": "2026-12-16T12:43:24",
      "date": "2026-12-16",
@@ -4144,17 +4163,6 @@
      "avg_watts": 140,
      "np": 180,
      "load": 31
-    },
-    {
-     "start": "2026-11-30T17:03:36",
-     "date": "2026-11-30",
-     "name": "Indoor Cycling",
-     "type": "VirtualRide",
-     "hours": 1.5,
-     "miles": null,
-     "avg_watts": 119,
-     "np": 120,
-     "load": 40
     }
    ],
    "planned": [
@@ -5105,6 +5113,46 @@
  "feed": [
   {
    "rider": "Tin",
+   "start": "2026-12-17T16:33:45",
+   "date": "2026-12-17",
+   "name": "Mobility — 6 min",
+   "type": "WeightTraining",
+   "hours": 0.8,
+   "miles": null,
+   "load": 16
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-17T16:27:24",
+   "date": "2026-12-17",
+   "name": "Strength — Max Strength A",
+   "type": "WeightTraining",
+   "hours": 0.8,
+   "miles": null,
+   "load": 18
+  },
+  {
+   "rider": "Kyle",
+   "start": "2026-12-17T14:10:19",
+   "date": "2026-12-17",
+   "name": "2×20 min Threshold",
+   "type": "Ride",
+   "hours": 1.3,
+   "miles": 23.5,
+   "load": 104
+  },
+  {
+   "rider": "Tin",
+   "start": "2026-12-17T14:06:23",
+   "date": "2026-12-17",
+   "name": "Zwift - Cirque du Suffer in Paris",
+   "type": "VirtualRide",
+   "hours": 1.0,
+   "miles": 16.9,
+   "load": 22
+  },
+  {
+   "rider": "Tin",
    "start": "2026-12-16T12:43:24",
    "date": "2026-12-16",
    "name": "Zwift - Downtown Eruption in Watopia",
@@ -5362,46 +5410,6 @@
    "hours": 3.2,
    "miles": 50.3,
    "load": 148
-  },
-  {
-   "rider": "Will",
-   "start": "2026-12-08T09:16:45",
-   "date": "2026-12-08",
-   "name": "MyWhoosh - Al Qudra",
-   "type": "VirtualRide",
-   "hours": 3.0,
-   "miles": 50.4,
-   "load": 118
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-12-07T13:04:57",
-   "date": "2026-12-07",
-   "name": "Strength",
-   "type": "WeightTraining",
-   "hours": 1.3,
-   "miles": null,
-   "load": 20
-  },
-  {
-   "rider": "Will",
-   "start": "2026-12-07T11:58:39",
-   "date": "2026-12-07",
-   "name": "MyWhoosh - Old Town Sprint",
-   "type": "VirtualRide",
-   "hours": 1.0,
-   "miles": 14.8,
-   "load": 24
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-12-06T19:08:58",
-   "date": "2026-12-06",
-   "name": "Peloton - 45 min Just Ride",
-   "type": "Ride",
-   "hours": 0.7,
-   "miles": null,
-   "load": 43
   }
  ]
 }
