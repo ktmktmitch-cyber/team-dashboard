@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 18, 2:40 PM",
+ "updated": "Fri Dec 18, 6:34 PM",
  "today": "2026-12-18",
  "riders": [
   {
@@ -1947,8 +1947,8 @@
    "hours_month": 11.5,
    "hours_ytd": 96.6,
    "miles_ytd": 1311,
-   "fitness": 32,
-   "form": -1,
+   "fitness": 30,
+   "form": 7,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -2354,15 +2354,15 @@
     },
     {
      "date": "2026-12-17",
-     "fitness": 31.7,
-     "fatigue": 31.4,
-     "form": 0.3
+     "fitness": 29.7,
+     "fatigue": 20.1,
+     "form": 9.6
     },
     {
      "date": "2026-12-18",
-     "fitness": 32.0,
-     "fatigue": 33.2,
-     "form": -1.2
+     "fitness": 30.0,
+     "fatigue": 23.4,
+     "form": 6.6
     }
    ],
    "weekly_load": [
@@ -2595,29 +2595,13 @@
     {
      "date": "2026-12-20",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
-    },
-    {
-     "date": "2026-12-20",
-     "category": "WORKOUT",
      "name": "3h Endurance",
      "type": "Ride",
      "minutes": 180,
      "load": 135
     },
     {
-     "date": "2026-12-21",
-     "category": "WORKOUT",
-     "name": "Sweet Spot 2×10",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 67
-    },
-    {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation A",
      "type": "WeightTraining",
@@ -2625,7 +2609,7 @@
      "load": null
     },
     {
-     "date": "2026-12-22",
+     "date": "2026-12-21",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -2633,15 +2617,15 @@
      "load": null
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-22",
      "category": "WORKOUT",
-     "name": "Tempo 2×15",
+     "name": "Tempo / Sweet Spot Mixer 2×20",
      "type": "Ride",
-     "minutes": 75,
-     "load": 66
+     "minutes": 70,
+     "load": 71
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-22",
      "category": "WORKOUT",
      "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
@@ -2649,44 +2633,36 @@
      "load": null
     },
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 47
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
     },
     {
      "date": "2026-12-24",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 10,
      "load": null
     },
     {
      "date": "2026-12-25",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 5×10",
+     "name": "Sweet Spot 2×10",
      "type": "Ride",
-     "minutes": 65,
-     "load": 47
-    },
-    {
-     "date": "2026-12-25",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
+     "minutes": 75,
+     "load": 67
     },
     {
      "date": "2026-12-26",
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 165,
-     "load": 120
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-26",
@@ -2698,6 +2674,54 @@
     },
     {
      "date": "2026-12-27",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-28",
+     "category": "WORKOUT",
+     "name": "Zone 2 Intervals 7×10",
+     "type": "Ride",
+     "minutes": 90,
+     "load": 67
+    },
+    {
+     "date": "2026-12-28",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation A",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-29",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2026-12-30",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 90,
+     "load": 65
+    },
+    {
+     "date": "2026-12-30",
+     "category": "WORKOUT",
+     "name": "Strength — Anatomical Adaptation B",
+     "type": "WeightTraining",
+     "minutes": 45,
+     "load": null
+    },
+    {
+     "date": "2026-12-31",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -3532,13 +3556,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 1.3,
+   "hours_this_week": 2.3,
    "hours_last_week": 6.1,
-   "hours_month": 15.0,
-   "hours_ytd": 204.7,
-   "miles_ytd": 2927,
+   "hours_month": 16.0,
+   "hours_ytd": 205.7,
+   "miles_ytd": 2944,
    "fitness": 41,
-   "form": 9,
+   "form": 6,
    "eftp_watts": 224,
    "eftp_wkg": 3.29,
    "prs": [
@@ -3596,9 +3620,9 @@
     },
     {
      "week": "2026-12-14",
-     "hours": 1.3,
-     "miles": 22,
-     "rides": 2
+     "hours": 2.3,
+     "miles": 39,
+     "rides": 3
     }
    ],
    "trend": [
@@ -3934,9 +3958,9 @@
     },
     {
      "date": "2026-12-18",
-     "fitness": 40.7,
-     "fatigue": 31.9,
-     "form": 8.8
+     "fitness": 41.3,
+     "fatigue": 35.3,
+     "form": 5.9
     }
    ],
    "weekly_load": [
@@ -4022,6 +4046,17 @@
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-18T15:44:19",
+     "date": "2026-12-18",
+     "name": "Zwift - Southern Coast Cruise in Watopia",
+     "type": "VirtualRide",
+     "hours": 1.0,
+     "miles": 17.1,
+     "avg_watts": 111,
+     "np": 114,
+     "load": 26
+    },
     {
      "start": "2026-12-17T14:06:23",
      "date": "2026-12-17",
@@ -4120,17 +4155,6 @@
      "avg_watts": 146,
      "np": 166,
      "load": 31
-    },
-    {
-     "start": "2026-12-02T23:05:59",
-     "date": "2026-12-02",
-     "name": "Night Virtual Ride",
-     "type": "VirtualRide",
-     "hours": 0.5,
-     "miles": 9.0,
-     "avg_watts": 140,
-     "np": 180,
-     "load": 31
     }
    ],
    "planned": [
@@ -4164,7 +4188,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 120,
-     "load": 88
+     "load": 87
     },
     {
      "date": "2026-12-21",
@@ -4188,7 +4212,7 @@
      "name": "Sweet Spot 2×10",
      "type": "Ride",
      "minutes": 100,
-     "load": 85
+     "load": 80
     },
     {
      "date": "2026-12-22",
@@ -4228,7 +4252,7 @@
      "name": "Zone 2 Intervals 7×10",
      "type": "Ride",
      "minutes": 85,
-     "load": 63
+     "load": 62
     },
     {
      "date": "2026-12-25",
@@ -4252,7 +4276,7 @@
      "name": "Long Endurance",
      "type": "Ride",
      "minutes": 225,
-     "load": 167
+     "load": 166
     },
     {
      "date": "2026-12-26",
@@ -4276,7 +4300,7 @@
      "name": "Zone 2 Intervals 6×10",
      "type": "Ride",
      "minutes": 80,
-     "load": 59
+     "load": 58
     },
     {
      "date": "2026-12-28",
@@ -4316,7 +4340,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 80,
-     "load": 58
+     "load": 59
     },
     {
      "date": "2026-12-30",
@@ -4340,7 +4364,7 @@
      "name": "Zone 2 Intervals 6×10",
      "type": "Ride",
      "minutes": 80,
-     "load": 59
+     "load": 58
     },
     {
      "date": "2026-12-31",
@@ -5065,6 +5089,16 @@
  "feed": [
   {
    "rider": "Tin",
+   "start": "2026-12-18T15:44:19",
+   "date": "2026-12-18",
+   "name": "Zwift - Southern Coast Cruise in Watopia",
+   "type": "VirtualRide",
+   "hours": 1.0,
+   "miles": 17.1,
+   "load": 26
+  },
+  {
+   "rider": "Tin",
    "start": "2026-12-17T16:33:45",
    "date": "2026-12-17",
    "name": "Mobility — 6 min",
@@ -5352,16 +5386,6 @@
    "hours": 0.5,
    "miles": 10.9,
    "load": 28
-  },
-  {
-   "rider": "Tin",
-   "start": "2026-12-08T14:32:44",
-   "date": "2026-12-08",
-   "name": "Bloomington Road Cycling",
-   "type": "Ride",
-   "hours": 3.2,
-   "miles": 50.3,
-   "load": 148
   }
  ]
 }
