@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 18, 9:54 AM",
+ "updated": "Fri Dec 18, 2:40 PM",
  "today": "2026-12-18",
  "riders": [
   {
@@ -684,10 +684,10 @@
     {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 3×10",
+     "name": "Endurance",
      "type": "Ride",
      "minutes": 45,
-     "load": 31
+     "load": 33
     },
     {
      "date": "2026-12-21",
