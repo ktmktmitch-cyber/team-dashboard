@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 19, 1:46 PM",
+ "updated": "Sat Dec 19, 5:00 PM",
  "today": "2026-12-19",
  "riders": [
   {
@@ -7,10 +7,10 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 4.0,
+   "hours_this_week": 5.5,
    "hours_last_week": 7.2,
-   "hours_month": 18.7,
-   "hours_ytd": 388.8,
+   "hours_month": 20.3,
+   "hours_ytd": 390.3,
    "miles_ytd": 5506,
    "fitness": 52,
    "form": -9,
@@ -95,9 +95,9 @@
     },
     {
      "week": "2026-12-14",
-     "hours": 4.0,
+     "hours": 5.5,
      "miles": 69,
-     "rides": 3
+     "rides": 4
     }
    ],
    "trend": [
@@ -433,9 +433,9 @@
     },
     {
      "date": "2026-12-19",
-     "fitness": 51.8,
-     "fatigue": 60.5,
-     "form": -8.7
+     "fitness": 51.9,
+     "fatigue": 60.9,
+     "form": -9.1
     }
    ],
    "weekly_load": [
@@ -521,6 +521,17 @@
     }
    ],
    "recent_rides": [
+    {
+     "start": "2026-12-19T14:55:07",
+     "date": "2026-12-19",
+     "name": "Endurance",
+     "type": "VirtualRide",
+     "hours": 1.5,
+     "miles": null,
+     "avg_watts": 182,
+     "np": 185,
+     "load": 69
+    },
     {
      "start": "2026-12-17T14:10:19",
      "date": "2026-12-17",
@@ -619,17 +630,6 @@
      "avg_watts": 176,
      "np": 195,
      "load": 133
-    },
-    {
-     "start": "2026-12-02T14:11:18",
-     "date": "2026-12-02",
-     "name": "Tempo 2×20",
-     "type": "Ride",
-     "hours": 1.2,
-     "miles": 21.2,
-     "avg_watts": 198,
-     "np": 213,
-     "load": 70
     }
    ],
    "planned": [
@@ -644,10 +644,10 @@
     {
      "date": "2026-12-19",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 7×10",
+     "name": "Endurance",
      "type": "Ride",
      "minutes": 90,
-     "load": 66
+     "load": 65
     },
     {
      "date": "2026-12-20",
@@ -5016,6 +5016,16 @@
  ],
  "feed": [
   {
+   "rider": "Kyle",
+   "start": "2026-12-19T14:55:07",
+   "date": "2026-12-19",
+   "name": "Endurance",
+   "type": "VirtualRide",
+   "hours": 1.5,
+   "miles": null,
+   "load": 69
+  },
+  {
    "rider": "Tin",
    "start": "2026-12-18T15:44:19",
    "date": "2026-12-18",
@@ -5304,16 +5314,6 @@
    "hours": 0.3,
    "miles": 0.1,
    "load": 22
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-12-08T22:03:47",
-   "date": "2026-12-08",
-   "name": "Bloomington - Sweet Spot 3×15",
-   "type": "Ride",
-   "hours": 0.5,
-   "miles": 10.9,
-   "load": 28
   }
  ]
 }
