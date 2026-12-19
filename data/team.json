@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 19, 9:34 AM",
+ "updated": "Sat Dec 19, 1:46 PM",
  "today": "2026-12-19",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 18.7,
    "hours_ytd": 388.8,
    "miles_ytd": 5506,
-   "fitness": 54,
-   "form": -19,
+   "fitness": 52,
+   "form": -9,
    "eftp_watts": 289,
    "eftp_wkg": 3.58,
    "prs": [
@@ -427,15 +427,15 @@
     },
     {
      "date": "2026-12-18",
-     "fitness": 52.3,
-     "fatigue": 64.1,
-     "form": -11.8
+     "fitness": 51.5,
+     "fatigue": 59.7,
+     "form": -8.2
     },
     {
      "date": "2026-12-19",
-     "fitness": 54.2,
-     "fatigue": 73.4,
-     "form": -19.2
+     "fitness": 51.8,
+     "fatigue": 60.5,
+     "form": -8.7
     }
    ],
    "weekly_load": [
@@ -644,18 +644,10 @@
     {
      "date": "2026-12-19",
      "category": "WORKOUT",
-     "name": "3h Endurance",
+     "name": "Zone 2 Intervals 7×10",
      "type": "Ride",
-     "minutes": 180,
-     "load": 134
-    },
-    {
-     "date": "2026-12-20",
-     "category": "WORKOUT",
-     "name": "3h Endurance",
-     "type": "Ride",
-     "minutes": 180,
-     "load": 134
+     "minutes": 90,
+     "load": 66
     },
     {
      "date": "2026-12-20",
@@ -666,12 +658,20 @@
      "load": null
     },
     {
+     "date": "2026-12-20",
+     "category": "WORKOUT",
+     "name": "Zone 2 Intervals 10×10",
+     "type": "Ride",
+     "minutes": 120,
+     "load": 90
+    },
+    {
      "date": "2026-12-21",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 45,
-     "load": 33
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-21",
@@ -684,10 +684,10 @@
     {
      "date": "2026-12-22",
      "category": "WORKOUT",
-     "name": "Sweet Spot 3×20",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 150,
-     "load": 141
+     "minutes": 135,
+     "load": 99
     },
     {
      "date": "2026-12-22",
@@ -700,10 +700,10 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
-     "minutes": 60,
-     "load": 44
+     "minutes": 151,
+     "load": 141
     },
     {
      "date": "2026-12-23",
@@ -784,6 +784,22 @@
      "type": "Ride",
      "minutes": 150,
      "load": 110
+    },
+    {
+     "date": "2027-01-01",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-01",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 60,
+     "load": 44
     }
    ],
    "p5s": 1132,
