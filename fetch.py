@@ -11,6 +11,7 @@ Who is on the dashboard:
 
 import base64
 import datetime as dt
+import gzip
 import json
 import os
 import re
@@ -84,6 +85,27 @@ def get(path, **params):
     return None
 
 
+def send(method, path, body):
+    """POST/PUT JSON to intervals.icu. Returns True on success; never stops the run."""
+    data = json.dumps(body).encode("utf-8")
+    for attempt in range(3):
+        headers = dict(_auth_header(), **{"Content-Type": "application/json"})
+        req = urllib.request.Request(f"{API}{path}", data=data, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                resp.read()
+                return True
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or e.code >= 500:
+                time.sleep(5 * (attempt + 1))
+                continue
+            print(f"  ! {e.code} on {method} {path}: {e.read().decode('utf-8', 'replace')[:200]}")
+            return False
+        except urllib.error.URLError:
+            time.sleep(5 * (attempt + 1))
+    return False
+
+
 # ---------------------------------------------------------------- roster
 
 def load_settings():
@@ -112,6 +134,9 @@ def _athlete_list(answer):
     return out
 
 
+COACH = {"id": None, "name": None}
+
+
 def find_riders(settings):
     riders = {}
     me = get("/athlete/0")
@@ -121,6 +146,8 @@ def find_riders(settings):
                  "update the INTERVALS_API_KEY secret on GitHub. Paste only the key itself.")
     if me.get("id"):
         riders[str(me["id"])] = me.get("name") or str(me["id"])
+        COACH["id"] = str(me["id"])
+        COACH["name"] = me.get("name") or str(me["id"])
     found = _athlete_list(get("/athletes"))
     if not found:  # older route: the coach's athlete summary lists coached athletes
         found = _athlete_list(get("/athlete/0/athlete-summary.json"))
@@ -393,6 +420,58 @@ def rider_declined(aid):
     return set()
 
 
+# ---------------------------------------------------------------- team note for the Training App
+# The Training App shows each rider their team from a hidden note in their own intervals.icu
+# calendar, so only the coach and the coach's riders can read the standings. The note holds this
+# run's team data (gzip + base64 to keep it small). Same id as the app's own coach publishing, so
+# the app and this script update the same note.
+
+TEAM_NOTE_DATE = "2099-12-30"
+
+
+def team_note_id():
+    return f"trainingapp-team-{COACH['id']}"
+
+
+def team_note(data):
+    doc = {
+        "app": "trainingapp-team",
+        "v": 1,
+        "coach": {"id": COACH["id"], "name": COACH["name"]},
+        "source": "action",
+        "savedAt": int(time.time() * 1000),
+        "gz": base64.b64encode(gzip.compress(json.dumps(data, ensure_ascii=False).encode("utf-8"))).decode("ascii"),
+    }
+    return {
+        "category": "NOTE",
+        "start_date_local": f"{TEAM_NOTE_DATE}T00:00:00",
+        "type": "Note",
+        "name": "Training App team (used by the app — please keep)",
+        "description": json.dumps(doc, separators=(",", ":")),
+        "external_id": team_note_id(),
+    }
+
+
+def share_team(data, settings):
+    if not COACH["id"]:
+        return
+    note = team_note(data)
+    ok, failed = 0, []
+    for r in data["riders"]:
+        if r.get("state") != "ok":
+            continue
+        if send("POST", f"/athlete/{r['id']}/events/bulk?upsert=true", [note]):
+            ok += 1
+        else:
+            failed.append(r["rider"])
+    # Riders hidden in riders.json no longer see the team
+    for aid in settings["hide"]:
+        send("PUT", f"/athlete/{aid}/events/bulk-delete", [{"external_id": team_note_id()}])
+    total = ok + len(failed)
+    print(f"Team note ({len(note['description'])} chars) shared with {ok} of {total} riders"
+          + (f"; couldn't write to: {', '.join(failed)}" if failed else "") + ".")
+
+
 def calendar_feed(aid, name, today):
     events = get(f"/athlete/{aid}/events", oldest=(today - dt.timedelta(days=7)).isoformat(),
                  newest=(today + dt.timedelta(days=56)).isoformat()) or []
@@ -484,6 +563,13 @@ def main():
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
     with open(os.path.join(HERE, "data", "team.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    # The same numbers, privately, in each rider's intervals.icu calendar for the Training App
+    try:
+        share_team(data, settings)
+    except SystemExit:
+        raise
+    except Exception as e:  # sharing failing shouldn't stop the dashboard
+        print(f"Team note: {e}")
     # Calendar feeds riders subscribe to (Settings -> Your calendar app in Training App)
     os.makedirs(os.path.join(HERE, "site", "cal"), exist_ok=True)
     feeds = 0
