@@ -433,6 +433,15 @@ def team_note_id():
     return f"trainingapp-team-{COACH['id']}"
 
 
+def feed_base():
+    """Where this repository's GitHub Pages site serves riders' calendar feeds (site/cal/)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" not in repo:
+        return None
+    owner, name = repo.split("/", 1)
+    return f"https://{owner.lower()}.github.io/{name}/cal/"
+
+
 def team_note(data):
     doc = {
         "app": "trainingapp-team",
@@ -440,6 +449,7 @@ def team_note(data):
         "coach": {"id": COACH["id"], "name": COACH["name"]},
         "source": "action",
         "savedAt": int(time.time() * 1000),
+        "feed": feed_base(),
         "gz": base64.b64encode(gzip.compress(json.dumps(data, ensure_ascii=False).encode("utf-8"))).decode("ascii"),
     }
     return {
