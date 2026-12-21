@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 20, 6:11 PM",
+ "updated": "Sun Dec 20, 7:21 PM",
  "today": "2026-12-20",
  "riders": [
   {
@@ -4107,8 +4107,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot 2×10",
      "type": "Ride",
-     "minutes": 75,
-     "load": 66
+     "minutes": 115,
+     "load": 97
     },
     {
      "date": "2026-12-21",
@@ -4132,7 +4132,7 @@
      "name": "Tempo 2×15",
      "type": "Ride",
      "minutes": 75,
-     "load": 66
+     "load": 61
     },
     {
      "date": "2026-12-23",
@@ -4145,10 +4145,18 @@
     {
      "date": "2026-12-24",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 10,
+     "minutes": 6,
      "load": null
+    },
+    {
+     "date": "2026-12-24",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2026-12-25",
@@ -4163,16 +4171,16 @@
      "category": "WORKOUT",
      "name": "Zone 2 Intervals 7×10",
      "type": "Ride",
-     "minutes": 85,
-     "load": 63
+     "minutes": 90,
+     "load": 67
     },
     {
      "date": "2026-12-26",
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 175,
-     "load": 128
+     "minutes": 270,
+     "load": 200
     },
     {
      "date": "2026-12-26",
@@ -4195,8 +4203,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 225,
-     "load": 167
+     "minutes": 170,
+     "load": 124
     },
     {
      "date": "2026-12-28",
@@ -4219,8 +4227,8 @@
      "category": "WORKOUT",
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
-     "minutes": 71,
-     "load": 89
+     "minutes": 121,
+     "load": 129
     },
     {
      "date": "2026-12-29",
@@ -4233,10 +4241,10 @@
     {
      "date": "2026-12-30",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 10×10",
+     "name": "Zone 2 Intervals 3×10",
      "type": "Ride",
-     "minutes": 120,
-     "load": 90
+     "minutes": 45,
+     "load": 32
     },
     {
      "date": "2026-12-30",
@@ -4251,8 +4259,8 @@
      "category": "WORKOUT",
      "name": "VO2max 4×4",
      "type": "Ride",
-     "minutes": 73,
-     "load": 84
+     "minutes": 93,
+     "load": 100
     },
     {
      "date": "2026-12-31",
@@ -4275,8 +4283,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 44
+     "minutes": 45,
+     "load": 32
     },
     {
      "date": "2027-01-01",
