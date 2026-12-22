@@ -258,6 +258,22 @@ def week_loads(acts, today):
     return out
 
 
+def day_loads(acts, today):
+    """Daily training load (TSS) and hard sessions for the REST_LOOKBACK_DAYS before today, oldest first —
+    so the app can spot a rest week on any 7 days in a row, not just a Monday–Sunday week."""
+    start = today - dt.timedelta(days=REST_LOOKBACK_DAYS)
+    n = REST_LOOKBACK_DAYS
+    load, hard = [0.0] * n, [0] * n
+    for a in acts:
+        if not a.get("start_date_local"):
+            continue
+        i = (dt.date.fromisoformat(a["start_date_local"][:10]) - start).days
+        if 0 <= i < n:
+            load[i] += a.get("icu_training_load") or 0
+            hard[i] += 1 if is_hard(a) else 0
+    return {"from": start.isoformat(), "load": [round(x) for x in load], "hard": hard}
+
+
 def rider_summary(aid, name, today):
     print(f"- {name} ({aid})")
     monday = today - dt.timedelta(days=today.weekday())
@@ -361,6 +377,7 @@ def rider_summary(aid, name, today):
         "weeks": weeks,
         "trend": trend,
         "weekly_load": week_loads(acts, today),
+        "daily_load": day_loads(acts, today),
         "recent_rides": sorted(recent_rides, key=lambda r: r["start"], reverse=True)[:10],
         "planned": planned_workouts(aid, today),
     }
