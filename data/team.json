@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 22, 9:49 AM",
+ "updated": "Tue Dec 22, 1:13 PM",
  "today": "2026-12-22",
  "riders": [
   {
@@ -4699,8 +4699,8 @@
    "hours_month": 19.1,
    "hours_ytd": 208.8,
    "miles_ytd": 2997,
-   "fitness": 46,
-   "form": -20,
+   "fitness": 43,
+   "form": -8,
    "eftp_watts": 223,
    "eftp_wkg": 3.17,
    "prs": [
@@ -5090,15 +5090,15 @@
     },
     {
      "date": "2026-12-21",
-     "fitness": 44.3,
-     "fatigue": 56.1,
-     "form": -11.8
+     "fitness": 41.1,
+     "fatigue": 38.1,
+     "form": 3.0
     },
     {
      "date": "2026-12-22",
-     "fitness": 46.4,
-     "fatigue": 66.6,
-     "form": -20.2
+     "fitness": 43.3,
+     "fatigue": 51.0,
+     "form": -7.7
     }
    ],
    "weekly_load": [
@@ -5663,10 +5663,10 @@
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 120,
-     "load": 87
+     "minutes": 135,
+     "load": 99
     },
     {
      "date": "2026-12-29",
@@ -5681,8 +5681,8 @@
      "category": "WORKOUT",
      "name": "Tempo / Sweet Spot Mixer 2×20",
      "type": "Ride",
-     "minutes": 115,
-     "load": 100
+     "minutes": 70,
+     "load": 71
     },
     {
      "date": "2026-12-29",
@@ -5721,8 +5721,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 44
+     "minutes": 45,
+     "load": 32
     },
     {
      "date": "2027-01-01",
@@ -5737,8 +5737,8 @@
      "category": "WORKOUT",
      "name": "Recovery Spin",
      "type": "Ride",
-     "minutes": 40,
-     "load": 17
+     "minutes": 30,
+     "load": 12
     },
     {
      "date": "2027-01-02",
@@ -5758,6 +5758,22 @@
     },
     {
      "date": "2027-01-03",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-04",
+     "category": "WORKOUT",
+     "name": "Endurance + 6 Sprints",
+     "type": "Ride",
+     "minutes": 194,
+     "load": 146
+    },
+    {
+     "date": "2027-01-04",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
