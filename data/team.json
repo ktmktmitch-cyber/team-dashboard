@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 22, 1:13 PM",
+ "updated": "Tue Dec 22, 6:30 PM",
  "today": "2026-12-22",
  "riders": [
   {
@@ -5665,8 +5665,8 @@
      "category": "WORKOUT",
      "name": "Endurance + Cadence Drills",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 105,
+     "load": 76
     },
     {
      "date": "2026-12-29",
@@ -5682,7 +5682,7 @@
      "name": "Tempo / Sweet Spot Mixer 2×20",
      "type": "Ride",
      "minutes": 70,
-     "load": 71
+     "load": 66
     },
     {
      "date": "2026-12-29",
@@ -5722,7 +5722,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 45,
-     "load": 32
+     "load": 33
     },
     {
      "date": "2027-01-01",
@@ -5738,7 +5738,7 @@
      "name": "Recovery Spin",
      "type": "Ride",
      "minutes": 30,
-     "load": 12
+     "load": 13
     },
     {
      "date": "2027-01-02",
