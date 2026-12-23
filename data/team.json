@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 23, 5:51 AM",
+ "updated": "Wed Dec 23, 12:51 PM",
  "today": "2026-12-23",
  "riders": [
   {
@@ -891,7 +891,7 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
+     "name": "Strength — Max Strength B",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -963,10 +963,10 @@
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 7×10",
+     "name": "Zone 2 Intervals 3×10",
      "type": "Ride",
-     "minutes": 90,
-     "load": 66
+     "minutes": 45,
+     "load": 32
     },
     {
      "date": "2027-01-01",
@@ -981,8 +981,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 60,
-     "load": 44
+     "minutes": 45,
+     "load": 33
     },
     {
      "date": "2027-01-02",
@@ -1023,6 +1023,22 @@
      "type": "Ride",
      "minutes": 239,
      "load": 180
+    },
+    {
+     "date": "2027-01-05",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-05",
+     "category": "WORKOUT",
+     "name": "Endurance + Tempo 2×10",
+     "type": "Ride",
+     "minutes": 301,
+     "load": 227
     }
    ],
    "p5s": 1221,
@@ -5577,34 +5593,26 @@
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Endurance + Cadence Drills",
+     "name": "Endurance",
      "type": "Ride",
      "minutes": 105,
-     "load": 76
+     "load": 77
     },
     {
      "date": "2026-12-29",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 6 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 6,
      "load": null
     },
     {
      "date": "2026-12-29",
      "category": "WORKOUT",
-     "name": "Tempo / Sweet Spot Mixer 2×20",
+     "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
-     "minutes": 70,
-     "load": 66
-    },
-    {
-     "date": "2026-12-29",
-     "category": "WORKOUT",
-     "name": "Strength — Deload B",
-     "type": "WeightTraining",
-     "minutes": 30,
-     "load": null
+     "minutes": 151,
+     "load": 152
     },
     {
      "date": "2026-12-30",
@@ -5617,17 +5625,25 @@
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Threshold 3×8",
+     "name": "VO2max 5×4",
      "type": "Ride",
-     "minutes": 121,
-     "load": 103
+     "minutes": 75,
+     "load": 92
     },
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
+     "name": "Mobility — 4 min",
      "type": "Workout",
-     "minutes": 5,
+     "minutes": 4,
+     "load": null
+    },
+    {
+     "date": "2026-12-31",
+     "category": "WORKOUT",
+     "name": "Strength — Deload A",
+     "type": "WeightTraining",
+     "minutes": 30,
      "load": null
     },
     {
@@ -5688,6 +5704,22 @@
     },
     {
      "date": "2027-01-04",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-05",
+     "category": "WORKOUT",
+     "name": "Endurance + Tempo 2×10",
+     "type": "Ride",
+     "minutes": 195,
+     "load": 148
+    },
+    {
+     "date": "2027-01-05",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
