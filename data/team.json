@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 23, 12:51 PM",
+ "updated": "Wed Dec 23, 5:49 PM",
  "today": "2026-12-23",
  "riders": [
   {
@@ -7,13 +7,13 @@
    "rider": "Kyle",
    "state": "ok",
    "hidden_strava": 20,
-   "hours_this_week": 1.8,
+   "hours_this_week": 2.9,
    "hours_last_week": 5.5,
-   "hours_month": 22.1,
-   "hours_ytd": 392.2,
-   "miles_ytd": 5535,
-   "fitness": 53,
-   "form": -11,
+   "hours_month": 23.2,
+   "hours_ytd": 393.3,
+   "miles_ytd": 5553,
+   "fitness": 54,
+   "form": -18,
    "eftp_watts": 288,
    "eftp_wkg": 3.57,
    "prs": [
@@ -95,9 +95,9 @@
     },
     {
      "week": "2026-12-21",
-     "hours": 1.8,
-     "miles": 30,
-     "rides": 1
+     "hours": 2.9,
+     "miles": 47,
+     "rides": 2
     }
    ],
    "trend": [
@@ -433,9 +433,9 @@
     },
     {
      "date": "2026-12-23",
-     "fitness": 53.0,
-     "fatigue": 64.2,
-     "form": -11.2
+     "fitness": 54.5,
+     "fatigue": 72.7,
+     "form": -18.2
     }
    ],
    "weekly_load": [
@@ -769,6 +769,17 @@
    },
    "recent_rides": [
     {
+     "start": "2026-12-23T11:30:16",
+     "date": "2026-12-23",
+     "name": "Bloomington - Sweet Spot 3×20",
+     "type": "Ride",
+     "hours": 1.1,
+     "miles": 17.4,
+     "avg_watts": 190,
+     "np": 200,
+     "load": 64
+    },
+    {
      "start": "2026-12-21T11:13:16",
      "date": "2026-12-21",
      "name": "Long Endurance",
@@ -866,17 +877,6 @@
      "avg_watts": 221,
      "np": 228,
      "load": 28
-    },
-    {
-     "start": "2026-12-05T13:16:48",
-     "date": "2026-12-05",
-     "name": "Long Endurance",
-     "type": "Ride",
-     "hours": 2.8,
-     "miles": 45.8,
-     "avg_watts": 186,
-     "np": 216,
-     "load": 138
     }
    ],
    "planned": [
@@ -2630,8 +2630,8 @@
    "hours_month": 11.5,
    "hours_ytd": 96.6,
    "miles_ytd": 1311,
-   "fitness": 28,
-   "form": 8,
+   "fitness": 27,
+   "form": 10,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -3043,9 +3043,9 @@
     },
     {
      "date": "2026-12-23",
-     "fitness": 27.6,
-     "fatigue": 19.3,
-     "form": 8.3
+     "fitness": 27.3,
+     "fatigue": 17.4,
+     "form": 9.9
     }
    ],
    "weekly_load": [
@@ -3493,37 +3493,21 @@
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Mobility — 5 min",
-     "type": "Workout",
-     "minutes": 5,
-     "load": null
+     "name": "Sweet Spot 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 67
     },
     {
      "date": "2026-12-23",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 9×10",
-     "type": "Ride",
-     "minutes": 110,
-     "load": 81
-    },
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 66
-    },
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation B",
+     "name": "Strength — Anatomical Adaptation A",
      "type": "WeightTraining",
      "minutes": 45,
      "load": null
     },
     {
-     "date": "2026-12-25",
+     "date": "2026-12-24",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -3531,12 +3515,20 @@
      "load": null
     },
     {
+     "date": "2026-12-25",
+     "category": "WORKOUT",
+     "name": "Sweet Spot 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 67
+    },
+    {
      "date": "2026-12-26",
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 150,
-     "load": 110
+     "minutes": 165,
+     "load": 120
     },
     {
      "date": "2026-12-26",
@@ -3557,29 +3549,29 @@
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
-    {
-     "date": "2026-12-29",
-     "category": "WORKOUT",
      "name": "Zone 2 Intervals 5×10",
      "type": "Ride",
      "minutes": 65,
      "load": 47
     },
     {
-     "date": "2026-12-29",
+     "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Strength — Deload B",
+     "name": "Strength — Anatomical Adaptation B",
      "type": "WeightTraining",
-     "minutes": 30,
+     "minutes": 45,
      "load": null
     },
     {
-     "date": "2026-12-30",
+     "date": "2026-12-29",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 65,
+     "load": 47
+    },
+    {
+     "date": "2026-12-29",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
@@ -3589,18 +3581,18 @@
     {
      "date": "2026-12-30",
      "category": "WORKOUT",
-     "name": "Endurance",
-     "type": "Ride",
-     "minutes": 65,
-     "load": 47
+     "name": "Mobility — 9 min",
+     "type": "Workout",
+     "minutes": 9,
+     "load": null
     },
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 5×10",
+     "name": "Zone 2 Intervals 9×10",
      "type": "Ride",
-     "minutes": 65,
-     "load": 47
+     "minutes": 105,
+     "load": 78
     },
     {
      "date": "2026-12-31",
@@ -3623,8 +3615,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 100,
-     "load": 73
+     "minutes": 95,
+     "load": 68
     },
     {
      "date": "2027-01-02",
@@ -3636,6 +3628,30 @@
     },
     {
      "date": "2027-01-03",
+     "category": "WORKOUT",
+     "name": "Mobility — 10 min",
+     "type": "Workout",
+     "minutes": 10,
+     "load": null
+    },
+    {
+     "date": "2027-01-04",
+     "category": "WORKOUT",
+     "name": "Sweet Spot Micro-Surges 2×10",
+     "type": "Ride",
+     "minutes": 75,
+     "load": 77
+    },
+    {
+     "date": "2027-01-04",
+     "category": "WORKOUT",
+     "name": "Strength — Deload A",
+     "type": "WeightTraining",
+     "minutes": 30,
+     "load": null
+    },
+    {
+     "date": "2027-01-05",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
      "type": "Workout",
@@ -6638,6 +6654,16 @@
  ],
  "feed": [
   {
+   "rider": "Kyle",
+   "start": "2026-12-23T11:30:16",
+   "date": "2026-12-23",
+   "name": "Bloomington - Sweet Spot 3×20",
+   "type": "Ride",
+   "hours": 1.1,
+   "miles": 17.4,
+   "load": 64
+  },
+  {
    "rider": "Tin",
    "start": "2026-12-22T15:29:50",
    "date": "2026-12-22",
@@ -6926,16 +6952,6 @@
    "hours": 2.7,
    "miles": 44.8,
    "load": 134
-  },
-  {
-   "rider": "Rishabh",
-   "start": "2026-12-10T20:23:37",
-   "date": "2026-12-10",
-   "name": "Bloomington Road Cycling",
-   "type": "Ride",
-   "hours": 1.0,
-   "miles": 1.4,
-   "load": 40
   }
  ]
 }
