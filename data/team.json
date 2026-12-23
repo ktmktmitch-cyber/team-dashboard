@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 22, 6:30 PM",
+ "updated": "Tue Dec 22, 10:36 PM",
  "today": "2026-12-22",
  "riders": [
   {
@@ -12,8 +12,8 @@
    "hours_month": 22.1,
    "hours_ytd": 392.2,
    "miles_ytd": 5535,
-   "fitness": 55,
-   "form": -21,
+   "fitness": 51,
+   "form": -2,
    "eftp_watts": 288,
    "eftp_wkg": 3.57,
    "prs": [
@@ -433,9 +433,9 @@
     },
     {
      "date": "2026-12-22",
-     "fitness": 55.0,
-     "fatigue": 75.7,
-     "form": -20.7
+     "fitness": 50.8,
+     "fatigue": 52.4,
+     "form": -1.6
     }
    ],
    "weekly_load": [
@@ -885,14 +885,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-22",
-     "category": "WORKOUT",
-     "name": "Long Endurance",
-     "type": "Ride",
-     "minutes": 240,
-     "load": 175
-    },
     {
      "date": "2026-12-22",
      "category": "WORKOUT",
@@ -4694,13 +4686,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 3.1,
+   "hours_this_week": 6.2,
    "hours_last_week": 2.3,
-   "hours_month": 19.1,
-   "hours_ytd": 208.8,
-   "miles_ytd": 2997,
+   "hours_month": 22.2,
+   "hours_ytd": 211.9,
+   "miles_ytd": 3052,
    "fitness": 43,
-   "form": -8,
+   "form": -4,
    "eftp_watts": 223,
    "eftp_wkg": 3.17,
    "prs": [
@@ -4758,9 +4750,9 @@
     },
     {
      "week": "2026-12-21",
-     "hours": 3.1,
-     "miles": 53,
-     "rides": 2
+     "hours": 6.2,
+     "miles": 108,
+     "rides": 3
     }
    ],
    "trend": [
@@ -5096,9 +5088,9 @@
     },
     {
      "date": "2026-12-22",
-     "fitness": 43.3,
-     "fatigue": 51.0,
-     "form": -7.7
+     "fitness": 42.5,
+     "fatigue": 46.5,
+     "form": -4.0
     }
    ],
    "weekly_load": [
@@ -5437,6 +5429,17 @@
    },
    "recent_rides": [
     {
+     "start": "2026-12-22T15:29:50",
+     "date": "2026-12-22",
+     "name": "Zwift - Intervals icu: 3h Endurance",
+     "type": "VirtualRide",
+     "hours": 3.1,
+     "miles": 54.6,
+     "avg_watts": 126,
+     "np": 129,
+     "load": 101
+    },
+    {
      "start": "2026-12-21T17:16:27",
      "date": "2026-12-21",
      "name": "Zwift - Intervals icu: Endurance",
@@ -5534,17 +5537,6 @@
      "avg_watts": 141,
      "np": 156,
      "load": 148
-    },
-    {
-     "start": "2026-12-05T13:16:58",
-     "date": "2026-12-05",
-     "name": "Williamson County Road Cycling",
-     "type": "Ride",
-     "hours": 2.8,
-     "miles": 45.9,
-     "avg_watts": 142,
-     "np": 176,
-     "load": 161
     }
    ],
    "planned": [
@@ -6698,6 +6690,16 @@
  "feed": [
   {
    "rider": "Tin",
+   "start": "2026-12-22T15:29:50",
+   "date": "2026-12-22",
+   "name": "Zwift - Intervals icu: 3h Endurance",
+   "type": "VirtualRide",
+   "hours": 3.1,
+   "miles": 54.6,
+   "load": 101
+  },
+  {
+   "rider": "Tin",
    "start": "2026-12-21T17:16:27",
    "date": "2026-12-21",
    "name": "Zwift - Intervals icu: Endurance",
@@ -6985,16 +6987,6 @@
    "hours": 1.0,
    "miles": 1.4,
    "load": 40
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-12-10T18:52:01",
-   "date": "2026-12-10",
-   "name": "Cardio",
-   "type": "Workout",
-   "hours": 0.2,
-   "miles": null,
-   "load": 1
   }
  ]
 }
