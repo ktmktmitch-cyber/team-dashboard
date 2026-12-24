@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 23, 5:49 PM",
+ "updated": "Wed Dec 23, 10:09 PM",
  "today": "2026-12-23",
  "riders": [
   {
@@ -4661,11 +4661,11 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 6.2,
+   "hours_this_week": 7.6,
    "hours_last_week": 2.3,
-   "hours_month": 22.2,
-   "hours_ytd": 211.9,
-   "miles_ytd": 3052,
+   "hours_month": 23.6,
+   "hours_ytd": 213.3,
+   "miles_ytd": 3074,
    "fitness": 43,
    "form": -7,
    "eftp_watts": 223,
@@ -4725,9 +4725,9 @@
     },
     {
      "week": "2026-12-21",
-     "hours": 6.2,
-     "miles": 108,
-     "rides": 3
+     "hours": 7.6,
+     "miles": 130,
+     "rides": 4
     }
    ],
    "trend": [
@@ -5063,9 +5063,9 @@
     },
     {
      "date": "2026-12-23",
-     "fitness": 43.4,
-     "fatigue": 50.7,
-     "form": -7.3
+     "fitness": 43.3,
+     "fatigue": 50.2,
+     "form": -6.9
     }
    ],
    "weekly_load": [
@@ -5399,6 +5399,17 @@
    },
    "recent_rides": [
     {
+     "start": "2026-12-23T17:26:11",
+     "date": "2026-12-23",
+     "name": "Zwift - Intervals icu: 4×12 min Z3 with 30s Z6 surges",
+     "type": "VirtualRide",
+     "hours": 1.4,
+     "miles": 22.0,
+     "avg_watts": 147,
+     "np": 163,
+     "load": 74
+    },
+    {
      "start": "2026-12-22T15:29:50",
      "date": "2026-12-22",
      "name": "Zwift - Intervals icu: 3h Endurance",
@@ -5496,17 +5507,6 @@
      "avg_watts": 143,
      "np": 174,
      "load": 64
-    },
-    {
-     "start": "2026-12-08T14:32:44",
-     "date": "2026-12-08",
-     "name": "Bloomington Road Cycling",
-     "type": "Ride",
-     "hours": 3.2,
-     "miles": 50.3,
-     "avg_watts": 141,
-     "np": 156,
-     "load": 148
     }
    ],
    "planned": [
@@ -5612,7 +5612,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 105,
-     "load": 77
+     "load": 76
     },
     {
      "date": "2026-12-29",
@@ -5628,7 +5628,7 @@
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
      "minutes": 151,
-     "load": 152
+     "load": 141
     },
     {
      "date": "2026-12-30",
@@ -5644,7 +5644,7 @@
      "name": "VO2max 5×4",
      "type": "Ride",
      "minutes": 75,
-     "load": 92
+     "load": 77
     },
     {
      "date": "2026-12-31",
@@ -5657,7 +5657,7 @@
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Strength — Deload A",
+     "name": "Strength — Deload B",
      "type": "WeightTraining",
      "minutes": 30,
      "load": null
@@ -5732,7 +5732,7 @@
      "name": "Endurance + Tempo 2×10",
      "type": "Ride",
      "minutes": 195,
-     "load": 148
+     "load": 147
     },
     {
      "date": "2027-01-05",
@@ -6654,6 +6654,16 @@
  ],
  "feed": [
   {
+   "rider": "Tin",
+   "start": "2026-12-23T17:26:11",
+   "date": "2026-12-23",
+   "name": "Zwift - Intervals icu: 4×12 min Z3 with 30s Z6 surges",
+   "type": "VirtualRide",
+   "hours": 1.4,
+   "miles": 22.0,
+   "load": 74
+  },
+  {
    "rider": "Kyle",
    "start": "2026-12-23T11:30:16",
    "date": "2026-12-23",
@@ -6942,16 +6952,6 @@
    "hours": 1.0,
    "miles": 18.3,
    "load": 25
-  },
-  {
-   "rider": "Kyle",
-   "start": "2026-12-11T14:07:19",
-   "date": "2026-12-11",
-   "name": "Long Endurance",
-   "type": "Ride",
-   "hours": 2.7,
-   "miles": 44.8,
-   "load": 134
   }
  ]
 }
