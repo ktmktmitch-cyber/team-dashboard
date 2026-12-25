@@ -1,6 +1,6 @@
 {
- "updated": "Thu Dec 24, 9:59 PM",
- "today": "2026-12-24",
+ "updated": "Fri Dec 25, 5:15 AM",
+ "today": "2026-12-25",
  "riders": [
   {
    "id": "i285485",
@@ -12,8 +12,8 @@
    "hours_month": 23.2,
    "hours_ytd": 393.3,
    "miles_ytd": 5553,
-   "fitness": 50,
-   "form": 3,
+   "fitness": 49,
+   "form": 8,
    "eftp_watts": 287,
    "eftp_wkg": 3.55,
    "prs": [
@@ -101,12 +101,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 48.5,
-     "fatigue": 46.6,
-     "form": 2.0
-    },
     {
      "date": "2026-10-31",
      "fitness": 47.4,
@@ -436,6 +430,12 @@
      "fitness": 49.9,
      "fatigue": 46.8,
      "form": 3.2
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 48.8,
+     "fatigue": 40.5,
+     "form": 8.2
     }
    ],
    "weekly_load": [
@@ -521,9 +521,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     102,
      0,
      122,
      97,
@@ -642,10 +641,10 @@
      0,
      110,
      0,
-     64
+     64,
+     0
     ],
     "hard": [
-     1,
      0,
      0,
      0,
@@ -759,6 +758,7 @@
      0,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -880,14 +880,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-25",
      "category": "WORKOUT",
@@ -1118,12 +1110,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 0.0,
-     "fatigue": 0,
-     "form": 0.0
-    },
     {
      "date": "2026-10-31",
      "fitness": 0.0,
@@ -1453,6 +1439,12 @@
      "fitness": 0.0,
      "fatigue": 0,
      "form": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 0.0,
+     "fatigue": 0,
+     "form": 0.0
     }
    ],
    "weekly_load": [
@@ -1538,7 +1530,7 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
      0,
      0,
@@ -1897,12 +1889,6 @@
    ],
    "trend": [
     {
-     "date": "2026-10-30",
-     "fitness": 0.7,
-     "fatigue": 0.1,
-     "form": 0.6
-    },
-    {
      "date": "2026-10-31",
      "fitness": 0.7,
      "fatigue": 0.1,
@@ -2231,6 +2217,12 @@
      "fitness": 1.3,
      "fatigue": 0.1,
      "form": 1.2
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 1.3,
+     "fatigue": 0.1,
+     "form": 1.2
     }
    ],
    "weekly_load": [
@@ -2316,9 +2308,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     0,
      0,
      0,
      0,
@@ -2403,6 +2394,7 @@
      0,
      0,
      111,
+     0,
      0,
      0,
      0,
@@ -2523,8 +2515,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -2630,8 +2622,8 @@
    "hours_month": 11.5,
    "hours_ytd": 96.6,
    "miles_ytd": 1311,
-   "fitness": 25,
-   "form": 18,
+   "fitness": 26,
+   "form": 11,
    "eftp_watts": 218,
    "eftp_wkg": 2.83,
    "prs": [
@@ -2711,12 +2703,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 29.8,
-     "fatigue": 38.5,
-     "form": -8.6
-    },
     {
      "date": "2026-10-31",
      "fitness": 29.1,
@@ -3046,6 +3032,12 @@
      "fitness": 25.1,
      "fatigue": 7.4,
      "form": 17.7
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 26.1,
+     "fatigue": 15.3,
+     "form": 10.8
     }
    ],
    "weekly_load": [
@@ -3131,9 +3123,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     0,
      0,
      0,
      0,
@@ -3252,10 +3243,10 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "hard": [
-     0,
      0,
      0,
      0,
@@ -3357,6 +3348,7 @@
      0,
      1,
      1,
+     0,
      0,
      0,
      0,
@@ -3490,14 +3482,6 @@
     }
    ],
    "planned": [
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Mobility — 10 min",
-     "type": "Workout",
-     "minutes": 10,
-     "load": null
-    },
     {
      "date": "2026-12-25",
      "category": "WORKOUT",
@@ -3664,8 +3648,8 @@
    "hours_month": 6.7,
    "hours_ytd": 189.7,
    "miles_ytd": 2626,
-   "fitness": 9,
-   "form": -3,
+   "fitness": 8,
+   "form": 0,
    "eftp_watts": 174,
    "eftp_wkg": 2.07,
    "prs": [
@@ -3761,12 +3745,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 6.1,
-     "fatigue": 10.7,
-     "form": -4.6
-    },
     {
      "date": "2026-10-31",
      "fitness": 6.0,
@@ -4093,9 +4071,15 @@
     },
     {
      "date": "2026-12-24",
-     "fitness": 8.5,
-     "fatigue": 11.4,
-     "form": -2.9
+     "fitness": 7.0,
+     "fatigue": 2.7,
+     "form": 4.3
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 7.7,
+     "fatigue": 7.6,
+     "form": 0.1
     }
    ],
    "weekly_load": [
@@ -4181,9 +4165,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     0,
      0,
      0,
      0,
@@ -4290,6 +4273,7 @@
      0,
      0,
      40,
+     0,
      0,
      0,
      0,
@@ -4541,22 +4525,6 @@
    ],
    "planned": [
     {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Tempo 2×15",
-     "type": "Ride",
-     "minutes": 75,
-     "load": 66
-    },
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Strength — Anatomical Adaptation A",
-     "type": "WeightTraining",
-     "minutes": 45,
-     "load": null
-    },
-    {
      "date": "2026-12-25",
      "category": "WORKOUT",
      "name": "Zone 2 Intervals 4×10",
@@ -4642,8 +4610,8 @@
    "hours_month": 25.7,
    "hours_ytd": 215.4,
    "miles_ytd": 3112,
-   "fitness": 44,
-   "form": -12,
+   "fitness": 43,
+   "form": -5,
    "eftp_watts": 223,
    "eftp_wkg": 3.17,
    "prs": [
@@ -4707,12 +4675,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 47.2,
-     "fatigue": 71.6,
-     "form": -24.4
-    },
     {
      "date": "2026-10-31",
      "fitness": 48.2,
@@ -5042,6 +5004,12 @@
      "fitness": 44.5,
      "fatigue": 56.0,
      "form": -11.5
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 43.4,
+     "fatigue": 48.6,
+     "form": -5.1
     }
    ],
    "weekly_load": [
@@ -5127,9 +5095,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     61,
      0,
      0,
      78,
@@ -5248,7 +5215,8 @@
      3,
      111,
      101,
-     74
+     74,
+     94
     ],
     "hard": [
      0,
@@ -5259,7 +5227,6 @@
      0,
      0,
      0,
-     0,
      1,
      0,
      1,
@@ -5360,6 +5327,7 @@
      1,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -5487,30 +5455,6 @@
    ],
    "planned": [
     {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Mobility — 5 min",
-     "type": "Workout",
-     "minutes": 5,
-     "load": null
-    },
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "2h Endurance",
-     "type": "Ride",
-     "minutes": 120,
-     "load": 90
-    },
-    {
-     "date": "2026-12-24",
-     "category": "WORKOUT",
-     "name": "Strength — Max Strength B",
-     "type": "WeightTraining",
-     "minutes": 50,
-     "load": null
-    },
-    {
      "date": "2026-12-25",
      "category": "WORKOUT",
      "name": "Mobility — 10 min",
@@ -5572,7 +5516,7 @@
      "name": "Endurance",
      "type": "Ride",
      "minutes": 105,
-     "load": 76
+     "load": 77
     },
     {
      "date": "2026-12-29",
@@ -5588,7 +5532,7 @@
      "name": "Zone 2 Intervals 9×10",
      "type": "Ride",
      "minutes": 105,
-     "load": 78
+     "load": 79
     },
     {
      "date": "2026-12-30",
@@ -5604,22 +5548,22 @@
      "name": "Sweet Spot Micro-Surges 3×12",
      "type": "Ride",
      "minutes": 151,
-     "load": 141
+     "load": 152
     },
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Mobility — 4 min",
+     "name": "Mobility — 10 min",
      "type": "Workout",
-     "minutes": 4,
+     "minutes": 10,
      "load": null
     },
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "category": "WORKOUT",
-     "name": "Strength — Deload B",
-     "type": "WeightTraining",
-     "minutes": 30,
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
      "load": null
     },
     {
@@ -5629,14 +5573,6 @@
      "type": "Ride",
      "minutes": 45,
      "load": 33
-    },
-    {
-     "date": "2027-01-01",
-     "category": "WORKOUT",
-     "name": "Mobility — 6 min",
-     "type": "Workout",
-     "minutes": 6,
-     "load": null
     },
     {
      "date": "2027-01-02",
@@ -5657,10 +5593,10 @@
     {
      "date": "2027-01-03",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 145,
-     "load": 106
+     "minutes": 190,
+     "load": 139
     },
     {
      "date": "2027-01-03",
@@ -5675,8 +5611,8 @@
      "category": "WORKOUT",
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 194,
-     "load": 146
+     "minutes": 239,
+     "load": 180
     },
     {
      "date": "2027-01-04",
@@ -5691,8 +5627,8 @@
      "category": "WORKOUT",
      "name": "Endurance + Tempo 2×10",
      "type": "Ride",
-     "minutes": 195,
-     "load": 147
+     "minutes": 255,
+     "load": 194
     },
     {
      "date": "2027-01-05",
@@ -5707,8 +5643,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 105,
-     "load": 76
+     "minutes": 140,
+     "load": 102
     },
     {
      "date": "2027-01-06",
@@ -5837,12 +5773,6 @@
     }
    ],
    "trend": [
-    {
-     "date": "2026-10-30",
-     "fitness": 8.8,
-     "fatigue": 22.8,
-     "form": -14.0
-    },
     {
      "date": "2026-10-31",
      "fitness": 8.6,
@@ -6172,6 +6102,12 @@
      "fitness": 11.0,
      "fatigue": 7.5,
      "form": 3.5
+    },
+    {
+     "date": "2026-12-25",
+     "fitness": 10.8,
+     "fatigue": 6.5,
+     "form": 4.3
     }
    ],
    "weekly_load": [
@@ -6257,9 +6193,8 @@
     }
    ],
    "daily_load": {
-    "from": "2026-08-26",
+    "from": "2026-08-27",
     "load": [
-     0,
      0,
      0,
      0,
@@ -6378,6 +6313,7 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "hard": [
@@ -6478,8 +6414,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -6918,16 +6854,6 @@
    "hours": 0.8,
    "miles": 15.1,
    "load": 61
-  },
-  {
-   "rider": "Carmelo",
-   "start": "2026-12-11T20:22:56",
-   "date": "2026-12-11",
-   "name": "Bloomington Cycling",
-   "type": "Ride",
-   "hours": 1.0,
-   "miles": 0.2,
-   "load": 17
   }
  ]
 }
