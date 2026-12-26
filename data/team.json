@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 25, 5:09 PM",
+ "updated": "Fri Dec 25, 9:36 PM",
  "today": "2026-12-25",
  "riders": [
   {
@@ -939,10 +939,10 @@
     {
      "date": "2026-12-31",
      "category": "WORKOUT",
-     "name": "Zone 2 Intervals 3×10",
+     "name": "Endurance",
      "type": "Ride",
-     "minutes": 45,
-     "load": 31
+     "minutes": 90,
+     "load": 65
     },
     {
      "date": "2027-01-01",
@@ -1031,6 +1031,22 @@
      "type": "Ride",
      "minutes": 165,
      "load": 121
+    },
+    {
+     "date": "2027-01-07",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-07",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 300,
+     "load": 221
     }
    ],
    "p5s": 1221,
