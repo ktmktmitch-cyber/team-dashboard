@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 26, 4:01 AM",
+ "updated": "Sat Dec 26, 10:38 AM",
  "today": "2026-12-26",
  "riders": [
   {
@@ -949,8 +949,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 45,
-     "load": 33
+     "minutes": 60,
+     "load": 44
     },
     {
      "date": "2027-01-02",
@@ -1038,7 +1038,23 @@
      "name": "Long Endurance",
      "type": "Ride",
      "minutes": 300,
-     "load": 221
+     "load": 222
+    },
+    {
+     "date": "2027-01-08",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-08",
+     "category": "WORKOUT",
+     "name": "Endurance + 6 Sprints",
+     "type": "Ride",
+     "minutes": 239,
+     "load": 180
     }
    ],
    "p5s": 1221,
