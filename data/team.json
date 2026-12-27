@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 27, 11:54 AM",
+ "updated": "Sun Dec 27, 4:22 PM",
  "today": "2026-12-27",
  "riders": [
   {
@@ -4565,13 +4565,13 @@
    "rider": "Tin",
    "state": "ok",
    "hidden_strava": 0,
-   "hours_this_week": 11.8,
+   "hours_this_week": 14.0,
    "hours_last_week": 2.3,
-   "hours_month": 27.8,
-   "hours_ytd": 217.4,
-   "miles_ytd": 3149,
+   "hours_month": 30.0,
+   "hours_ytd": 219.7,
+   "miles_ytd": 3188,
    "fitness": 45,
-   "form": -12,
+   "form": -11,
    "eftp_watts": 223,
    "eftp_wkg": 3.17,
    "prs": [
@@ -4629,9 +4629,9 @@
     },
     {
      "week": "2026-12-21",
-     "hours": 11.8,
-     "miles": 205,
-     "rides": 7
+     "hours": 14.0,
+     "miles": 244,
+     "rides": 8
     }
    ],
    "trend": [
@@ -4967,9 +4967,9 @@
     },
     {
      "date": "2026-12-27",
-     "fitness": 45.3,
-     "fatigue": 57.4,
-     "form": -12.1
+     "fitness": 45.1,
+     "fatigue": 56.3,
+     "form": -11.2
     }
    ],
    "weekly_load": [
@@ -5303,6 +5303,17 @@
    },
    "recent_rides": [
     {
+     "start": "2026-12-27T12:31:52",
+     "date": "2026-12-27",
+     "name": "Zwift - Intervals icu: 2h Endurance",
+     "type": "VirtualRide",
+     "hours": 2.3,
+     "miles": 38.7,
+     "avg_watts": 134,
+     "np": 136,
+     "load": 82
+    },
+    {
      "start": "2026-12-26T13:44:52",
      "date": "2026-12-26",
      "name": "Zwift - Intervals icu: 2h Endurance",
@@ -5400,17 +5411,6 @@
      "avg_watts": 101,
      "np": 106,
      "load": 22
-    },
-    {
-     "start": "2026-12-16T12:43:24",
-     "date": "2026-12-16",
-     "name": "Zwift - Downtown Eruption in Watopia",
-     "type": "VirtualRide",
-     "hours": 0.3,
-     "miles": 4.6,
-     "avg_watts": 112,
-     "np": 114,
-     "load": 9
     }
    ],
    "planned": [
@@ -5441,15 +5441,15 @@
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Endurance",
+     "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 135,
-     "load": 99
+     "minutes": 150,
+     "load": 110
     },
     {
      "date": "2026-12-28",
      "category": "WORKOUT",
-     "name": "Strength — Max Strength A",
+     "name": "Strength — Max Strength B",
      "type": "WeightTraining",
      "minutes": 50,
      "load": null
@@ -5473,9 +5473,9 @@
     {
      "date": "2026-12-30",
      "category": "WORKOUT",
-     "name": "Mobility — 6 min",
+     "name": "Mobility — 5 min",
      "type": "Workout",
-     "minutes": 6,
+     "minutes": 5,
      "load": null
     },
     {
@@ -5485,6 +5485,14 @@
      "type": "Ride",
      "minutes": 151,
      "load": 141
+    },
+    {
+     "date": "2026-12-30",
+     "category": "WORKOUT",
+     "name": "Strength — Max Strength A",
+     "type": "WeightTraining",
+     "minutes": 50,
+     "load": null
     },
     {
      "date": "2026-12-31",
@@ -5507,16 +5515,16 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 45,
-     "load": 33
+     "minutes": 60,
+     "load": 44
     },
     {
      "date": "2027-01-02",
      "category": "WORKOUT",
      "name": "Recovery Spin",
      "type": "Ride",
-     "minutes": 30,
-     "load": 13
+     "minutes": 40,
+     "load": 17
     },
     {
      "date": "2027-01-02",
@@ -5531,8 +5539,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 170,
-     "load": 124
+     "minutes": 160,
+     "load": 117
     },
     {
      "date": "2027-01-03",
@@ -5547,8 +5555,8 @@
      "category": "WORKOUT",
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 224,
-     "load": 168
+     "minutes": 209,
+     "load": 158
     },
     {
      "date": "2027-01-04",
@@ -5563,8 +5571,8 @@
      "category": "WORKOUT",
      "name": "Endurance + Tempo 2×10",
      "type": "Ride",
-     "minutes": 225,
-     "load": 171
+     "minutes": 211,
+     "load": 159
     },
     {
      "date": "2027-01-05",
@@ -5579,8 +5587,8 @@
      "category": "WORKOUT",
      "name": "Endurance",
      "type": "Ride",
-     "minutes": 125,
-     "load": 91
+     "minutes": 115,
+     "load": 84
     },
     {
      "date": "2027-01-06",
@@ -5595,8 +5603,8 @@
      "category": "WORKOUT",
      "name": "Long Endurance",
      "type": "Ride",
-     "minutes": 225,
-     "load": 167
+     "minutes": 210,
+     "load": 155
     },
     {
      "date": "2027-01-07",
@@ -5611,11 +5619,27 @@
      "category": "WORKOUT",
      "name": "Endurance + 6 Sprints",
      "type": "Ride",
-     "minutes": 224,
-     "load": 168
+     "minutes": 209,
+     "load": 158
     },
     {
      "date": "2027-01-08",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-09",
+     "category": "WORKOUT",
+     "name": "Endurance",
+     "type": "Ride",
+     "minutes": 115,
+     "load": 84
+    },
+    {
+     "date": "2027-01-09",
      "category": "WORKOUT",
      "name": "Mobility — 6 min",
      "type": "Workout",
@@ -6533,6 +6557,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Tin",
+   "start": "2026-12-27T12:31:52",
+   "date": "2026-12-27",
+   "name": "Zwift - Intervals icu: 2h Endurance",
+   "type": "VirtualRide",
+   "hours": 2.3,
+   "miles": 38.7,
+   "load": 82
+  },
   {
    "rider": "Tin",
    "start": "2026-12-26T13:44:52",
