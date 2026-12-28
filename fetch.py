@@ -395,6 +395,14 @@ def rider_summary(aid, name, today):
 
 # ---------------------------------------------------------------- build
 
+PLACEHOLDER_PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Team dashboard</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;line-height:1.5">
+<h1>The team dashboard has moved</h1>
+<p>Team standings are now shown privately in the Training App (Team tab) to the coach and the coach's riders.</p>
+</body></html>
+"""
+
 # ---------- calendar feeds (subscribe in Google / Apple / Outlook) ----------
 # site/cal/<athlete id>.ics: each rider's team rides and meetings (with start times), races and
 # planned workouts for the next 8 weeks. Team events a rider said "Not going" to in Training App
@@ -579,17 +587,11 @@ def main():
         "feed": feed[:30],
     }
 
-    with open(os.path.join(HERE, "template.html"), encoding="utf-8") as f:
-        page = f.read()
-    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    page = page.replace("/*DATA*/null", blob)
+    # The team standings are no longer published on the public web page or committed to the
+    # repository: riders see them privately in the Training App (from the team note below).
     os.makedirs(os.path.join(HERE, "site"), exist_ok=True)
     with open(os.path.join(HERE, "site", "index.html"), "w", encoding="utf-8") as f:
-        f.write(page)
-    # A copy of the numbers for the Claude dashboard, which reads it from the repository.
-    os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
-    with open(os.path.join(HERE, "data", "team.json"), "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write(PLACEHOLDER_PAGE)
     # The same numbers, privately, in each rider's intervals.icu calendar for the Training App
     try:
         share_team(data, settings)
@@ -613,7 +615,7 @@ def main():
         feeds += 1
     print(f"Built {feeds} calendar feeds in site/cal/.")
     ok = sum(1 for r in rows if r["state"] == "ok")
-    print(f"Built site/index.html with {ok} of {len(rows)} riders.")
+    print(f"Shared the team with {ok} of {len(rows)} riders (team note).")
 
 
 if __name__ == "__main__":
