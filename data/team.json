@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 27, 4:22 PM",
+ "updated": "Sun Dec 27, 8:36 PM",
  "today": "2026-12-27",
  "riders": [
   {
@@ -1047,6 +1047,22 @@
      "type": "Ride",
      "minutes": 239,
      "load": 180
+    },
+    {
+     "date": "2027-01-09",
+     "category": "WORKOUT",
+     "name": "Mobility — 6 min",
+     "type": "Workout",
+     "minutes": 6,
+     "load": null
+    },
+    {
+     "date": "2027-01-09",
+     "category": "WORKOUT",
+     "name": "Long Endurance",
+     "type": "Ride",
+     "minutes": 165,
+     "load": 121
     }
    ],
    "p5s": 1221,
@@ -4571,7 +4587,7 @@
    "hours_ytd": 219.7,
    "miles_ytd": 3188,
    "fitness": 45,
-   "form": -11,
+   "form": -12,
    "eftp_watts": 223,
    "eftp_wkg": 3.17,
    "prs": [
@@ -4968,8 +4984,8 @@
     {
      "date": "2026-12-27",
      "fitness": 45.1,
-     "fatigue": 56.3,
-     "form": -11.2
+     "fatigue": 57.1,
+     "form": -12.0
     }
    ],
    "weekly_load": [
@@ -6557,6 +6573,16 @@
   }
  ],
  "feed": [
+  {
+   "rider": "Tin",
+   "start": "2026-12-27T17:40:40",
+   "date": "2026-12-27",
+   "name": "Sauna",
+   "type": "Workout",
+   "hours": 0.3,
+   "miles": null,
+   "load": 6
+  },
   {
    "rider": "Tin",
    "start": "2026-12-27T12:31:52",
