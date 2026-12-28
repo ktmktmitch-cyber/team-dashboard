@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -27,19 +27,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Pull data from intervals.icu and build the page
+      - name: Pull data from intervals.icu, share the team note and build the calendar feeds
         env:
           INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
         run: python fetch.py
-
-      - name: Save the team data file for the Claude dashboard
-        run: |
-          git config user.name "dashboard-bot"
-          git config user.email "dashboard-bot@users.noreply.github.com"
-          git add data/team.json
-          git diff --cached --quiet || git commit -m "Update team data"
-          git pull --rebase
-          git push
 
       - uses: actions/configure-pages@v5
 
